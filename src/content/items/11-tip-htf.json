@@ -1,0 +1,44 @@
+{
+  "id": "tip-htf",
+  "order": 11,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-HTF",
+  "image": "/images/products/tip-htf.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-htf-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-htf-foto.webp",
+    "/images/katalog/arhiva/tip-htf-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 2 mm",
+  "chipEn": "DC03 Steel + Al 2 mm",
+  "nameSr": "Kućište za elektroniku (tip HTF)",
+  "nameEn": "Electronics Enclosure (Type HTF)",
+  "shortSr": "Pravougaono stono kućište pogodno za slaganje jedno na drugo, sa Al prednjom pločom 2 mm.",
+  "shortEn": "Stackable benchtop DC03 steel box with a 2 mm aluminum front plate and top/side vents.",
+  "summarySr": "Kućište tip HTF ima ravan pravougaoni oblik pa se uređaji lako slažu jedan na drugi. Telo je od čeličnog lima Č.0147 (DC03) sa gornjim i bočnim hlađenjem, a prednja ploča od aluminijuma 2 mm.",
+  "summaryEn": "Type HTF has a flat rectangular profile that stacks neatly on a workbench. Built from DC03 steel with top and side cooling slots and a 2 mm aluminum faceplate.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm",
+  "materialEn": "DC03 steel body + 2.0 mm aluminum front plate",
+  "dimensionsSr": "Više standardnih visina H i širina L u seriji HTF ili po meri",
+  "dimensionsEn": "Multiple standard H and L combinations in the HTF range or custom",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori (RAL 7032, RAL 7035, RAL 9005)",
+  "surfaceFinishEn": "Oven-cured powder coating (RAL 7032, RAL 7035, RAL 9005)",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Niska i visoka varijanta kućišta HTF",
+    "Izrada svih otvora po vašem crtežu ili skici"
+  ],
+  "variantsEn": [
+    "Low-profile and tall HTF versions",
+    "Custom CNC cutouts to your drawing or sketch"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip HTF",
+    "tipHTF",
+    "Al 2 mm",
+    "kućišta za elektroniku"
+  ]
+}

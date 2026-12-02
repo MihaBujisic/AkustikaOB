@@ -1,0 +1,34 @@
+{
+  "slug": "opruge-zica",
+  "order": 4,
+  "code": "04",
+  "studioImage": "/images/studio/cat-04-opruge.webp",
+  "titleSr": "Opruge i žičani program",
+  "titleEn": "Springs & Wire Products",
+  "navShortSr": "Opruge i žičani program",
+  "navShortEn": "Springs & Wire Products",
+  "shortSr": "Pritisne, zatezne i torzione opruge po crtežu ili uzorku, savijanje debele žice, žičane korpe i prodajne table.",
+  "shortEn": "Compression, extension, and torsion springs from drawing or sample, heavy wire bending, welded baskets, and display boards.",
+  "descriptionSr": "Motamo pritisne, zatezne i torzione opruge (Ø 0,2–12 mm) od čelične i prohromske žice po DIN/EN standardima, sa izveštajima kontrole. Radimo i savijanje debele žice, žičane korpe i prodajne držače.",
+  "descriptionEn": "We coil compression, extension, and torsion springs (Ø 0.2–12 mm) from carbon and stainless wire to DIN/EN standards with QC reports. We also bend heavy wire and make baskets and display hooks.",
+  "materialsSr": [
+    "DIN 17223 / EN 10270-1",
+    "DIN 17224 / EN 10270-3",
+    "DIN 17225"
+  ],
+  "materialsEn": [
+    "DIN 17223 / EN 10270-1",
+    "DIN 17224 / EN 10270-3",
+    "DIN 17225"
+  ],
+  "standardsSr": [
+    "DIN 17223 / EN 10270-1",
+    "Izveštaji kontrole i atesti materijala"
+  ],
+  "standardsEn": [
+    "DIN 17223 / EN 10270-1",
+    "QC reports & material certificates"
+  ],
+  "rfqDefaultType": "opruge-zica",
+  "rfqDefaultMaterial": "DIN 17223 / EN 10270-1"
+}

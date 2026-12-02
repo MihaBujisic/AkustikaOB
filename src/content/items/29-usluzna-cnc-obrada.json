@@ -1,0 +1,44 @@
+{
+  "id": "usluzna-cnc-obrada",
+  "order": 29,
+  "categorySlug": "cnc-obrada-usluge",
+  "code": "CNC-LIM",
+  "image": "/images/products/usluzna-cnc-obrada.webp",
+  "chipSr": "Od 1 kom do serije · Trumpf CNC & Apkant",
+  "chipEn": "1 pc to Batch · Trumpf CNC & Bending",
+  "nameSr": "Uslužno Trumpf CNC probijanje, plazma sečenje i apkant savijanje",
+  "nameEn": "Trumpf CNC Punching, Plasma Cutting and Press-Brake Bending",
+  "shortSr": "Izrada delova od lima po vašem CAD fajlu, ručnoj skici ili uzorku, od 1 komada do velikih serija.",
+  "shortEn": "Custom sheet-metal parts from your CAD file, paper sketch, or sample, from 1 piece to large runs.",
+  "summarySr": "Uslužno obrađujemo čelični, prohromski i aluminijumski lim: sečenje na makazama i plazmi, Trumpf CNC probijanje otvora i perforacija i savijanje na apkant presi do 2000 mm dužine. Ne uslovljavamo minimalnu količinu.",
+  "summaryEn": "We cut, punch, and bend carbon steel, stainless steel, and aluminum sheet: hydraulic shearing, plasma cutting, Trumpf CNC punching for slots and louvers, and press-brake bending up to 2000 mm. No minimum order quantity.",
+  "materialSr": "Č.0147 (DC03), Č.0148 (DC04), prohrom Č.4580 (AISI 304) i aluminijum 2–3 mm",
+  "materialEn": "DC03, DC04, AISI 304 stainless steel, and 2–3 mm aluminum sheet",
+  "dimensionsSr": "Savijanje dužine do 2000 mm · od 1 komada do velikih serija",
+  "dimensionsEn": "Bending up to 2000 mm long · from 1 piece to large batches",
+  "surfaceFinishSr": "Sirovo, brušeno, polirano ili plastificirano u komori po RAL karti",
+  "surfaceFinishEn": "Raw, brushed, polished, or oven RAL powder-coated",
+  "standardSr": "Radimo po .DXF / .STEP fajlu, skici ili donetom uzorku",
+  "standardEn": "Built from .DXF / .STEP files, paper sketch, or sample part",
+  "variantsSr": [
+    "Trumpf CNC probijanje otvora, ventilacionih proreza i perforacija",
+    "Plazma sečenje debljih limova i krojenje na hidrauličnim makazama",
+    "Apkant savijanje profila, kutija, okvira i nosača"
+  ],
+  "variantsEn": [
+    "Trumpf CNC punching of cutouts, cooling louvers, and perforations",
+    "Plasma contour cutting and guillotine shearing",
+    "Press-brake bending of profiles, boxes, frames, and brackets"
+  ],
+  "rfqType": "usluzna-cnc",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "Trumpf",
+    "CNC probijanje",
+    "apkant savijanje",
+    "plazma sečenje",
+    "uslužna obrada lima",
+    "DXF",
+    "STEP"
+  ]
+}

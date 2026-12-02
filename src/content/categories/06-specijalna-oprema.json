@@ -1,0 +1,34 @@
+{
+  "slug": "specijalna-oprema",
+  "order": 6,
+  "code": "06",
+  "studioImage": "/images/studio/cat-06-specijalni.webp",
+  "titleSr": "Specijalna kućišta, komunalna i radionička oprema",
+  "titleEn": "Specialty Enclosures, Municipal & Shop Equipment",
+  "navShortSr": "Specijalna i komunalna oprema",
+  "navShortEn": "Specialty & Municipal Gear",
+  "shortSr": "Atestirani kontejnerski točkovi, eko kante za reciklažu, držači PP aparata, fioke za novac, pultevi, konzole i prohromska kućišta.",
+  "shortEn": "Load-tested container casters, recycling eco-bins, truck fire-extinguisher brackets, cash drawers, lecterns, kiosks, and stainless housings.",
+  "descriptionSr": "Pravimo čvrstu metalnu opremu za komunalna preduzeća, transport, radnje i javne prostore: točkove 2002/1–3, eko kante 120 L u 5 boja, držače PP aparata, fioke za novac, pulteve, info konzole i polirana prohromska kućišta.",
+  "descriptionEn": "We build sturdy metal gear for utilities, transport, shops, and public spaces: certified 2002/1–3 casters, 120 L recycling bins, truck extinguisher brackets, cash drawers, counters, kiosks, and mirror-polished stainless housings.",
+  "materialsSr": [
+    "Č.0147 (DC03, 2–3 mm)",
+    "Č.4580 (AISI 304)",
+    "Cinkovani čelik"
+  ],
+  "materialsEn": [
+    "DC03 Steel (2–3 mm)",
+    "AISI 304 Stainless",
+    "Zinc-Plated Steel"
+  ],
+  "standardsSr": [
+    "Atest br. 162/4 (TF Čačak · 270 kg)",
+    "Zaštićen industrijski dizajn"
+  ],
+  "standardsEn": [
+    "Cert. No. 162/4 (FTN Čačak · 270 kg)",
+    "Registered industrial design"
+  ],
+  "rfqDefaultType": "katalog-proizvod",
+  "rfqDefaultMaterial": "Č.0147 (DC03)"
+}

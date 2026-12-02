@@ -1,0 +1,45 @@
+{
+  "id": "oem-kotlovi-kucista",
+  "order": 1,
+  "categorySlug": "oem-kotlovi",
+  "code": "OEM-KOT",
+  "image": "/images/products/oem-kotlovi-kucista.webp",
+  "chipSr": "HLV / DC03 · Po nacrtu i u seriji",
+  "chipEn": "DC03 Steel · Custom & Serial",
+  "nameSr": "Kućišta i ugradni okviri za električne kotlove",
+  "nameEn": "Housings and Recessed Frames for Electric Boilers",
+  "shortSr": "Spoljni limeni plaštevi i ugradni okviri za pregradne zidove po crtežu proizvođača kotlova.",
+  "shortEn": "Outer sheet-steel casings and wall-recess frames made to boiler manufacturer drawings.",
+  "summarySr": "Pravimo kompletna limena kućišta, prednje maske sa CNC otvorima za elektroniku i ugradne okvire za montažu električnih kotlova u pregradne zidove. Radimo i probne komade za nove modele i redovne serije, sa elektrostatičkim plastificiranjem u komori.",
+  "summaryEn": "We make complete steel outer housings, CNC-punched front panels for controls, and recessed mounting frames for installing electric boilers into partition walls. Available from test units for new models to regular batches, baked in our powder-coating oven.",
+  "materialSr": "Hladno valjani lim Č.0147 / DC03 (SRPS EN 10130) i pocinkovani lim",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03 (EN 10130) and galvanized steel",
+  "dimensionsSr": "Debljina lima 0,8–2,0 mm · mere i otvori po vašem crtežu ili uzorku",
+  "dimensionsEn": "Sheet thickness 0.8–2.0 mm · outer sizes and cutouts to your drawing or sample",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti: 9016, 9010, 7016)",
+  "surfaceFinishEn": "Electrostatic powder coating baked in our oven (RAL 9016, RAL 9010, RAL 7016, or custom RAL)",
+  "standardSr": "SRPS EN 10130 · Kontrola mera na svakoj seriji",
+  "standardEn": "EN 10130 · Dimensional checks on every batch",
+  "variantsSr": [
+    "Zidna kućišta za električne kotlove sa otvorima za displej i priključke",
+    "Ugradni metalni okviri za montažu kotlova u pregradne zidove",
+    "Servisni poklopci, unutrašnji nosači grejača i cevnih grupa"
+  ],
+  "variantsEn": [
+    "Wall-mounted electric boiler casings with display and pipe cutouts",
+    "Recessed steel mounting frames for partition walls",
+    "Service doors, internal heater brackets, and manifold mounts"
+  ],
+  "rfqType": "serijska-oem",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "OEM",
+    "kotlovi",
+    "električni kotlovi",
+    "ugradni okviri",
+    "grejanje",
+    "DC03",
+    "RAL 9016",
+    "boilers"
+  ]
+}

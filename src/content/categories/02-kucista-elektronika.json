@@ -1,0 +1,36 @@
+{
+  "slug": "kucista-elektronika",
+  "order": 2,
+  "code": "02",
+  "studioImage": "/images/studio/cat-02-elektronika.webp",
+  "titleSr": "Metalna kućišta za elektroniku i mernu opremu",
+  "titleEn": "Metal Enclosures for Electronics & Instruments",
+  "navShortSr": "Kućišta za elektroniku",
+  "navShortEn": "Electronics Enclosures",
+  "shortSr": "Kućišta za elektroniku i mernu opremu, 19-inčne rek kutije, vučene kutije, reflektori, vage, kamere i interfoni.",
+  "shortEn": "Enclosures for electronics and instruments, 19-inch rack boxes, deep-drawn cases, floodlights, scales, cameras, and intercoms.",
+  "descriptionSr": "Pravimo 15 tipova metalnih kućišta za elektroniku, mernu opremu, audio uređaje, reflektore, vage, kamere i interfone. Možemo izbušiti otvore i prilagoditi dimenzije po vašem crtežu.",
+  "descriptionEn": "We make 15 types of metal enclosures for electronics, measurement gear, audio equipment, floodlights, scales, cameras, and intercoms. Custom cutouts and dimensions available.",
+  "materialsSr": [
+    "Č.0147 (DC03)",
+    "Č.0148 (DC04)",
+    "Al lim 2–3 mm",
+    "Č.4580 (AISI 304)"
+  ],
+  "materialsEn": [
+    "Č.0147 (DC03)",
+    "Č.0148 (DC04)",
+    "Al Sheet 2–3 mm",
+    "AISI 304 Stainless"
+  ],
+  "standardsSr": [
+    "19\" rek standard",
+    "IP44 zaptivanje (tip IP44)"
+  ],
+  "standardsEn": [
+    "19\" rack standard",
+    "IP44 sealing (Type IP44)"
+  ],
+  "rfqDefaultType": "katalog-proizvod",
+  "rfqDefaultMaterial": "Č.0147 (DC03)"
+}

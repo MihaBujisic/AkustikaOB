@@ -1,0 +1,45 @@
+{
+  "id": "tip-ri",
+  "order": 10,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-RI",
+  "image": "/images/products/tip-ri.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-ri-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-ri-foto.webp",
+    "/images/katalog/arhiva/tip-ri-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 3 mm",
+  "chipEn": "DC03 Steel + Al 3 mm",
+  "nameSr": "Kućište za elektroniku (tip RI)",
+  "nameEn": "Electronics Enclosure (Type RI)",
+  "shortSr": "Ojačano kućište sa debelom aluminijumskom prednjom pločom 3 mm za teže sklopove i ispravljače.",
+  "shortEn": "Reinforced DC03 steel box with a thick 3 mm aluminum faceplate for heavier power gear.",
+  "summarySr": "Kućište tip RI pravimo za teže elektronske uređaje, ispravljače i izvore napajanja. Ima čvrsto čelično telo Č.0147 (DC03), dobre proreze za hlađenje i jaku prednju ploču od aluminijuma 3 mm.",
+  "summaryEn": "Type RI is built for heavier power electronics, rectifiers, and test units, combining a well-ventilated DC03 steel body with a rigid 3 mm aluminum faceplate.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja ploča Al lim 3,0 mm",
+  "materialEn": "DC03 steel body + 3.0 mm aluminum front plate",
+  "dimensionsSr": "Standardne mere L × H × T ili ojačana izrada po nacrtu",
+  "dimensionsEn": "Standard L × H × T sizes or custom heavy build",
+  "surfaceFinishSr": "Plastificiranje u komori u jednoj ili dve RAL boje",
+  "surfaceFinishEn": "Single or two-tone oven RAL powder coating",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Jednobojno ili dvobojno RAL plastificiranje",
+    "CNC probijanje otvora na Al 3 mm prednjoj ploči"
+  ],
+  "variantsEn": [
+    "Single or two-tone RAL finish",
+    "Custom CNC cutouts on the 3 mm aluminum faceplate"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip RI",
+    "tipRI",
+    "Al 3 mm",
+    "energetska elektronika",
+    "ispravljači"
+  ]
+}

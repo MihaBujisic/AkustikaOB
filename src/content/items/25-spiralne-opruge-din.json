@@ -1,0 +1,48 @@
+{
+  "id": "spiralne-opruge-din",
+  "order": 25,
+  "categorySlug": "opruge-zica",
+  "code": "OPR-DIN",
+  "image": "/images/products/spiralne-opruge-din.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/opruge-din.webp"
+  ],
+  "chipSr": "Ø 0,2–12 mm · Od 1 kom do serije",
+  "chipEn": "Ø 0.2–12 mm · 1 pc to Batch",
+  "nameSr": "Spiralne opruge (Ø 0,2–12 mm)",
+  "nameEn": "Helical Compression, Extension & Torsion Springs (Ø 0.2–12 mm)",
+  "shortSr": "Pritisne, zatezne i torzione opruge po DIN 17223 / EN 10270-1 i DIN 17224, po crtežu ili uzorku.",
+  "shortEn": "Compression, extension, and torsion springs to DIN 17223 / EN 10270-1 and DIN 17224, from drawing or sample.",
+  "summarySr": "Motamo sve vrste pritisnih, zateznih i torzionih opruga od žice prečnika 0,2 mm do 12 mm. Dovoljno je da pošaljete crtež, mere ili staru oprugu kao uzorak. Radimo od jednog komada do velikih serija, uz izveštaje kontrole i ateste materijala.",
+  "summaryEn": "We coil compression, extension, and torsion springs from Ø 0.2 mm to Ø 12.0 mm wire. Send us a drawing, basic measurements, or an old spring to copy. From a single replacement spring to large production runs, with QC reports and material certificates.",
+  "materialSr": "Patentirana čelična žica DIN 17223 (EN 10270-1), nerđajuća Cr-Ni žica DIN 17224 (EN 10270-3) i DIN 17225",
+  "materialEn": "Patented carbon spring steel DIN 17223 (EN 10270-1), stainless Cr-Ni DIN 17224 (EN 10270-3), and DIN 17225",
+  "dimensionsSr": "Prečnik žice Ø 0,2–12,0 mm · po nacrtu, skici ili staroj opruzi",
+  "dimensionsEn": "Wire diameter Ø 0.2–12.0 mm · coiled to drawing, sketch, or sample",
+  "surfaceFinishSr": "Termička stabilizacija, brušenje čela, cinkovanje, niklovanje ili plastificiranje",
+  "surfaceFinishEn": "Stress-relieving, ground ends, zinc or nickel plating, or powder coat",
+  "standardSr": "DIN 17223 / EN 10270-1 · DIN 17224 / EN 10270-3 · DIN 17225",
+  "standardEn": "DIN 17223 / EN 10270-1 · DIN 17224 / EN 10270-3 · DIN 17225",
+  "variantsSr": [
+    "Cilindrične i konusne pritisne opruge",
+    "Zatezne opruge sa ušicama po DIN standardu ili po meri",
+    "Torzione i oblikovane opruge sa kracima"
+  ],
+  "variantsEn": [
+    "Cylindrical and conical compression springs",
+    "Extension springs with standard or custom end loops",
+    "Torsion springs with custom formed legs"
+  ],
+  "rfqType": "opruge-zica",
+  "rfqMaterial": "DIN 17223 / EN 10270-1",
+  "searchKeywords": [
+    "opruge",
+    "spiralne opruge",
+    "DIN 17223",
+    "DIN 17224",
+    "DIN 17225",
+    "EN 10270-1",
+    "hrom-nikl",
+    "springs"
+  ]
+}

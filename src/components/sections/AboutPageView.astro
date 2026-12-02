@@ -1,0 +1,364 @@
+---
+import { MapPin, ExternalLink, ShieldCheck, Clock, ArrowRight } from 'lucide-react';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT, getRoutes } from '@/i18n/translations';
+import partnersData from '@/data/partners.json';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale].about;
+const routes = getRoutes(locale);
+const schedule = locale === 'sr' ? SITE_CONFIG.contact.scheduleSr : SITE_CONFIG.contact.scheduleEn;
+---
+
+{/* 2-COLUMN DEEP MATTE GRAPHITE HERO (pt-32 lg:pt-36 CLEARANCE BELOW 76px HEADER) */}
+<section
+  data-hero-root
+  class="relative ak-surface-hero text-[#F4F4F5] border-b-2 border-[#43434D] pt-32 lg:pt-36 pb-16 lg:pb-20"
+>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 lg:items-center">
+      {/* Left Column (7 cols): Eyebrow + H1 + Intro Paragraph + Dark-Navy CTA */}
+      <div class="lg:col-span-7 space-y-5">
+        <span
+          data-hero-badge
+          class="block text-xs sm:text-sm font-display font-bold uppercase tracking-[0.14em] text-[#8FA2FF]"
+        >
+          {t.pageBadge}
+        </span>
+        <h1
+          data-hero-heading
+          class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white tracking-tight leading-[1.12]"
+        >
+          {t.heading}
+        </h1>
+        <p data-hero-sub class="text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-[60ch]">
+          {t.lead}
+        </p>
+        <div data-hero-ctas class="pt-2">
+          <a href={routes.rfq} class="ak-btn-primary w-full sm:w-auto justify-center">
+            <span>{locale === 'sr' ? 'Pošalji upit' : 'Send Inquiry'}</span>
+            <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+
+      {/* Right Column (5 cols): Clean Dark Industrial Info-Panel (Zero AI Photo) */}
+      <div class="lg:col-span-5">
+        <div
+          data-hero-visual
+          class="bg-[#141418] border border-[#3E3E48] rounded-lg p-6 md:p-8"
+        >
+          {/* Top Row: Two Clean Typographic Metrics */}
+          <div class="grid grid-cols-2 divide-x divide-[#2A2A32] pb-6 border-b border-[#2A2A32]">
+            <div data-hero-metric class="pr-4 sm:pr-6">
+              <div
+                data-counter="1986"
+                data-counter-start="1946"
+                data-counter-suffix={locale === 'sr' ? '.' : ''}
+                class="font-mono text-3xl sm:text-4xl font-bold text-white tabular-nums leading-none"
+              >
+                {locale === 'sr' ? '1986.' : '1986'}
+              </div>
+              <div class="text-xs sm:text-sm font-medium text-[#8FA2FF] mt-2 leading-snug">
+                {locale === 'sr' ? 'Godina osnivanja (1. jun)' : 'Year founded (June 1)'}
+              </div>
+            </div>
+
+            <div data-hero-metric class="pl-4 sm:pl-6">
+              <div
+                data-counter="40"
+                data-counter-start="0"
+                data-counter-suffix={locale === 'sr' ? ' god.' : ' yrs'}
+                class="font-mono text-3xl sm:text-4xl font-bold text-white tabular-nums leading-none"
+              >
+                {locale === 'sr' ? '40 god.' : '40 yrs'}
+              </div>
+              <div class="text-xs sm:text-sm font-medium text-[#8FA2FF] mt-2 leading-snug">
+                {locale === 'sr' ? 'Rada u Ovčar Banji' : 'Working in Ovčar Banja'}
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Technical Rows: Label Left / Value Right */}
+          <dl class="divide-y divide-[#2A2A32] text-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 py-3.5 pt-5">
+              <dt class="text-[#A1A1AA] shrink-0">
+                {locale === 'sr' ? 'Lokacija pogona' : 'Workshop location'}
+              </dt>
+              <dd class="font-medium text-[#F1F1F3] sm:text-right">
+                Ovčar Banja, 32242 Čačak
+              </dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 py-3.5">
+              <dt class="text-[#A1A1AA] shrink-0">
+                {locale === 'sr' ? 'Obim izrade' : 'Production volume'}
+              </dt>
+              <dd class="font-medium text-[#F1F1F3] sm:text-right">
+                {locale === 'sr' ? 'Od 1 komada do velikih serija' : 'From 1 piece to large batches'}
+              </dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 pt-3.5">
+              <dt class="text-[#A1A1AA] shrink-0">
+                {locale === 'sr' ? 'Standardi i dokazi' : 'Standards & proof'}
+              </dt>
+              <dd class="tech-code text-xs sm:text-[13px] font-semibold text-[#F1F1F3] sm:text-right">
+                {locale === 'sr'
+                  ? 'MP-026/03 · Atest 162/4 · DIN / EN'
+                  : 'MP-026/03 · Cert 162/4 · DIN / EN'}
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* SECTION 1: ZIG-ZAG CHRONOLOGICAL TIMELINE 1986–2026 ON PURE WHITE ARCHITECTURAL BAND */}
+<section class="relative ak-surface-white text-[#111113] border-b-2 border-[#B4B4BE] py-20 lg:py-24">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div data-reveal-header class="max-w-3xl space-y-3">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h2
+        data-cnc-heading
+        class="font-display text-3xl sm:text-4xl font-bold text-[#111113] tracking-tight"
+      >
+        {t.sec1Heading}
+      </h2>
+    </div>
+
+    <div class="relative">
+      {/* Vertical Track Line (Left Rail on Mobile, Centered on Desktop) */}
+      <div
+        class="absolute left-3.5 lg:left-1/2 lg:-translate-x-1/2 top-2 bottom-2 w-[2px] bg-[#D0D0D8]"
+        aria-hidden="true"
+      >
+      </div>
+
+      <div class="space-y-8 lg:space-y-10">
+        {
+          t.timeline.map((item, idx) => {
+            const isLeft = idx % 2 === 0;
+            return (
+              <div
+                data-reveal-grid
+                class="relative pl-10 lg:pl-0 lg:grid lg:grid-cols-2 lg:gap-16 lg:items-start"
+              >
+                {/* Mobile Node + Short Horizontal Connector */}
+                <span
+                  class="lg:hidden absolute left-[7px] top-7 size-4 rounded-full bg-[#1B2475] ring-4 ring-white z-10"
+                  aria-hidden="true"
+                />
+                <span
+                  class="lg:hidden absolute left-[23px] top-[35px] w-4 h-[2px] bg-[#D0D0D8]"
+                  aria-hidden="true"
+                />
+
+                {/* Desktop Center Node + Alternating Horizontal Connector */}
+                <span
+                  class="hidden lg:block absolute left-1/2 top-7 -translate-x-1/2 size-4 rounded-full bg-[#1B2475] ring-4 ring-white z-10"
+                  aria-hidden="true"
+                />
+                <span
+                  class:list={[
+                    'hidden lg:block absolute top-[35px] h-[2px] w-8 bg-[#D0D0D8]',
+                    isLeft ? 'right-1/2' : 'left-1/2',
+                  ]}
+                  aria-hidden="true"
+                />
+
+                <article
+                  data-reveal-card
+                  class:list={[
+                    'ak-card p-6 sm:p-7 flex flex-col gap-3.5',
+                    isLeft ? 'lg:col-start-1' : 'lg:col-start-2',
+                  ]}
+                >
+                  <div class="flex items-baseline justify-between gap-2 pb-3 border-b-[1.5px] border-[#C2C2CC]">
+                    <span class="font-mono text-2xl sm:text-3xl font-bold text-[#1B2475]">
+                      {item.year}
+                    </span>
+                    <span class="tech-code text-xs font-semibold text-[#4A4A52] text-right">
+                      {item.tag}
+                    </span>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-[#111113] leading-snug">
+                    {item.title}
+                  </h3>
+                  <p class="text-sm text-[#4A4A52] leading-relaxed">{item.body}</p>
+                </article>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* SECTION 2: B2B COOPERATION & OEM PARTNERS ON NEUTRAL DARK GRAPHITE (#121215) */}
+<section
+  id="partneri"
+  class="relative ak-surface-graphite text-[#F4F4F5] border-b-2 border-[#43434D] py-20 lg:py-24 scroll-mt-24"
+>
+  <div data-draw-line class="ak-section-seam ak-section-seam-dark" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+    <div data-reveal-header class="max-w-3xl space-y-3">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h2
+        data-cnc-heading
+        class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight"
+      >
+        {t.sec2Heading}
+      </h2>
+      <p data-cnc-lead class="text-base text-[#A1A1AA] leading-relaxed max-w-[60ch]">
+        {t.sec2Lead}
+      </p>
+    </div>
+
+    <div data-reveal-grid class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {
+        partnersData.cooperationTracks.map((track) => (
+          <article
+            data-reveal-card
+            class="ak-card-dark p-6 sm:p-7 space-y-3"
+          >
+            <div class="flex items-center justify-between gap-2 pb-3 border-b-[1.5px] border-[#3E3E48]">
+              <span class="tech-code text-xs font-bold px-2.5 py-1 rounded bg-[#1B2475] text-white">
+                {track.code}
+              </span>
+              <span class="tech-code text-xs font-semibold text-[#A1A1AA]">
+                {locale === 'sr' ? track.deliverySr : track.deliveryEn}
+              </span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">
+              {locale === 'sr' ? track.sectorSr : track.sectorEn}
+            </h3>
+            <p class="text-sm text-[#A1A1AA] leading-relaxed">
+              {locale === 'sr' ? track.scopeSr : track.scopeEn}
+            </p>
+          </article>
+        ))
+      }
+    </div>
+
+    {/* Balanced 2-Column Deep Matte Graphite NDA & OEM Protection Banner */}
+    <div
+      data-cnc-frame
+      class="rounded-xl bg-[#18181B] border-[1.5px] border-[#454550] p-6 sm:p-8 text-[#F4F4F5] flex flex-col lg:flex-row lg:items-center justify-between gap-6 shadow-lg"
+    >
+      <div class="flex items-start gap-4 lg:max-w-[65%]">
+        <div class="size-11 rounded-lg bg-[#242429] border-[1.5px] border-[#454550] flex items-center justify-center text-[#E4E4E7] shrink-0 mt-0.5">
+          <ShieldCheck className="size-5" aria-hidden="true" />
+        </div>
+        <div class="space-y-1.5">
+          <div class="font-display text-base font-bold text-white">
+            {locale === 'sr'
+              ? 'Poverljivost vaših crteža i nacrta'
+              : 'Confidentiality of your drawings'}
+          </div>
+          <p class="text-sm text-[#A1A1AA] leading-relaxed max-w-[62ch]">{t.partnersNote}</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-3 w-full lg:w-auto shrink-0">
+        <span class="tech-code text-xs font-semibold px-3 py-2.5 rounded-md bg-[#242429] border-[1.5px] border-[#454550] text-[#E4E4E7] text-center w-full sm:w-auto">
+          {locale === 'sr' ? 'Čuvanje nacrta' : 'Private CAD handling'}
+        </span>
+        <a href={routes.rfq} class="ak-btn-primary w-full sm:w-auto justify-center">
+          <span>{locale === 'sr' ? 'Pošalji upit' : 'Send Inquiry'}</span>
+          <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* SECTION 3: OVČAR BANJA PLANT LOCATION + FULL-COLOR GOOGLE MAP ON NEUTRAL LIGHT GRAY (#ECECEF) */}
+<section class="relative ak-surface-neutral text-[#111113] py-20 lg:py-24">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-stretch">
+      <div class="lg:col-span-5 bg-white border-[1.5px] border-[#B8B8C2] text-[#111113] rounded-xl p-6 sm:p-8 shadow-sm flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+          <h2
+            data-cnc-heading
+            class="font-display text-2xl sm:text-3xl font-bold text-[#111113] tracking-tight"
+          >
+            {t.sec3Heading}
+          </h2>
+          <p data-cnc-lead class="text-sm sm:text-base text-[#4A4A52] leading-relaxed">
+            {t.sec3Lead}
+          </p>
+
+          <div class="pt-4 space-y-4 border-t-[1.5px] border-[#C2C2CC] text-sm">
+            <div class="flex items-start gap-3">
+              <MapPin className="size-5 text-[#1B2475] shrink-0 mt-0.5" aria-hidden="true" />
+              <div>
+                <div class="font-display font-bold text-[#111113]">
+                  {locale === 'sr'
+                    ? SITE_CONFIG.workshop.fullAddressSr
+                    : SITE_CONFIG.workshop.fullAddressEn}
+                </div>
+                <p class="text-xs text-[#4A4A52] mt-1 leading-relaxed">
+                  {locale === 'sr'
+                    ? SITE_CONFIG.workshop.accessNoteSr
+                    : SITE_CONFIG.workshop.accessNoteEn}
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 pt-3 border-t-[1.5px] border-[#C2C2CC]">
+              <Clock className="size-4 text-[#1B2475] shrink-0 mt-1" aria-hidden="true" />
+              <dl class="space-y-1 text-xs flex-1">
+                {schedule.map((row) => (
+                  <div class="flex items-center justify-between gap-3">
+                    <dt class="text-[#4A4A52]">{row.days}</dt>
+                    <dd class="tech-code font-semibold text-[#111113]">{row.hours}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href={SITE_CONFIG.workshop.googleMapsDirectUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="ak-btn-primary w-full justify-center"
+        >
+          <span>{locale === 'sr' ? 'Otvori rutu u Google Mapama' : 'Open Route in Google Maps'}</span>
+          <ExternalLink className="size-4" aria-hidden="true" />
+        </a>
+      </div>
+
+      {/* Clean Natural Full-Color Google Map Card (NO dark dimming filter) */}
+      <div
+        data-cnc-frame
+        class="lg:col-span-7 rounded-xl border-[1.5px] border-[#B8B8C2] bg-white shadow-sm overflow-hidden min-h-[380px]"
+      >
+        <iframe
+          title={t.sec3Heading}
+          src={
+            locale === 'sr'
+              ? SITE_CONFIG.workshop.googleMapsEmbedUrlSr
+              : SITE_CONFIG.workshop.googleMapsEmbedUrlEn
+          }
+          width="100%"
+          height="100%"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="w-full h-full min-h-[380px] border-0 block"
+        >
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>

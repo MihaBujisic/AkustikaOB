@@ -1,0 +1,85 @@
+---
+import { getCollection } from 'astro:content';
+import type { Locale } from '@/config/site';
+import { UI_TEXT, formatCategoryCode, getRoutes } from '@/i18n/translations';
+import CatalogExplorer, {
+  type CatalogCategoryTab,
+  type CatalogItemData,
+} from '@/components/islands/CatalogExplorer';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale].catalog;
+const routes = getRoutes(locale);
+
+const rawCategories = await getCollection('categories');
+const rawItems = await getCollection('items');
+
+const sortedCategories = [...rawCategories].sort((a, b) => a.data.order - b.data.order);
+const sortedItems = rawItems
+  .filter((it) => !it.id.includes('ormari-za-dokumentaciju'))
+  .sort((a, b) => a.data.order - b.data.order);
+
+const categoryTabs: CatalogCategoryTab[] = sortedCategories.map((cat) => ({
+  slug: cat.data.slug,
+  code: formatCategoryCode(cat.data.order, locale),
+  navLabel: locale === 'sr' ? cat.data.navShortSr : cat.data.navShortEn,
+  title: locale === 'sr' ? cat.data.titleSr : cat.data.titleEn,
+  count: sortedItems.filter((it) => it.data.categorySlug === cat.data.slug).length,
+}));
+
+const catalogItemsData: CatalogItemData[] = sortedItems.map((it) => ({
+  ...it.data,
+}));
+---
+
+{/* DARK BANNER HEADER WITH SUBTLY DARKENED WORKSHOP BACKGROUND */}
+<section data-hero-root class="relative ak-catalog-banner text-[#F4F4F5] pt-32 lg:pt-36 pb-12 lg:pb-16 border-b border-[#3E3E48]">
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl space-y-3">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h1
+        data-hero-heading
+        class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white tracking-tight"
+      >
+        {t.heading}
+      </h1>
+      <p data-hero-sub class="text-base sm:text-lg text-[#E4E4E7] leading-relaxed max-w-[58ch]">
+        {t.lead}
+      </p>
+    </div>
+  </div>
+</section>
+
+{/* INTERACTIVE VISUAL CATALOG ON NEUTRAL DARK GRAPHITE (#121215) + CENTERED 2-COL MODAL + 120ms LIGHTBOX */}
+<CatalogExplorer
+  client:load
+  locale={locale}
+  categories={categoryTabs}
+  items={catalogItemsData}
+/>
+
+{/* STATIC PAGEFIND INDEXING CORPUS */}
+<div class="visually-hidden" aria-hidden="true">
+  {
+    catalogItemsData.map((it) => (
+      <article>
+        <h2>
+          <a href={`${routes.products}?detalj=${it.id}`}>
+            {it.code}: {locale === 'sr' ? it.nameSr : it.nameEn}
+          </a>
+        </h2>
+        <p>{locale === 'sr' ? it.summarySr : it.summaryEn}</p>
+        <p>
+          {locale === 'sr' ? it.materialSr : it.materialEn} ·{' '}
+          {locale === 'sr' ? it.dimensionsSr : it.dimensionsEn} ·{' '}
+          {locale === 'sr' ? it.standardSr : it.standardEn}
+        </p>
+        <p>{it.searchKeywords.join(' ')}</p>
+      </article>
+    ))
+  }
+</div>

@@ -1,0 +1,327 @@
+---
+import { getCollection } from 'astro:content';
+import { ArrowRight, Phone } from 'lucide-react';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT, getRoutes } from '@/i18n/translations';
+import HeroThreeStudio from '@/components/islands/HeroThreeStudio';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const tHero = UI_TEXT[locale].hero;
+const tSec = UI_TEXT[locale].homeSections;
+const routes = getRoutes(locale);
+
+const rawCategories = await getCollection('categories');
+const categories = [...rawCategories].sort((a, b) => a.data.order - b.data.order);
+---
+
+{/* BLOCK 1: DEEP MATTE GRAPHITE HERO (#18181B -> #0C0C0E) — FULL 100svh DESKTOP HEIGHT */}
+<section
+  data-hero-root
+  class="relative ak-surface-hero text-[#F4F4F5] border-b-2 border-[#43434D] pt-32 pb-16 lg:min-h-[100svh] lg:pt-[76px] lg:pb-0 lg:flex lg:items-center"
+>
+  <div class="w-full max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8 lg:py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 lg:items-center">
+      {/* Left Column: Clean & Focused Workshop Copy + Matte #1B2475 CTA */}
+      <div class="lg:col-span-6 flex flex-col justify-center">
+        <div class="space-y-6">
+          <div data-hero-badge class="inline-flex items-center gap-3">
+            <span
+              data-draw-line
+              class="block w-8 h-[3px] bg-[#1B2475] shrink-0"
+              aria-hidden="true"
+            ></span>
+            <span class="text-sm md:text-base font-semibold tracking-wide text-[#E4E4E7]">
+              {tHero.badge}
+            </span>
+          </div>
+
+          <h1
+            data-hero-heading
+            class="font-display text-3xl sm:text-4xl lg:text-[2.85rem] font-bold tracking-tight text-white leading-[1.08]"
+          >
+            {tHero.title}
+          </h1>
+
+          <p
+            data-hero-sub
+            class="text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-[54ch]"
+          >
+            {tHero.subtitle}
+          </p>
+
+          <div
+            data-hero-ctas
+            class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1 w-full sm:w-auto"
+          >
+            <a href={routes.rfq} class="ak-btn-primary w-full sm:w-auto justify-center">
+              <span>{tHero.ctaPrimary}</span>
+              <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+            </a>
+
+            <a href={routes.products} class="ak-btn-secondary-dark w-full sm:w-auto justify-center">
+              <span>{tHero.ctaSecondary}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Right Column: Interactive HDRI-Lit Three.js PBR 3D Studio (LOCKED / UNTOUCHED) */}
+      <div data-hero-visual class="lg:col-span-6 flex">
+        <HeroThreeStudio client:visible locale={locale} />
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* BLOCK 2: PROIZVODI — PURE WHITE ARCHITECTURAL BAND (#FFFFFF -> #F4F4F5) */}
+<section class="relative ak-surface-white text-[#111113] border-b-2 border-[#B4B4BE] py-20 lg:py-24">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div
+      data-reveal-header
+      class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12"
+    >
+      <div class="max-w-2xl space-y-3">
+        <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+        <h2
+          data-cnc-heading
+          class="font-display text-3xl sm:text-4xl font-bold text-[#111113] tracking-tight"
+        >
+          {tSec.catalogHeading}
+        </h2>
+        <p data-cnc-lead class="text-base text-[#4A4A52] leading-relaxed max-w-[60ch]">
+          {tSec.catalogLead}
+        </p>
+      </div>
+
+      <a
+        href={routes.products}
+        class="ak-btn-primary w-full sm:w-auto justify-center self-start lg:self-auto shrink-0"
+      >
+        <span>{tSec.catalogAllCta}</span>
+        <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+      </a>
+    </div>
+
+    <div data-reveal-grid class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+      {
+        categories.map((cat) => {
+          const title = locale === 'sr' ? cat.data.titleSr : cat.data.titleEn;
+          const desc = locale === 'sr' ? cat.data.shortSr : cat.data.shortEn;
+          return (
+            <a
+              data-reveal-card
+              href={`${routes.products}?kat=${cat.data.slug}`}
+              class="ak-card group flex flex-col p-3.5 overflow-hidden"
+            >
+              <div
+                data-cnc-frame
+                class="relative aspect-[16/10] bg-[#F3F3F5] border-[1.5px] border-[#C2C2CC] rounded-lg overflow-hidden p-4 flex items-center justify-center"
+              >
+                <img
+                  src={cat.data.studioImage}
+                  alt={title}
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                  class="ak-card-media max-w-full max-h-full object-contain"
+                />
+              </div>
+
+              <div class="px-2 pt-4 pb-2 flex-1 flex flex-col justify-between gap-4">
+                <div class="space-y-2">
+                  <h3 class="font-display text-lg sm:text-xl font-bold text-[#111113] group-hover:text-[#1B2475] transition-colors leading-snug">
+                    {title}
+                  </h3>
+                  <p class="text-sm text-[#4A4A52] leading-relaxed line-clamp-2">{desc}</p>
+                </div>
+
+                <div class="inline-flex items-center gap-1.5 font-display text-sm font-semibold text-[#1B2475] pt-1">
+                  <span>{tSec.catalogCardCta}</span>
+                  <ArrowRight
+                    className="size-4 text-[#1B2475] transition-transform duration-200 group-hover:translate-x-1"
+                    aria-hidden="true"
+                  />
+                </div>
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+{/* BLOCK 3: KAKO IDE IZRADA U NAŠEM POGONU — DEEP NEUTRAL GRAPHITE (#121215) + 01->04 TIMELINE (NO PHOTOS, EXACT COPY) */}
+<section
+  data-pipeline-root
+  class="relative ak-surface-graphite text-[#F4F4F5] border-b-2 border-[#43434D] py-20 lg:py-24"
+>
+  <div data-draw-line class="ak-section-seam ak-section-seam-dark" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div data-reveal-header class="max-w-2xl space-y-3 mb-14">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h2
+        data-cnc-heading
+        class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight"
+      >
+        {tSec.processHeading}
+      </h2>
+      <p data-cnc-lead class="text-base text-[#A1A1AA] leading-relaxed max-w-[60ch]">
+        {tSec.processLead}
+      </p>
+    </div>
+
+    <div class="relative">
+      {/* Desktop SVG DrawSVG Connecting Line (01 -> 02 -> 03 -> 04 guaranteed 100%) */}
+      <div
+        class="hidden lg:block absolute top-11 left-[9%] right-[9%] h-4 pointer-events-none z-0"
+        aria-hidden="true"
+      >
+        <svg class="w-full h-full overflow-visible" viewBox="0 0 1000 16" preserveAspectRatio="none">
+          <line
+            data-pipeline-dashed-line
+            x1="0"
+            y1="8"
+            x2="1000"
+            y2="8"
+            stroke="#454550"
+            stroke-width="2.5"
+            stroke-dasharray="6 6"
+          />
+          <line
+            data-pipeline-svg-line
+            x1="0"
+            y1="8"
+            x2="1000"
+            y2="8"
+            stroke="#A1A1AA"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <div data-reveal-grid class="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {
+          tSec.processStages.map((stage) => (
+            <article
+              data-reveal-card
+              data-pipeline-card
+              data-pipeline-step={stage.step}
+              class="ak-card-dark p-6 transition-colors duration-300 flex flex-col gap-4"
+            >
+              <div class="flex items-center justify-between">
+                <span
+                  data-pipeline-node
+                  data-pipeline-step={stage.step}
+                  class="size-11 rounded-lg border-2 border-[#454550] bg-[#121215] text-[#E4E4E7] tech-code text-base font-bold inline-flex items-center justify-center transition-all duration-300"
+                >
+                  {stage.step}
+                </span>
+                <span class="tech-code text-xs font-semibold text-[#A1A1AA]">
+                  OVČAR BANJA
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-white leading-snug">
+                {stage.title}
+              </h3>
+              <p class="text-sm text-[#A1A1AA] leading-relaxed">{stage.desc}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="mt-10 flex justify-start">
+      <a href={routes.production} class="ak-btn-primary w-full sm:w-auto justify-center">
+        <span>{tSec.processCta}</span>
+        <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+      </a>
+    </div>
+  </div>
+</section>
+
+{/* BLOCK 4: PATENTI, ATESTI I STANDARDI — NEUTRAL LIGHT GRAY (#ECECEF) WITH 4 CLEAN WHITE CARDS */}
+<section class="relative ak-surface-neutral text-[#111113] border-b-2 border-[#B4B4BE] py-20 lg:py-24">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div data-reveal-header class="max-w-2xl space-y-3 mb-12">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h2
+        data-cnc-heading
+        class="font-display text-3xl sm:text-4xl font-bold text-[#111113] tracking-tight"
+      >
+        {tSec.proofsHeading}
+      </h2>
+      <p data-cnc-lead class="text-base text-[#4A4A52] leading-relaxed max-w-[60ch]">
+        {tSec.proofsLead}
+      </p>
+    </div>
+
+    <div data-reveal-grid class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {
+        SITE_CONFIG.credentials.map((cred) => {
+          const code = locale === 'sr' ? cred.code : cred.codeEn;
+          const title = locale === 'sr' ? cred.titleSr : cred.titleEn;
+          const summary = locale === 'sr' ? cred.summarySr : cred.summaryEn;
+          return (
+            <article data-reveal-card class="ak-card p-6 flex flex-col items-start gap-3.5">
+              <span class="tech-code text-xs font-semibold px-2.5 py-1 rounded bg-[#F1F1F3] border border-[#C8C8CE] text-[#4A4A52]">
+                {code}
+              </span>
+              <h3 class="font-display text-lg font-bold text-[#111113] leading-snug">{title}</h3>
+              <p class="text-sm text-[#4A4A52] leading-relaxed">{summary}</p>
+            </article>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+{/* BLOCK 5: FINAL CTA BANNER — CLEAN DARK #141418 CARD INSIDE NEUTRAL ZONE */}
+<section class="relative ak-surface-neutral py-14 lg:py-20">
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div
+      data-cnc-frame
+      class="relative overflow-hidden rounded-xl bg-[#141418] border-[1.5px] border-[#3E3E48] pl-8 pr-6 py-8 sm:pl-12 sm:pr-10 sm:py-11 text-[#F4F4F5] shadow-2xl"
+    >
+      <span class="absolute inset-y-0 left-0 w-1 bg-[#1B2475]" aria-hidden="true"></span>
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="max-w-xl space-y-3">
+          <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+          <h2
+            data-cnc-heading
+            class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight"
+          >
+            {tSec.ctaHeading}
+          </h2>
+          <p data-cnc-lead class="text-base text-[#A1A1AA] leading-relaxed">
+            {tSec.ctaLead}
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
+          <a href={routes.rfq} class="ak-btn-primary w-full sm:w-auto justify-center">
+            <span>{tSec.ctaPrimary}</span>
+            <ArrowRight className="ak-arrow size-4" aria-hidden="true" />
+          </a>
+
+          <a
+            href={SITE_CONFIG.contact.phoneHref}
+            class="ak-btn-secondary-dark font-mono text-sm w-full sm:w-auto justify-center"
+          >
+            <Phone className="size-4 text-[#A1A1AA] shrink-0" aria-hidden="true" />
+            <span>{SITE_CONFIG.contact.phoneDisplay}</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

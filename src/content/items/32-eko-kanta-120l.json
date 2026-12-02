@@ -1,0 +1,50 @@
+{
+  "id": "eko-kanta-120l",
+  "order": 32,
+  "categorySlug": "specijalna-oprema",
+  "code": "EKO-120L",
+  "image": "/images/products/eko-kanta-120l.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/eko-kanta-120l.webp"
+  ],
+  "chipSr": "Č.0147 (2–3 mm) · 120 L · 5 boja",
+  "chipEn": "DC03 (2–3 mm) · 120 L · 5 Colors",
+  "nameSr": "Eko kanta za reciklažu 120 L",
+  "nameEn": "120 L Eco-Recycling Bin",
+  "shortSr": "Trodelna metalna kanta od debelog lima (2–3 mm) za kese od 120 L, u 5 boja za razvrstavanje otpada.",
+  "shortEn": "3-part heavy-gauge 2–3 mm steel stand for 120 L recycling bags in 5 sorting colors.",
+  "summarySr": "Čvrsta spoljna EKO kanta od čeličnog lima Č.0147 (DC03) debljine 2 mm i 3 mm. Sklapa se iz 3 dela (gornji prsten sa poklopcem, noseći stub i donji perforirani prsten) i prima kese od 120 litara. Farba se u 5 boja reciklaže.",
+  "summaryEn": "Sturdy outdoor recycling stand made from 2 mm and 3 mm DC03 steel in three bolted parts (hinged lid ring, upright post, and perforated bottom basket) for 120-litre bags. Available in 5 standard sorting colors.",
+  "materialSr": "Čelični lim Č.0147 / DC03 debljine 2,0 mm i 3,0 mm",
+  "materialEn": "Heavy-gauge DC03 steel sheet (2.0 mm and 3.0 mm)",
+  "dimensionsSr": "Za kese od 120 litara · trodelna montažna konstrukcija",
+  "dimensionsEn": "120-litre bag capacity · 3-piece bolted assembly",
+  "surfaceFinishSr": "Spoljašnje plastificiranje u komori u 5 standardnih boja za selekciju otpada",
+  "surfaceFinishEn": "Outdoor oven powder coat in 5 standard recycling colors",
+  "standardSr": "Boje za primarnu selekciju otpada",
+  "standardEn": "Standard primary waste-sorting colors",
+  "variantsSr": [
+    "Plava: za papir",
+    "Žuta: za PET ambalažu i plastiku",
+    "Crvena: za limenke (Al ambalažu)",
+    "Zelena: za staklo",
+    "Siva: za metal i ostali otpad"
+  ],
+  "variantsEn": [
+    "Blue: paper",
+    "Yellow: PET and plastics",
+    "Red: aluminum cans",
+    "Green: glass",
+    "Grey: metal and general waste"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "eko kanta",
+    "EkoKanta",
+    "reciklaža",
+    "120 L",
+    "komunalna oprema",
+    "Č.0147"
+  ]
+}

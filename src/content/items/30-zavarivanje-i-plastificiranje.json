@@ -1,0 +1,42 @@
+{
+  "id": "zavarivanje-i-plastificiranje",
+  "order": 30,
+  "categorySlug": "cnc-obrada-usluge",
+  "code": "ZAV-RAL",
+  "image": "/images/products/zavarivanje-i-plastificiranje.webp",
+  "chipSr": "Lasersko zavarivanje · RAL komora",
+  "chipEn": "Laser Welding · RAL Oven",
+  "nameSr": "Lasersko i tačkasto zavarivanje i plastificiranje u komori",
+  "nameEn": "Laser and Spot Welding plus Oven Powder Coating",
+  "shortSr": "Čisto zavarivanje čelika i prohroma bez krivljenja lima i elektrostatičko plastificiranje po RAL karti.",
+  "shortEn": "Clean steel and stainless welding with minimal warping plus chamber-cured RAL powder coating.",
+  "summarySr": "U istom pogonu radimo lasersko zavarivanje tankog i prohromskog lima (uz poliranje prohroma do sjaja ogledala), tačkasto zavarivanje (punktovanje) i elektrostatičko plastificiranje u prahu sa pečenjem u komori. Primamo i uslužno farbanje donetih delova.",
+  "summaryEn": "In our own shop we handle laser welding on thin steel and stainless (with mirror polishing on AISI 304), resistance spot welding, and electrostatic powder coating baked in our oven. You can also bring in parts just for welding or coating.",
+  "materialSr": "Čelik DC03/DC04, prohrom AISI 304 (Č.4580), aluminijum i žičani delovi",
+  "materialEn": "DC03/DC04 steel, AISI 304 stainless, aluminum, and wire parts",
+  "dimensionsSr": "Pojedinačni delovi i sklopljeni ormari ili kućišta (od 1 komada do serije)",
+  "dimensionsEn": "Single brackets up to welded cabinets and housings (1 piece to batches)",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti): mat, polusjaj, sjaj, fina i gruba struktura",
+  "surfaceFinishEn": "Electrostatic powder coating baked in our oven: matte, semi-gloss, gloss, fine, and coarse texture in RAL colors",
+  "standardSr": "Pečenje praha u komori na 180–200 °C",
+  "standardEn": "Oven curing at 180–200 °C",
+  "variantsSr": [
+    "Lasersko zavarivanje vidljivih spojeva i poliranje prohroma do ogledala",
+    "Tačkasto zavarivanje (punktovanje) limova i žice",
+    "Uslužno elektrostatičko plastificiranje u prahu po RAL karti"
+  ],
+  "variantsEn": [
+    "Clean laser welding and mirror polishing on stainless steel",
+    "Spot welding of sheet metal and wire",
+    "Contract electrostatic powder coating in RAL Classic colors"
+  ],
+  "rfqType": "usluzna-cnc",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "lasersko zavarivanje",
+    "punktovanje",
+    "plastificiranje",
+    "RAL",
+    "poliranje prohroma"
+  ]
+}

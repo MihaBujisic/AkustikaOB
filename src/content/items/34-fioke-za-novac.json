@@ -1,0 +1,42 @@
+{
+  "id": "fioke-za-novac",
+  "order": 34,
+  "categorySlug": "specijalna-oprema",
+  "code": "POS-CASH",
+  "image": "/images/products/fioke-za-novac.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/fioke-za-novac.webp"
+  ],
+  "chipSr": "Dekapirani lim · 2 veličine",
+  "chipEn": "Pickled Steel · 2 Sizes",
+  "nameSr": "Fioke za novac (cash driveri)",
+  "nameEn": "Metal Cash Drawers (POS Cash Drivers)",
+  "shortSr": "Čvrste metalne fioke za novac od dekapiranog lima za fiskalne kase i pulteve, u dve veličine.",
+  "shortEn": "Sturdy powder-coated steel cash drawers for fiscal registers and counters, in two sizes.",
+  "summarySr": "Metalne fioke za novac za fiskalne kase i naplatna mesta u prodavnicama i lokalima. Pravimo ih od dekapiranog lima sa metalnim klizačima i bravicom, u dve standardne veličine.",
+  "summaryEn": "Durable metal cash drawers for fiscal registers and checkout counters in shops and cafes. Built from pickled DC03 steel with steel runners and a key lock, in two standard footprints.",
+  "materialSr": "Dekapirani čelični lim Č.0147 / DC03",
+  "materialEn": "Pickled cold-rolled steel DC03",
+  "dimensionsSr": "Dve standardne veličine kućišta fioke",
+  "dimensionsEn": "Two standard POS drawer sizes",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori (RAL 7035 / RAL 9005)",
+  "surfaceFinishEn": "Oven powder coating (RAL 7035 / RAL 9005)",
+  "standardSr": "Metalni klizači i brava za svakodnevnu upotrebu",
+  "standardEn": "Metal slides and lock built for daily retail use",
+  "variantsSr": [
+    "Manja fioka za novac",
+    "Veća fioka za naplatne pulteve"
+  ],
+  "variantsEn": [
+    "Compact cash drawer",
+    "Full-size checkout cash drawer"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "fioke za novac",
+    "fiokeZaNovac",
+    "cash driver",
+    "fiskalne kase"
+  ]
+}

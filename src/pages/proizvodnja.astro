@@ -1,0 +1,19 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductionPageView from '@/components/sections/ProductionPageView.astro';
+import { buildFaqSchema } from '@/data/faq';
+---
+
+<BaseLayout
+  locale="sr"
+  title="Proizvodnja: CNC probijanje i plastificiranje"
+  description="Obrada lima i žice u Ovčar Banji: Trumpf CNC probijanje, plazma, savijanje do 2000 mm, zavarivanje, opruge DIN 17223 i plastificiranje po RAL karti."
+  canonicalPath="/proizvodnja/"
+  breadcrumbs={[
+    { name: 'Početna', path: '/' },
+    { name: 'Proizvodnja', path: '/proizvodnja/' },
+  ]}
+  extraSchema={[buildFaqSchema('sr')]}
+>
+  <ProductionPageView locale="sr" />
+</BaseLayout>

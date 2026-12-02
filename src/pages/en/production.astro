@@ -1,0 +1,19 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductionPageView from '@/components/sections/ProductionPageView.astro';
+import { buildFaqSchema } from '@/data/faq';
+---
+
+<BaseLayout
+  locale="en"
+  title="Production: CNC Punching & Powder Coating"
+  description="Sheet metal and wire work in Ovčar Banja: Trumpf CNC punching, plasma cutting, 2000 mm bending, laser welding, DIN springs, and oven RAL coating."
+  canonicalPath="/en/production/"
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: 'Production', path: '/en/production/' },
+  ]}
+  extraSchema={[buildFaqSchema('en')]}
+>
+  <ProductionPageView locale="en" />
+</BaseLayout>

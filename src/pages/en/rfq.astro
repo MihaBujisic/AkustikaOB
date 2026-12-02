@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import RfqPageView from '@/components/sections/RfqPageView.astro';
+
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '';
+---
+
+<BaseLayout
+  locale="en"
+  title="Request a Quote: Custom Metal Parts & CNC"
+  description="Attach DXF, DWG, STEP, PDF files or a paper sketch photo up to 20 MB and get pricing and lead time from Ovčar Banja. From 1 piece to serial batches."
+  canonicalPath="/en/rfq/"
+  includeTurnstile={Boolean(turnstileSiteKey)}
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: 'Request a Quote', path: '/en/rfq/' },
+  ]}
+>
+  <RfqPageView locale="en" turnstileSiteKey={turnstileSiteKey} />
+</BaseLayout>

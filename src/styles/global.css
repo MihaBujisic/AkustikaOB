@@ -1,0 +1,841 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", "IBM Plex Sans", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* =========================================================================
+   * PURE NEUTRAL ARCHITECTURAL PALETTE (SHARP INDUSTRIAL LINEWORK)
+   * Deep Black / Dark Graphite: #18181B -> #0C0C0E, #121215
+   * Dark Sections / Cards / Dividers: #43434D / #454550 (hover #8E8E9B) / #3E3E48
+   * Pure White Sections & Cards: #FFFFFF -> #F4F4F5
+   * Light Sections / Cards / Dividers: #B4B4BE / #B8B8C2 / #C2C2CC
+   * Dark Typography: #111113 headings, #4A4A52 body
+   * Light Typography on Dark: #F4F4F5 headings, #A1A1AA / #D4D4D8 body
+   * Single Brand Accent (Exact Untouched Logo Navy): #1B2475 (hover #131A57)
+   * ========================================================================= */
+  --color-obsidian: #0C0C0E;
+  --color-graphite: #121215;
+  --color-graphite-alt: #18181B;
+  --color-graphite-card: #1C1C20;
+  --color-graphite-elevated: #242429;
+  --color-graphite-border: #454550;
+
+  --color-surface-white: #FFFFFF;
+  --color-surface-mist: #F4F4F5;
+  --color-surface-header: #F1F1F3;
+  --color-surface-neutral: #ECECEF;
+  --color-surface-neutral-alt: #E4E4E7;
+  --color-border-neutral: #B8B8C2;
+  --color-border-header: #B4B4BE;
+
+  --color-ink: #111113;
+  --color-ink-muted: #4A4A52;
+
+  --color-brand-navy: #1B2475;
+  --color-brand-navy-hover: #131A57;
+}
+
+:root {
+  --surface-obsidian: #0C0C0E;
+  --surface-graphite: #121215;
+  --surface-graphite-alt: #18181B;
+  --surface-graphite-card: #1C1C20;
+  --surface-graphite-elevated: #242429;
+
+  --surface-white: #FFFFFF;
+  --surface-mist: #F4F4F5;
+  --surface-header: #F1F1F3;
+  --surface-neutral: #ECECEF;
+  --surface-neutral-alt: #E4E4E7;
+
+  --border-dark-section: #43434D;
+  --border-dark-card: #454550;
+  --border-dark-card-hover: #8E8E9B;
+  --border-dark-divider: #3E3E48;
+
+  --border-light-section: #B4B4BE;
+  --border-light-card: #B8B8C2;
+  --border-light-divider: #C2C2CC;
+
+  --ink-primary: #111113;
+  --ink-secondary: #4A4A52;
+  --ink-on-dark: #F4F4F5;
+  --ink-muted-dark: #A1A1AA;
+
+  --brand-navy: #1B2475;
+  --brand-navy-hover: #131A57;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--surface-obsidian);
+    color: var(--ink-on-dark);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--surface-obsidian);
+    color: var(--ink-on-dark);
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid #71717A;
+    outline-offset: 2px;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -5rem;
+    z-index: 200;
+    padding: 0.75rem 1.25rem;
+    background: var(--brand-navy);
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-weight: 600;
+    border-radius: 6px;
+    transition: top 0.16s ease;
+  }
+
+  .skip-link:focus {
+    top: 1rem;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tech-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp 0px-blur neutral hairline for untouched dark-blue logo on dark graphite footer */
+.ak-footer-logo-edge {
+  filter:
+    drop-shadow(0.55px 0 0 rgba(228, 228, 231, 0.5))
+    drop-shadow(-0.55px 0 0 rgba(228, 228, 231, 0.5))
+    drop-shadow(0 0.55px 0 rgba(228, 228, 231, 0.5))
+    drop-shadow(0 -0.55px 0 rgba(228, 228, 231, 0.5));
+}
+
+/* =========================================================================
+ * Neutral Architectural Surfaces & Animated 2px Section Seams
+ * ========================================================================= */
+.ak-surface-hero {
+  background: linear-gradient(160deg, #18181B 0%, #0C0C0E 100%);
+}
+
+.ak-surface-graphite {
+  background-color: #121215;
+}
+
+.ak-surface-graphite-alt {
+  background-color: #18181B;
+}
+
+.ak-surface-white {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F4F5 100%);
+}
+
+.ak-surface-neutral {
+  background-color: #ECECEF;
+}
+
+/* Full-width architectural 2px section seam drawn left -> right via GSAP */
+.ak-section-seam {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  pointer-events: none;
+  z-index: 10;
+  transform-origin: left center;
+}
+
+.ak-section-seam-dark {
+  background-color: #43434D;
+}
+
+.ak-section-seam-light {
+  background-color: #B4B4BE;
+}
+
+/* Precision engineering signature bar above every section heading */
+.ak-accent-bar {
+  display: block;
+  width: 4rem;
+  height: 3px;
+  background-color: #1B2475;
+  transform-origin: left center;
+}
+
+/* =========================================================================
+ * Section Index Stamps (Crisp Architectural Monospace Badges)
+ * ========================================================================= */
+.section-index-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.7rem;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  color: #1B2475;
+  border: 1.5px solid #B8B8C2;
+}
+
+.section-index-stamp-dark {
+  background-color: #1C1C20;
+  color: #E4E4E7;
+  border: 1.5px solid #454550;
+}
+
+/* =========================================================================
+ * Sharp Industrial Cards + Top Border-Trace & Corner-Lock Hover (Desktop)
+ * ========================================================================= */
+.ak-card {
+  position: relative;
+  background-color: #FFFFFF;
+  border: 1.5px solid #B8B8C2;
+  border-radius: 8px;
+  box-shadow:
+    0 4px 14px -4px rgba(17, 17, 19, 0.09),
+    0 1px 3px rgba(17, 17, 19, 0.06);
+  overflow: hidden;
+  transition:
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    box-shadow 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ak-card-dark {
+  position: relative;
+  background-color: #1C1C20;
+  border: 1.5px solid #454550;
+  border-radius: 8px;
+  overflow: hidden;
+  transition:
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ak-card-steel-dark {
+  position: relative;
+  background-color: #1C1C20;
+  border: 1.5px solid #454550;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px -8px rgba(12, 12, 14, 0.32);
+  overflow: hidden;
+  transition:
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.ak-catalog-card {
+  position: relative;
+  background-color: #1C1C20;
+  border: 1.5px solid #454550;
+  border-radius: 12px;
+  overflow: hidden;
+  transition:
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Precision Top-Edge #1B2475 Border Trace (scaleX: 0 -> 1 in 240ms, full-box GPU overlay) */
+.ak-card::before,
+.ak-card-dark::before,
+.ak-card-steel-dark::before,
+.ak-catalog-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1B2475 0%, #1B2475 100%) top left / 100% 3px no-repeat;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Subtle Precision Corner-Lock Registration Ticks (Desktop Hover Only) */
+.ak-card::after,
+.ak-card-dark::after,
+.ak-card-steel-dark::after,
+.ak-catalog-card::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  pointer-events: none;
+  z-index: 15;
+  opacity: 0;
+  transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  background:
+    linear-gradient(to left, #1B2475 10px, transparent 10px) top right / 10px 2px no-repeat,
+    linear-gradient(to bottom, #1B2475 10px, transparent 10px) top right / 2px 10px no-repeat,
+    linear-gradient(to right, #1B2475 10px, transparent 10px) bottom left / 10px 2px no-repeat,
+    linear-gradient(to top, #1B2475 10px, transparent 10px) bottom left / 2px 10px no-repeat;
+}
+
+.ak-card-dark::after,
+.ak-card-steel-dark::after,
+.ak-catalog-card::after {
+  background:
+    linear-gradient(to left, #8E8E9B 10px, transparent 10px) top right / 10px 2px no-repeat,
+    linear-gradient(to bottom, #8E8E9B 10px, transparent 10px) top right / 2px 10px no-repeat,
+    linear-gradient(to right, #8E8E9B 10px, transparent 10px) bottom left / 10px 2px no-repeat,
+    linear-gradient(to top, #8E8E9B 10px, transparent 10px) bottom left / 2px 10px no-repeat;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ak-card:hover {
+    transform: translateY(-4px);
+    border-color: #1B2475;
+    box-shadow:
+      0 14px 26px -10px rgba(17, 17, 19, 0.18),
+      0 2px 6px -2px rgba(17, 17, 19, 0.1);
+  }
+
+  .ak-card-dark:hover,
+  .ak-catalog-card:hover {
+    transform: translateY(-4px);
+    border-color: #8E8E9B;
+    background-color: #242429;
+    box-shadow: 0 14px 28px -10px rgba(0, 0, 0, 0.55);
+  }
+
+  .ak-card-steel-dark:hover {
+    transform: translateY(-4px);
+    border-color: #8E8E9B;
+    background-color: #242429;
+  }
+
+  .ak-card:hover::before,
+  .ak-card-dark:hover::before,
+  .ak-card-steel-dark:hover::before,
+  .ak-catalog-card:hover::before {
+    transform: scaleX(1);
+  }
+
+  .ak-card:hover::after,
+  .ak-card-dark:hover::after,
+  .ak-card-steel-dark:hover::after,
+  .ak-catalog-card:hover::after {
+    opacity: 1;
+  }
+
+  .ak-card:hover .ak-card-media img,
+  .ak-card:hover img.ak-card-media,
+  .ak-card-dark:hover .ak-card-media img,
+  .ak-card-dark:hover img.ak-card-media,
+  .ak-catalog-card:hover .ak-card-media img {
+    transform: scale(1.035);
+  }
+}
+
+.ak-card-media {
+  overflow: hidden;
+  background-color: #F3F3F5;
+}
+
+.ak-card-media img,
+img.ak-card-media {
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* =========================================================================
+ * Flat Matte Buttons inside @layer components (Single Logo Navy #1B2475)
+ * ========================================================================= */
+@layer components {
+  .ak-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    background-color: #1B2475;
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    border: 1.5px solid #1B2475;
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+  }
+
+  .ak-btn-primary:hover {
+    background-color: #131A57;
+    border-color: #131A57;
+  }
+
+  .ak-btn-primary .ak-arrow {
+    transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .ak-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #111113;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    border: 1.5px solid #B8B8C2;
+    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  }
+
+  .ak-btn-secondary:hover {
+    background-color: #F4F4F5;
+    border-color: #1B2475;
+    color: #1B2475;
+  }
+
+  .ak-btn-secondary-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    background-color: #25252A;
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    border: 1.5px solid #454550;
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+  }
+
+  .ak-btn-secondary-dark:hover {
+    background-color: #1B2475;
+    border-color: #1B2475;
+    color: #FFFFFF;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ak-btn-primary:hover .ak-arrow {
+    transform: translateX(4px);
+  }
+}
+
+/* =========================================================================
+ * Neutral Light-Gray Header Navigation Link (#111113 -> Active #1B2475 + 1.5px Full Word Width)
+ * ========================================================================= */
+.ak-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.25rem;
+  border-radius: 6px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111113;
+  transition: color 0.16s ease;
+}
+
+.ak-nav-link > span {
+  position: relative;
+  display: inline-block;
+}
+
+.ak-nav-link:hover {
+  color: #1B2475;
+}
+
+.ak-nav-link[aria-current="page"] {
+  font-weight: 700;
+  color: #1B2475;
+}
+
+.ak-nav-link[aria-current="page"] > span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #1B2475;
+}
+
+/* =========================================================================
+ * Native Top-Layer Mobile Navigation Drawer (<dialog>)
+ * ========================================================================= */
+dialog.ak-drawer-dialog {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: none;
+  max-height: none;
+  width: 100vw;
+  height: 100svh;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition-property: opacity, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-behavior: allow-discrete;
+}
+
+dialog.ak-drawer-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.ak-drawer-dialog::backdrop {
+  background-color: rgba(12, 12, 14, 0);
+  backdrop-filter: blur(0px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  transition-property: background-color, backdrop-filter, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.ak-drawer-dialog[open] {
+  opacity: 1;
+}
+
+dialog.ak-drawer-dialog[open]::backdrop {
+  background-color: rgba(12, 12, 14, 0.65);
+  backdrop-filter: blur(3px);
+}
+
+dialog.ak-drawer-dialog .ak-drawer-panel {
+  transform: translateX(100%);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog.ak-drawer-dialog[open] .ak-drawer-panel {
+  transform: translateX(0);
+}
+
+@starting-style {
+  dialog.ak-drawer-dialog[open] {
+    opacity: 0;
+  }
+
+  dialog.ak-drawer-dialog[open]::backdrop {
+    background-color: rgba(12, 12, 14, 0);
+    backdrop-filter: blur(0px);
+  }
+
+  dialog.ak-drawer-dialog[open] .ak-drawer-panel {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.ak-drawer-dialog,
+  dialog.ak-drawer-dialog::backdrop,
+  dialog.ak-drawer-dialog .ak-drawer-panel {
+    transition-duration: 0.08s;
+  }
+}
+
+/* =========================================================================
+ * Lightbox Always Stacks ABOVE Product Detail Drawer (z-[100])
+ * ========================================================================= */
+.pswp {
+  z-index: 100000 !important;
+  pointer-events: auto !important;
+}
+
+/* =========================================================================
+ * Form Controls (Sharp High-Contrast Neutral Inputs)
+ * ========================================================================= */
+.ak-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.85rem;
+  background-color: #FFFFFF;
+  color: #111113;
+  border: 1.5px solid #B8B8C2;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.ak-input::placeholder {
+  color: #52525B;
+}
+
+.ak-input:focus {
+  background-color: #FFFFFF;
+  border-color: #1B2475;
+  box-shadow: 0 0 0 3px rgba(27, 36, 117, 0.14);
+  outline: none;
+}
+
+.ak-input[aria-invalid="true"] {
+  border-color: #B91C1C;
+}
+
+.ak-input-dark {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.85rem;
+  background-color: #121215;
+  color: #F4F4F5;
+  border: 1.5px solid #454550;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.ak-input-dark::placeholder {
+  color: #A1A1AA;
+}
+
+.ak-input-dark:focus {
+  border-color: #8E8E9B;
+  box-shadow: 0 0 0 3px rgba(142, 142, 155, 0.18);
+  outline: none;
+}
+
+.ak-field-error {
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #B91C1C;
+  margin-top: 0.35rem;
+}
+
+.ak-field-error[data-visible="true"] {
+  display: flex;
+}
+
+/* =========================================================================
+ * Sharp Technical Specification Table (@container-driven)
+ * ========================================================================= */
+.spec-table-wrap {
+  container-type: inline-size;
+  overflow-x: auto;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.spec-table th {
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #F4F4F5;
+  background-color: #18181B;
+  padding: 0.85rem 1rem;
+  border-bottom: 2px solid #1B2475;
+  border-right: 1px solid #3E3E48;
+}
+
+.spec-table th:last-child {
+  border-right: none;
+}
+
+.spec-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1.5px solid #C2C2CC;
+  border-right: 1px solid #C2C2CC;
+  vertical-align: top;
+  color: #111113;
+  background-color: #FFFFFF;
+}
+
+.spec-table td:last-child {
+  border-right: none;
+}
+
+.spec-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.spec-table tbody tr:nth-child(even) td {
+  background-color: #F4F4F5;
+}
+
+.spec-table tbody tr:hover td {
+  background-color: #ECECEF;
+}
+
+@container (max-width: 600px) {
+  .spec-table thead {
+    display: none;
+  }
+
+  .spec-table,
+  .spec-table tbody,
+  .spec-table tr,
+  .spec-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .spec-table tr {
+    margin-bottom: 0.75rem;
+    border: 1.5px solid #B8B8C2;
+    border-radius: 8px;
+    background: #FFFFFF;
+    overflow: hidden;
+  }
+
+  .spec-table td {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.375rem;
+    text-align: left;
+    padding: 0.75rem 0.95rem;
+    border-right: none;
+    border-bottom: 1.5px solid #C2C2CC;
+    line-height: 1.55;
+  }
+
+  .spec-table td[data-compact-row="true"] {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .spec-table td:last-child {
+    border-bottom: none;
+  }
+
+  .spec-table td::before {
+    content: attr(data-label);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #4A4A52;
+    flex-shrink: 0;
+  }
+}
+
+/* =========================================================================
+ * Catalog Dark Banner & Centered 2-Column Specification Modal
+ * ========================================================================= */
+.ak-catalog-banner {
+  background-color: #101013;
+  background-image:
+    linear-gradient(90deg, rgba(16, 16, 19, 0.94) 0%, rgba(16, 16, 19, 0.72) 100%),
+    url('https://images.pexels.com/photos/29224589/pexels-photo-29224589.jpeg?auto=compress&cs=tinysrgb&w=1920');
+  background-position: center;
+  background-size: cover;
+}
+
+@media (max-width: 1023px) {
+  canvas {
+    touch-action: pan-y !important;
+  }
+}
+
+@media (max-width: 639px) {
+  #plastificiranje .pointer-events-none.bottom-3.left-3 {
+    bottom: 2.75rem;
+    left: 0.625rem;
+    right: auto;
+    max-width: calc(100% - 1.25rem);
+  }
+
+  #plastificiranje .pointer-events-none.bottom-3.right-3 {
+    bottom: 0.625rem;
+    left: 0.625rem;
+    right: auto;
+    max-width: calc(100% - 1.25rem);
+  }
+}
+
+@media (max-width: 440px) {
+  #plastificiranje .grid-cols-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ak-modal-details summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ak-catalog-modal {
+    animation: ak-modal-enter 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .ak-modal-scrim {
+    animation: ak-scrim-fade 140ms ease-out both;
+  }
+}
+
+@keyframes ak-modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ak-scrim-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

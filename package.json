@@ -1,0 +1,45 @@
+{
+  "name": "akustika-ob",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build && node scripts/run-pagefind.mjs",
+    "build:fast": "astro build && node scripts/run-pagefind.mjs",
+    "preview": "astro preview",
+    "cf:dev": "astro build && node scripts/run-pagefind.mjs && wrangler dev",
+    "cf:deploy": "npm run build && wrangler deploy",
+    "check": "astro check",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.6",
+    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/react": "^7.1.9",
+    "@astrojs/sitemap": "^3.7.6",
+    "@tailwindcss/vite": "^4.2.1",
+    "astro": "^7.4.13",
+    "clsx": "^2.1.1",
+    "dxf-render": "^1.7.2",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.28",
+    "lucide-react": "^0.511.0",
+    "online-3d-viewer": "^0.18.0",
+    "photoswipe": "^5.4.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "tailwindcss": "^4.2.1",
+    "three": "^0.187.0",
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@types/three": "^0.187.0",
+    "pagefind": "^1.6.0",
+    "wrangler": "^4.125.0"
+  }
+}

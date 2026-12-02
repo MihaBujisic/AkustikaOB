@@ -1,0 +1,52 @@
+{
+  "id": "specijalna-prohromska-kucista",
+  "order": 38,
+  "categorySlug": "specijalna-oprema",
+  "code": "SPEC-TRON",
+  "image": "/images/products/specijalna-prohromska-kucista.webp",
+  "schematicImage": "/images/katalog/arhiva/tron-2008-crtez.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/euro-tron-01.webp",
+    "/images/katalog/arhiva/sloven-tron.webp",
+    "/images/katalog/arhiva/tron-2008-crtez.webp"
+  ],
+  "chipSr": "Č.4580 ogledalo + DC03 · 1750×520 mm",
+  "chipEn": "Mirror AISI 304 + DC03 · 1750×520 mm",
+  "nameSr": "Specijalna prohromska i čelična kućišta po nacrtu",
+  "nameEn": "Custom Mirror-Stainless and Steel Terminal Cabinets",
+  "shortSr": "Složena samostojeća kućišta od poliranog prohroma i čelika (TRON 2008, DALAS, EURO, SLOVEN).",
+  "shortEn": "Complex standing cabinets built from mirror-polished AISI 304 stainless and coated steel (TRON series).",
+  "summarySr": "Pravimo složena samostojeća kućišta za automate i terminale po crtežu kupca: potpuno prohromska polirana do sjaja ogledala (TRON 2008, 1750×520 mm) i kombinovana od plastificiranog čelika i prohroma (DALAS TRON, EURO TRON, SLOVEN TRON) sa odvojenim vratima i otvorima za monitore i akceptore.",
+  "summaryEn": "We fabricate complex multi-door standing terminal and vending cabinets to your CAD files: full mirror-polished AISI 304 stainless steel (TRON 2008, 1750×520 mm) and hybrid powder-coated DC03 steel with stainless accents (DALAS TRON, EURO TRON, SLOVEN TRON).",
+  "materialSr": "Prohromski lim Č.4580 / AISI 304 i čelični lim Č.0147 / DC03",
+  "materialEn": "AISI 304 (Č.4580) stainless steel and DC03 steel sheet",
+  "dimensionsSr": "Standardni gabarit 1750 × 520 mm ili potpuno po vašoj 2D/3D dokumentaciji",
+  "dimensionsEn": "Standard 1750 × 520 mm size or built completely to your 2D/3D drawings",
+  "surfaceFinishSr": "Poliranje prohroma do sjaja ogledala + plastificiranje u komori po RAL karti",
+  "surfaceFinishEn": "Mirror-polished stainless steel + oven RAL powder coating",
+  "standardSr": "Zaštićen dizajn u Zavodu za intelektualnu svojinu",
+  "standardEn": "Industrial design registered with the IP Office",
+  "variantsSr": [
+    "TRON 2008 (1750 × 520 mm, prohrom poliran do sjaja ogledala)",
+    "DALAS TRON (plastificirani čelični lim + prohromski delovi)",
+    "EURO TRON i SLOVEN TRON (kombinacija prohroma Č.4580 i čelika za 2 monitora)",
+    "Izrada novih kućišta za automate i terminale po vašem nacrtu (od 1 prototipa do serije)"
+  ],
+  "variantsEn": [
+    "TRON 2008 (1750 × 520 mm, full mirror-polished AISI 304 stainless)",
+    "DALAS TRON (powder-coated steel + stainless trim)",
+    "EURO TRON and SLOVEN TRON (dual-screen AISI 304 + coated steel cabinets)",
+    "New custom vending and self-service cabinets from your drawing (1 prototype to batch)"
+  ],
+  "rfqType": "serijska-oem",
+  "rfqMaterial": "Č.4580 (AISI 304)",
+  "searchKeywords": [
+    "TRON 2008",
+    "DALAS TRON",
+    "EURO TRON",
+    "SLOVEN TRON",
+    "prohromska kućišta",
+    "1750x520",
+    "vending"
+  ]
+}

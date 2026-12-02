@@ -1,0 +1,34 @@
+{
+  "slug": "oem-kotlovi",
+  "order": 1,
+  "code": "01",
+  "studioImage": "/images/studio/cat-01-kotlovi.webp",
+  "titleSr": "Kućišta za električne kotlove i grejnu tehniku",
+  "titleEn": "Enclosures for Electric Boilers & Heaters",
+  "navShortSr": "Kotlovi i grejanje",
+  "navShortEn": "Boilers & Heating",
+  "shortSr": "Limena kućišta i ugradni okviri za električne kotlove po vašem nacrtu, kao i kućišta za kalorifere.",
+  "shortEn": "Sheet-metal housings and recessed wall frames for electric boilers to your drawing, plus fan-heater casings.",
+  "descriptionSr": "Pravimo limena kućišta i ugradne okvire za proizvođače električnih kotlova, kao i kućišta za kalorifere u tri veličine. Radimo i probne komade i redovne serije.",
+  "descriptionEn": "We build sheet-metal housings and recessed frames for electric central-heating boilers, plus fan-heater casings in three sizes. Test units or regular batches.",
+  "materialsSr": [
+    "HLV lim (DC03)",
+    "Č.0147 / DC03",
+    "Pocinkovani lim"
+  ],
+  "materialsEn": [
+    "CR Steel (DC03)",
+    "Č.0147 / DC03",
+    "Galvanized Steel"
+  ],
+  "standardsSr": [
+    "SRPS EN 10130 (DC03)",
+    "Plastificiranje u komori po RAL karti"
+  ],
+  "standardsEn": [
+    "EN 10130 (DC03)",
+    "Chamber RAL powder coating"
+  ],
+  "rfqDefaultType": "serijska-oem",
+  "rfqDefaultMaterial": "Č.0147 (DC03)"
+}

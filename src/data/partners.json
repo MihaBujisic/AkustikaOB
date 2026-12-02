@@ -1,0 +1,41 @@
+{
+  "approvedClientLogos": [],
+  "cooperationTracks": [
+    {
+      "code": "OEM-01",
+      "sectorSr": "Proizvođači električnih kotlova i grejne tehnike",
+      "sectorEn": "Electric Boiler and Heating Equipment Makers",
+      "deliverySr": "Redovne serije i probni komadi",
+      "deliveryEn": "Regular batches and test units",
+      "scopeSr": "Pravimo limena kućišta kotlova, ugradne okvire za pregradne zidove, servisne poklopce i kućišta kalorifera, plastificirana u komori po nacrtu kupca.",
+      "scopeEn": "We build steel boiler housings, recessed wall frames, service covers, and fan-heater casings, powder-coated in our oven to customer drawings."
+    },
+    {
+      "code": "OEM-02",
+      "sectorSr": "Elektronika, merna oprema i audio uređaji",
+      "sectorEn": "Electronics, Instrumentation, and Audio",
+      "deliverySr": "Od 1 komada do serija",
+      "deliveryEn": "From 1 piece to batches",
+      "scopeSr": "15 tipova kućišta za elektroniku, 19\" rek šasije sa prednjom Al pločom 2–3 mm, CNC otvori za displeje i konektore i zidni elektro ormari.",
+      "scopeEn": "15 electronic enclosure types, 19\" rack chassis with 2–3 mm aluminum front plates, CNC cutouts for displays and connectors, and wall electrical boxes."
+    },
+    {
+      "code": "OEM-03",
+      "sectorSr": "Kablovska distribucija, telekom i opremanje objekata",
+      "sectorEn": "Cable Distribution, Telecom, and Facility Outfitting",
+      "deliverySr": "Po projektu ili sa lagera",
+      "deliveryEn": "Per project or standard runs",
+      "scopeSr": "Patentirani KDS metalni kanali (MP-026/03), unutrašnji KDS ormari (1/U do 5-1/U), 19\" REK ormari, alatni i garderobni ormari.",
+      "scopeEn": "Patented KDS metal cable ducts (MP-026/03), indoor KDS cabinets (1/U to 5-1/U), 19\" server racks, tool cabinets, and steel lockers."
+    },
+    {
+      "code": "OEM-04",
+      "sectorSr": "Mašinogradnja, komunalna oprema i trgovine",
+      "sectorEn": "Machinery, Municipal Gear, and Retail Fixtures",
+      "deliverySr": "Komadna i serijska izrada uz ateste",
+      "deliveryEn": "Single orders and certified batches",
+      "scopeSr": "Spiralne opruge Ø 0,2–12 mm po DIN 17223 / EN 10270-1 sa izveštajima kontrole, kontejnerski točkovi 270 kg (Atest 162/4), eko kante 120 L i prodajne table.",
+      "scopeEn": "Coiled springs Ø 0.2–12 mm to DIN 17223 / EN 10270-1 with QC reports, 270 kg load-tested container casters (Cert. 162/4), 120 L eco-bins, and retail hook displays."
+    }
+  ]
+}

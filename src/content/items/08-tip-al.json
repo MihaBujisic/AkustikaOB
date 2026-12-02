@@ -1,0 +1,45 @@
+{
+  "id": "tip-al",
+  "order": 8,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-AL",
+  "image": "/images/products/tip-al.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-al-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-al-foto.webp",
+    "/images/katalog/arhiva/tip-al-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 2 mm",
+  "chipEn": "DC03 Steel + Al 2 mm",
+  "nameSr": "Kućište za elektroniku (tip AL)",
+  "nameEn": "Electronics Enclosure (Type AL)",
+  "shortSr": "Kućište od lima Č.0147 sa aluminijumskom prednjom pločom 2 mm i ravnim gornjim poklopcem.",
+  "shortEn": "DC03 steel housing with a 2 mm aluminum front panel and clean wraparound top cover.",
+  "summarySr": "Kućište tip AL ima čvrsto telo od čeličnog lima Č.0147 (DC03) i prednju ploču od aluminijuma debljine 2 mm za montažu indikatora, displeja i prekidača. Možemo izbušiti sve otvore po vašem nacrtu.",
+  "summaryEn": "Type AL pairs a rigid DC03 steel body with an easy-to-machine 2 mm aluminum front panel for mounting indicators, displays, and switches. We can punch all openings to your drawing.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm",
+  "materialEn": "DC03 steel body + 2.0 mm aluminum front panel",
+  "dimensionsSr": "Standardne dimenzije L × H × T ili izrada po meri",
+  "dimensionsEn": "Standard L × H × T sizes or built to your dimensions",
+  "surfaceFinishSr": "Plastificiranje u komori po RAL karti",
+  "surfaceFinishEn": "Oven-cured powder coating to RAL Classic chart",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Fina struktura ili mat završnica",
+    "CNC otvori na Al 2 mm prednjoj ploči po crtežu ili skici"
+  ],
+  "variantsEn": [
+    "Fine texture or matte smooth finish",
+    "Custom CNC cutouts on the 2 mm Al panel from drawing or sketch"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip AL",
+    "tipAL",
+    "Al 2 mm",
+    "elektronika",
+    "DC03"
+  ]
+}

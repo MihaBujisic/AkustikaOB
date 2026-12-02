@@ -1,0 +1,40 @@
+{
+  "id": "kutije-za-vage",
+  "order": 15,
+  "categorySlug": "kucista-elektronika",
+  "code": "EL-VAGE",
+  "image": "/images/products/kutije-za-vage.webp",
+  "chipSr": "DC03 / Prohrom AISI 304",
+  "chipEn": "DC03 / AISI 304 Stainless",
+  "nameSr": "Kutije i tasovi za elektronske vage",
+  "nameEn": "Housings and Pans for Electronic Scales",
+  "shortSr": "Kućišta za pokazivače, postolja i prohromski tasovi za trgovačke i industrijske vage.",
+  "shortEn": "Indicator boxes, base frames, and stainless-steel weighing pans for shop and industrial scales.",
+  "summarySr": "Pravimo metalne kutije za mernu elektroniku vaga, noseća postolja za merne ćelije i tasove od prohroma Č.4580 (AISI 304). Radimo po crtežu proizvođača ili po postojećem uzorku.",
+  "summaryEn": "We build metal boxes for scale electronics, steel base frames for load cells, and hygienic weighing pans in AISI 304 stainless steel. Made to manufacturer drawings or an existing sample.",
+  "materialSr": "Čelični lim Č.0147 / DC03 i prohrom Č.4580 / AISI 304",
+  "materialEn": "DC03 steel and AISI 304 (1.4301) stainless steel",
+  "dimensionsSr": "Po crtežu ili uzorku kupca",
+  "dimensionsEn": "Made to buyer drawing or sample",
+  "surfaceFinishSr": "Plastificiranje u komori za čelične delove + brušeni ili polirani prohrom",
+  "surfaceFinishEn": "Oven RAL powder coat for steel parts + brushed or polished stainless",
+  "standardSr": "EN 10088 (AISI 304) · SRPS EN 10130",
+  "standardEn": "EN 10088 (AISI 304) · EN 10130",
+  "variantsSr": [
+    "Kućišta pokazivača sa otvorima za displej i tastaturu",
+    "Noseće platforme i prohromski tasovi za vage"
+  ],
+  "variantsEn": [
+    "Digital indicator boxes with display and keypad cutouts",
+    "Load-cell base frames and stainless weighing pans"
+  ],
+  "rfqType": "serijska-oem",
+  "rfqMaterial": "Č.4580 (AISI 304)",
+  "searchKeywords": [
+    "kutije za vage",
+    "vage",
+    "elektronske vage",
+    "prohrom",
+    "AISI 304"
+  ]
+}

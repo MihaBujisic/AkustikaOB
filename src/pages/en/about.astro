@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AboutPageView from '@/components/sections/AboutPageView.astro';
+---
+
+<BaseLayout
+  locale="en"
+  title="About Us: Metalwork Workshop Since 1986"
+  description="Akustika OB workshop in Ovčar Banja, Serbia since June 1, 1986: patent MP-026/03, 2010 Belgrade Tech Fair award (P-2010/0435), Cert 162/4, and map."
+  canonicalPath="/en/about/"
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: 'About', path: '/en/about/' },
+  ]}
+>
+  <AboutPageView locale="en" />
+</BaseLayout>

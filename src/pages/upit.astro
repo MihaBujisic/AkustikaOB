@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import RfqPageView from '@/components/sections/RfqPageView.astro';
+
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '';
+---
+
+<BaseLayout
+  locale="sr"
+  title="Pošalji upit za obradu lima i izradu po meri"
+  description="Pošaljite DXF, DWG, STEP, PDF crtež ili sliku skice do 20 MB i dobijte cenu i rok izrade od pogona u Ovčar Banji. Radimo od 1 komada do serija."
+  canonicalPath="/upit/"
+  includeTurnstile={Boolean(turnstileSiteKey)}
+  breadcrumbs={[
+    { name: 'Početna', path: '/' },
+    { name: 'Pošalji upit', path: '/upit/' },
+  ]}
+>
+  <RfqPageView locale="sr" turnstileSiteKey={turnstileSiteKey} />
+</BaseLayout>

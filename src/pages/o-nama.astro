@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AboutPageView from '@/components/sections/AboutPageView.astro';
+---
+
+<BaseLayout
+  locale="sr"
+  title="O nama: pogon za obradu lima od 1986."
+  description="Pogon Akustika OB u Ovčar Banji od 1. juna 1986: patent MP-026/03, priznanje Sajma tehnike 2010 (P-2010/0435), Atest 162/4 i mapa prilaza pogonu."
+  canonicalPath="/o-nama/"
+  breadcrumbs={[
+    { name: 'Početna', path: '/' },
+    { name: 'O nama', path: '/o-nama/' },
+  ]}
+>
+  <AboutPageView locale="sr" />
+</BaseLayout>

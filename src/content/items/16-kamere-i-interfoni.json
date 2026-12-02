@@ -1,0 +1,40 @@
+{
+  "id": "kamere-i-interfoni",
+  "order": 16,
+  "categorySlug": "kucista-elektronika",
+  "code": "EL-KAM",
+  "image": "/images/products/kamere-i-interfoni.webp",
+  "chipSr": "Za spoljnu montažu · DC03 / AISI 304",
+  "chipEn": "Outdoor Use · DC03 / 304",
+  "nameSr": "Kućišta za kamere i interfone",
+  "nameEn": "Housings for Cameras and Intercoms",
+  "shortSr": "Spoljašnja zaštitna kućišta za kamere i čvrste ugradne ili zidne kutije za interfone.",
+  "shortEn": "Weatherproof camera housings with sun-hoods and sturdy flush or wall-mount intercom boxes.",
+  "summarySr": "Čvrsta metalna kućišta za kamere sa nadstrešnicom i zidnim nosačem, kao i ugradne i nadgradne kutije za interfone sa prohromskom prednjom pločom i CNC otvorima za zvučnik i tastere.",
+  "summaryEn": "Sturdy steel and stainless housings for outdoor security cameras with sun-hoods, plus flush and surface-mount intercom boxes with CNC-punched speaker openings and button holes.",
+  "materialSr": "Čelični lim Č.0147 / DC03 i prohrom Č.4580 / AISI 304",
+  "materialEn": "DC03 steel and AISI 304 stainless steel",
+  "dimensionsSr": "Standardne mere ili izrada po dimenzijama vaše opreme",
+  "dimensionsEn": "Standard sizes or built to fit your hardware",
+  "surfaceFinishSr": "Spoljašnje plastificiranje u komori po RAL karti ili brušeni prohrom",
+  "surfaceFinishEn": "Outdoor oven RAL powder coat or brushed stainless steel",
+  "standardSr": "Otporno na kišu, sunce i udarce",
+  "standardEn": "Built for outdoor weather and impact protection",
+  "variantsSr": [
+    "Zaštitna kućišta za kamere sa nadstrešnicom",
+    "Ugradne i nadgradne kutije za interfone sa prohromskom pločom"
+  ],
+  "variantsEn": [
+    "Outdoor camera housings with sunshield",
+    "Flush and surface-mount intercom boxes with stainless faceplate"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "kamere",
+    "interfoni",
+    "video nadzor",
+    "antivandal",
+    "AISI 304"
+  ]
+}

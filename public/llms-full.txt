@@ -1,0 +1,348 @@
+# Akustika OB - Kompletan katalog i tehnički profil (SR / EN)
+
+> Kanonski podaci: Akustika OB | Ovčar Banja, 32242 Čačak, Srbija | Tel: +381 65 553 8498 (065 55 38 498) | Mejl: akustikaob@mts.rs | Web: https://akustikaob.com | Osnovano: 1986-06-01 | Radno vreme: Pon-Pet 07:30-16:00, Subota 07:30-15:00, Nedelja zatvoreno.
+
+## Pregled pogona / Workshop Summary
+
+Akustika OB je proizvodni pogon u Ovčar Banji kod Čačka osnovan 1. juna 1986. godine. Izrađujemo metalna kućišta za kotlove i elektroniku, elektro, KDS i REK ormare, opruge i delove od žice, kao i uslužnu obradu lima i elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti). Radimo i za industrijske OEM kupce u velikim serijama i za pojedince ili majstore kojima treba jedan komad ili prototip po crtežu, skici ili donetom uzorku.
+
+Akustika OB is a metalworking and sheet-metal fabrication workshop in Ovčar Banja near Čačak, Serbia, established on June 1, 1986. We manufacture electric boiler and electronics enclosures, electrical/KDS/19-inch rack cabinets, DIN helical springs, wire products, and provide custom CNC punching, press-brake bending up to 2000 mm, laser and spot welding, mirror stainless polishing, and oven RAL powder coating from 1 piece to serial production.
+
+## Tehnologije i standardi / Capabilities & Standards
+
+- **Sečenje i probijanje:** hidraulične makaze, CNC plazma i Trumpf CNC probijanje lima (0,6-4,0 mm).
+- **Savijanje lima:** apkant prese dužine savijanja do 2000 mm.
+- **Zavarivanje i završna obrada:** lasersko i tačkasto zavarivanje, poliranje prohroma Č.4580 / AISI 304 do sjaja ogledala.
+- **Zaštita površine:** elektrostatičko plastificiranje u prahu (sa pečenjem u komori na 180-200 °C po RAL Classic karti: mat, polusjaj, sjaj, fina i gruba struktura).
+- **Opruge i žica:** automatizovano navijanje opruga prečnika žice Ø 0,2-12,0 mm (DIN 17223 / EN 10270-1, DIN 17224 / EN 10270-3, DIN 17225 / EN 10270-2) i savijanje debele žice.
+- **Patenti i dokazi:** Mali patent MP-026/03 (KDS metalni kanali), priznanje „Korak u budućnost“ na 54. Sajmu tehnike u Beogradu 2010. (patentna prijava P-2010/0435), Atest 162/4 Tehničkog fakulteta u Čačku (kontejnerski točkovi 270 kg po točku).
+- **Isporuka:** preuzimanje u pogonu u Ovčar Banji (uz magistralni put Čačak-Užice) ili slanje kurirskom službom širom Srbije.
+
+## Aktivni katalog proizvoda (37 proizvoda u 6 grupa)
+
+### 1. Kućišta za električne kotlove i grejnu tehniku / Enclosures for Electric Boilers & Heaters
+URL (SR): https://akustikaob.com/proizvodi/?kat=oem-kotlovi
+URL (EN): https://akustikaob.com/en/products/?kat=oem-kotlovi
+
+- **OEM-KOT | Kućišta i ugradni okviri za električne kotlove** (*Housings and Recessed Frames for Electric Boilers*)
+  - Opis (SR): Spoljni limeni plaštevi i ugradni okviri za pregradne zidove po crtežu proizvođača kotlova.
+  - Summary (EN): Outer sheet-steel casings and wall-recess frames made to boiler manufacturer drawings.
+  - Materijali: Hladno valjani lim Č.0147 / DC03 (SRPS EN 10130) i pocinkovani lim / Cold-rolled steel Č.0147 / DC03 (EN 10130) and galvanized steel
+  - Dimenzije i opseg: Debljina lima 0,8–2,0 mm · mere i otvori po vašem crtežu ili uzorku / Sheet thickness 0.8–2.0 mm · outer sizes and cutouts to your drawing or sample
+  - Standard / izrada: SRPS EN 10130 · Kontrola mera na svakoj seriji
+  - Link: https://akustikaob.com/proizvodi/?detalj=oem-kotlovi-kucista
+- **OEM-KAL | Kućišta za kalorifere (2,5–4 kW)** (*Electric Fan-Heater Housings (2.5–4 kW)*)
+  - Opis (SR): Kućišta od hladno valjanog plastificiranog lima za grejače 2,5–4 kW u tri veličine.
+  - Summary (EN): Powder-coated cold-rolled steel casings for 2.5–4 kW heaters in three standard sizes.
+  - Materijali: Hladno valjani lim (HLV / DC03) / Cold-rolled steel sheet (DC03 / EN 10130)
+  - Dimenzije i opseg: Tri standardne veličine za grejače snage 2,5–4,0 kW / Three standard sizes for 2.5–4.0 kW heating elements
+  - Standard / izrada: 3 standardne veličine ili izrada po meri
+  - Link: https://akustikaob.com/proizvodi/?detalj=kucista-za-kalorifere
+
+### 2. Metalna kućišta za elektroniku i mernu opremu / Metal Enclosures for Electronics & Instruments
+URL (SR): https://akustikaob.com/proizvodi/?kat=kucista-elektronika
+URL (EN): https://akustikaob.com/en/products/?kat=kucista-elektronika
+
+- **TIP-DP | Kućište za elektroniku (tip DP)** (*Electronics Enclosure (Type DP)*)
+  - Opis (SR): Stono kućište od lima Č.0147 sa aluminijumskom prednjom pločom 2 mm i bočnim prorezima za hlađenje.
+  - Summary (EN): Desktop DC03 steel box with a 2 mm aluminum front panel and side cooling slots.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm / DC03 steel body + 2.0 mm EN AW aluminum front plate
+  - Dimenzije i opseg: Standardne mere L × H × T ili dimenzije po vašem zahtevu / Standard L × H × T sizes or custom dimensions to order
+  - Standard / izrada: SRPS EN 10130 · Otvori na Trumpf CNC mašini po želji
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-dp
+- **TIP-PS | Kućište za elektroniku (tip PS)** (*Electronics Enclosure (Type PS)*)
+  - Opis (SR): Stono kućište sa Al prednjom pločom 2 mm, dostupno i u dvobojnoj RAL plastifikaciji.
+  - Summary (EN): Desktop steel case with a 2 mm aluminum front panel, available in one or two RAL colors.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm / DC03 steel body + 2.0 mm aluminum front panel
+  - Dimenzije i opseg: Više veličina L × H × T u seriji PS ili po meri / Multiple L × H × T sizes in the PS range or custom built
+  - Standard / izrada: SRPS EN 10130 · Otvori na pločama po crtežu
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-ps
+- **TIP-MPK | Kućište za elektroniku (tip MPK)** (*Electronics Enclosure (Type MPK)*)
+  - Opis (SR): Kompaktno čelično kućište sa uvučenim okvirom oko prednje i zadnje ploče i otvorima za hlađenje.
+  - Summary (EN): Compact DC03 steel box with recessed front and rear bezels and top cooling slots.
+  - Materijali: Čelični lim Č.0147 / DC03 (SRPS EN 10130) / Cold-rolled steel Č.0147 / DC03 (EN 10130)
+  - Dimenzije i opseg: Standardne mere B × H × T (otvor b × h) ili izrada po meri / Standard B × H × T sizes (inner opening b × h) or custom made
+  - Standard / izrada: SRPS EN 10130 · Otvori po zahtevu
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-mpk
+- **TIP-19" | 19" rek kućište za elektroniku (tip 19")** (*19" Rackmount Enclosure (Type 19")*)
+  - Opis (SR): Standardno 19-inčno kućište za REK ormare sa jakom aluminijumskom prednjom pločom 3 mm.
+  - Summary (EN): Standard 19-inch rackmount case with a rigid 3 mm aluminum faceplate and steel body.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja rek ploča Al lim 3,0 mm / DC03 steel body + 3.0 mm aluminum 19" front panel
+  - Dimenzije i opseg: Širina L = 19" (482,6 mm) · visine 1U, 2U, 3U, 4U i dubine T po želji / Width L = 19" (482.6 mm) · heights 1U, 2U, 3U, 4U and custom depths T
+  - Standard / izrada: 19" IEC / DIN rek standard
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-19-rack
+- **TIP-PA | Kućište za elektroniku (tip PA)** (*Electronics Enclosure (Type PA)*)
+  - Opis (SR): Čvrsto kutijasto kućište od lima Č.0147 sa bočnim prorezima za hlađenje i demontažnim pločama.
+  - Summary (EN): Sturdy box-shaped DC03 steel enclosure with side cooling slots and removable end panels.
+  - Materijali: Čelični lim Č.0147 / DC03 (SRPS EN 10130) / Cold-rolled steel Č.0147 / DC03 (EN 10130)
+  - Dimenzije i opseg: Standardne mere L × H × T ili dimenzije po vašem crtežu / Standard L × H × T sizes or custom dimensions
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-pa
+- **TIP-AL | Kućište za elektroniku (tip AL)** (*Electronics Enclosure (Type AL)*)
+  - Opis (SR): Kućište od lima Č.0147 sa aluminijumskom prednjom pločom 2 mm i ravnim gornjim poklopcem.
+  - Summary (EN): DC03 steel housing with a 2 mm aluminum front panel and clean wraparound top cover.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm / DC03 steel body + 2.0 mm aluminum front panel
+  - Dimenzije i opseg: Standardne dimenzije L × H × T ili izrada po meri / Standard L × H × T sizes or built to your dimensions
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-al
+- **TIP-9000 | Kućište za elektroniku (tip 9000)** (*Electronics Enclosure (Series 9000)*)
+  - Opis (SR): Široko nisko kućište serije 9000 sa prednjom aluminijumskom pločom 2 mm.
+  - Summary (EN): Wide low-profile Series 9000 enclosure with a 2 mm aluminum front plate.
+  - Materijali: Čelični lim Č.0147 / DC03 + Al prednja ploča 2,0 mm / DC03 steel body + 2.0 mm aluminum front panel
+  - Dimenzije i opseg: Mere L × H × T po katalogu ili prilagođene vašoj štampanoj ploči / Standard L × H × T sizes or adjusted to fit your PCB
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-9000
+- **TIP-RI | Kućište za elektroniku (tip RI)** (*Electronics Enclosure (Type RI)*)
+  - Opis (SR): Ojačano kućište sa debelom aluminijumskom prednjom pločom 3 mm za teže sklopove i ispravljače.
+  - Summary (EN): Reinforced DC03 steel box with a thick 3 mm aluminum faceplate for heavier power gear.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja ploča Al lim 3,0 mm / DC03 steel body + 3.0 mm aluminum front plate
+  - Dimenzije i opseg: Standardne mere L × H × T ili ojačana izrada po nacrtu / Standard L × H × T sizes or custom heavy build
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-ri
+- **TIP-HTF | Kućište za elektroniku (tip HTF)** (*Electronics Enclosure (Type HTF)*)
+  - Opis (SR): Pravougaono stono kućište pogodno za slaganje jedno na drugo, sa Al prednjom pločom 2 mm.
+  - Summary (EN): Stackable benchtop DC03 steel box with a 2 mm aluminum front plate and top/side vents.
+  - Materijali: Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm / DC03 steel body + 2.0 mm aluminum front plate
+  - Dimenzije i opseg: Više standardnih visina H i širina L u seriji HTF ili po meri / Multiple standard H and L combinations in the HTF range or custom
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-htf
+- **VUČ-DC04 | Vučena kutija (Č.0148 / DC04)** (*Deep-Drawn Steel Box (Č.0148 / DC04)*)
+  - Opis (SR): Jednodelna duboko vučena kutija bez ugaonih varova od lima Č.0148 (0,6–0,8 mm) sa poklopcem.
+  - Summary (EN): One-piece deep-drawn steel box without corner welds in 0.6–0.8 mm DC04 sheet with slip-on lid.
+  - Materijali: Hladno valjani lim za duboko izvlačenje Č.0148 / DC04 (SRPS EN 10130) / Deep-drawing cold-rolled steel Č.0148 / DC04 (EN 10130)
+  - Dimenzije i opseg: Debljina lima 0,6–0,8 mm · mere L × T × Hmin prema alatu i zahtevu / Wall thickness 0.6–0.8 mm · L × T × Hmin per tooling spec
+  - Standard / izrada: SRPS EN 10130 (DC04 / 1.0338)
+  - Link: https://akustikaob.com/proizvodi/?detalj=vucena-kutija
+- **IP44 / HTX | Zaptivena i radionička kućišta (tip IP44 i HTX)** (*Sealed and Heavy-Duty Enclosures (Type IP44 & HTX)*)
+  - Opis (SR): Kućišta zaštićena od prašine i prskanja vode (tip IP44) i ojačana serija HTX po meri.
+  - Summary (EN): Splash- and dust-protected Type IP44 boxes and rugged Type HTX housings built to size.
+  - Materijali: Čelični lim Č.0147 / DC03 ili prohrom Č.4580 / AISI 304 / DC03 carbon steel or AISI 304 stainless steel
+  - Dimenzije i opseg: Po merama vaše opreme (po crtežu ili skici) / Built to your equipment dimensions (from drawing or sketch)
+  - Standard / izrada: Zaštita do IP44 (serija tip IP44)
+  - Link: https://akustikaob.com/proizvodi/?detalj=tip-ip44-htx
+- **REF-115 | Kućišta za reflektore (1–12 sijalica)** (*Floodlight Housings (1–12 Lamps)*)
+  - Opis (SR): Kućišta od lima Č.0147 (1 mm i 3 mm) sa Al prstenom Ø 115 mm u 1-, 2- i 3-rednim verzijama.
+  - Summary (EN): 1 mm and 3 mm DC03 steel lamp housings with Ø 115 mm aluminum rings in 1-, 2-, and 3-row layouts.
+  - Materijali: Čelični lim Č.0147 / DC03 (1,0 mm i 3,0 mm) + Al prsten Ø 115 mm / DC03 steel (1.0 mm housing and 3.0 mm bracket) + Ø 115 mm Al ring
+  - Dimenzije i opseg: Al prsten Ø 115 mm · 1-redni, 2-redni (4, 6, 8) i 3-redni (9, 12 sijalica) / Ø 115 mm Al ring · 1-row, 2-row (4, 6, 8), and 3-row (9, 12 lamps)
+  - Standard / izrada: SRPS EN 10130 · Ojačani nosač 3 mm
+  - Link: https://akustikaob.com/proizvodi/?detalj=kucista-za-reflektore
+- **EL-VAGE | Kutije i tasovi za elektronske vage** (*Housings and Pans for Electronic Scales*)
+  - Opis (SR): Kućišta za pokazivače, postolja i prohromski tasovi za trgovačke i industrijske vage.
+  - Summary (EN): Indicator boxes, base frames, and stainless-steel weighing pans for shop and industrial scales.
+  - Materijali: Čelični lim Č.0147 / DC03 i prohrom Č.4580 / AISI 304 / DC03 steel and AISI 304 (1.4301) stainless steel
+  - Dimenzije i opseg: Po crtežu ili uzorku kupca / Made to buyer drawing or sample
+  - Standard / izrada: EN 10088 (AISI 304) · SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=kutije-za-vage
+- **EL-KAM | Kućišta za kamere i interfone** (*Housings for Cameras and Intercoms*)
+  - Opis (SR): Spoljašnja zaštitna kućišta za kamere i čvrste ugradne ili zidne kutije za interfone.
+  - Summary (EN): Weatherproof camera housings with sun-hoods and sturdy flush or wall-mount intercom boxes.
+  - Materijali: Čelični lim Č.0147 / DC03 i prohrom Č.4580 / AISI 304 / DC03 steel and AISI 304 stainless steel
+  - Dimenzije i opseg: Standardne mere ili izrada po dimenzijama vaše opreme / Standard sizes or built to fit your hardware
+  - Standard / izrada: Otporno na kišu, sunce i udarce
+  - Link: https://akustikaob.com/proizvodi/?detalj=kamere-i-interfoni
+- **EL-AUD | Audio i elektronska kućišta po meri** (*Custom Audio and Electronics Chassis*)
+  - Opis (SR): Kućišta za pojačala, pretpojačala i posebnu elektroniku po vašem crtežu ili skici, već od 1 komada.
+  - Summary (EN): Custom steel and aluminum chassis for amplifiers and electronics from your drawing or sketch, starting at 1 piece.
+  - Materijali: Č.0147 / DC03, aluminijum 2–3 mm i prohrom Č.4580 / AISI 304 / DC03 steel, 2–3 mm aluminum, and AISI 304 stainless steel
+  - Dimenzije i opseg: Po vašem CAD fajlu, skici ili uzorku (od 1 komada do serije) / Built to your CAD file, sketch, or sample (from 1 piece to batches)
+  - Standard / izrada: Tačna mesta otvora za konektore i komande
+  - Link: https://akustikaob.com/proizvodi/?detalj=namenska-audio-kucista
+
+### 3. Elektro, KDS, REK i radionički ormari / Electrical, KDS, 19" Rack & Workshop Cabinets
+URL (SR): https://akustikaob.com/proizvodi/?kat=ormari-kds-rek
+URL (EN): https://akustikaob.com/en/products/?kat=ormari-kds-rek
+
+- **ORM-KDS | KDS ormari za unutrašnju montažu** (*Indoor KDS Cable Distribution Cabinets*)
+  - Opis (SR): Metalni KDS ormari u 7 standardnih veličina sa bravicom, montažnom pločom i postoljem (KDS stopa).
+  - Summary (EN): Indoor steel KDS cable-distribution cabinets in 7 sizes with key lock, backplate, and floor base.
+  - Materijali: Hladno valjani lim Č.0147 / DC03 (SRPS EN 10130) / Cold-rolled steel Č.0147 / DC03 (EN 10130)
+  - Dimenzije i opseg: 7 standardnih tipova: KDS 1/U, 2/U, 3/U, 4/U, 4-1/U, 5/U, 5-1/U + KDS STOPA / 7 standard models: KDS 1/U, 2/U, 3/U, 4/U, 4-1/U, 5/U, 5-1/U + KDS STOPA base
+  - Standard / izrada: Uklapa se direktno sa patentiranim KDS kanalima MP-026/03
+  - Link: https://akustikaob.com/proizvodi/?detalj=kds-ormari
+- **MP-026/03 | Patentirani KDS metalni kanalni sistem** (*Patented KDS Metal Cable Duct System*)
+  - Opis (SR): Zaštićen metalni kanal 50×60×2000 mm sa L, T i krstastim nastavcima i prelazima na plastične kanale.
+  - Summary (EN): Patented 50×60×2000 mm steel cable duct with L, T, cross fittings, and plastic-duct adapters.
+  - Materijali: Čelični lim Č.0147 / DC03 / Cold-rolled steel Č.0147 / DC03
+  - Dimenzije i opseg: Osnovni KDS kanal: 50 × 60 × 2000 mm + pripadajući nastavci / Base KDS channel: 50 × 60 × 2000 mm + matching junction fittings
+  - Standard / izrada: Mali patent br. MP-026/03 (21.03.2003.)
+  - Link: https://akustikaob.com/proizvodi/?detalj=kds-kanalni-sistem
+- **ORM-REK | 19" REK ormari** (*19" REK Server and Telecom Cabinets*)
+  - Opis (SR): Zidni i samostojeći 19" ormari sa profilima na izvlačenje i vratima sa bravom.
+  - Summary (EN): Wall and floor-standing 19" cabinets with pull-out mounting rails and lockable doors.
+  - Materijali: Čelični lim Č.0147 / DC03 (1,2–2,0 mm) / Cold-rolled steel Č.0147 / DC03 (1.2–2.0 mm)
+  - Dimenzije i opseg: Standardna 19" širina, više visina (U) i dubina po potrebi / Standard 19" width across multiple U-heights and depths
+  - Standard / izrada: 19" montažni standard
+  - Link: https://akustikaob.com/proizvodi/?detalj=rek-ormari
+- **ORM-EL | Zidni elektro ormari** (*Wall-Mounted Electrical Cabinets*)
+  - Opis (SR): Ugradni i nadgradni elektro ormari sa bravom, montažnom pločom i uvodnicima za kablove.
+  - Summary (EN): Flush and wall-mounted electrical boxes with locks, backplates, and cable entries.
+  - Materijali: Čelični lim Č.0147 / DC03 (1,0–1,5 mm) + pocinkovana montažna ploča / DC03 steel (1.0–1.5 mm) + galvanized internal mounting plate
+  - Dimenzije i opseg: Standardne veličine ili izrada tačno po vašoj šemi i merama / Standard sizes or built to your panel layout and dimensions
+  - Standard / izrada: SRPS EN 10130
+  - Link: https://akustikaob.com/proizvodi/?detalj=zidni-elektro-ormari
+- **ORM-ALAT | Ormari za alat** (*Workshop Tool and Fastener Cabinets*)
+  - Opis (SR): Radionički metalni ormari sa fiokama različitih visina i pregradama za šrafove i alat.
+  - Summary (EN): Sturdy steel drawer cabinets with adjustable dividers for tools, bolts, and workshop parts.
+  - Materijali: Čelični lim Č.0147 / DC03 / Cold-rolled steel Č.0147 / DC03
+  - Dimenzije i opseg: Više visina ormara i rasporeda fioka, moguće i mere po prostoru / Multiple cabinet heights and drawer layouts, or sized to your space
+  - Standard / izrada: Ojačana radionička izrada
+  - Link: https://akustikaob.com/proizvodi/?detalj=ormari-za-alat
+- **ORM-GAR | Garderobni ormari** (*Steel Wardrobe Lockers*)
+  - Opis (SR): Metalni garderobni ormari sa ventilacijom, policama ili šipkom za kačenje i bravicom.
+  - Summary (EN): Ventilated steel lockers with hanging rods or shelves, key locks, and left or right doors.
+  - Materijali: Čelični lim Č.0147 / DC03 / Cold-rolled steel Č.0147 / DC03
+  - Dimenzije i opseg: Jednodelni, dvodelni, trodelni i četvorodelni garderobni ormari / 1-, 2-, 3-, and 4-compartment locker units
+  - Standard / izrada: Ventilacione žaluzine i cilindar brava ili ušica za katanac
+  - Link: https://akustikaob.com/proizvodi/?detalj=garderobni-ormari
+
+### 4. Opruge i žičani program / Springs & Wire Products
+URL (SR): https://akustikaob.com/proizvodi/?kat=opruge-zica
+URL (EN): https://akustikaob.com/en/products/?kat=opruge-zica
+
+- **OPR-DIN | Spiralne opruge (Ø 0,2–12 mm)** (*Helical Compression, Extension & Torsion Springs (Ø 0.2–12 mm)*)
+  - Opis (SR): Pritisne, zatezne i torzione opruge po DIN 17223 / EN 10270-1 i DIN 17224, po crtežu ili uzorku.
+  - Summary (EN): Compression, extension, and torsion springs to DIN 17223 / EN 10270-1 and DIN 17224, from drawing or sample.
+  - Materijali: Patentirana čelična žica DIN 17223 (EN 10270-1), nerđajuća Cr-Ni žica DIN 17224 (EN 10270-3) i DIN 17225 / Patented carbon spring steel DIN 17223 (EN 10270-1), stainless Cr-Ni DIN 17224 (EN 10270-3), and DIN 17225
+  - Dimenzije i opseg: Prečnik žice Ø 0,2–12,0 mm · po nacrtu, skici ili staroj opruzi / Wire diameter Ø 0.2–12.0 mm · coiled to drawing, sketch, or sample
+  - Standard / izrada: DIN 17223 / EN 10270-1 · DIN 17224 / EN 10270-3 · DIN 17225
+  - Link: https://akustikaob.com/proizvodi/?detalj=spiralne-opruge-din
+- **ŽIC-SAV | Savijanje debele žice po meri** (*Heavy-Gauge Wire Bending to Order*)
+  - Opis (SR): Savijanje čelične, opružne i prohromske žice do Ø 12 mm u ravni i prostoru.
+  - Summary (EN): 2D and 3D bending of steel, spring, and stainless wire up to Ø 12 mm.
+  - Materijali: Čelična, opružna (DIN 17223) i prohromska žica (AISI 304 / 302) / Low-carbon steel, spring wire (EN 10270-1), and stainless wire (AISI 304)
+  - Dimenzije i opseg: Prečnik žice i šipke do Ø 12,0 mm / Wire and rod diameter up to Ø 12.0 mm
+  - Standard / izrada: Tačna ponovljivost po crtežu ili uzorku
+  - Link: https://akustikaob.com/proizvodi/?detalj=savijanje-debele-zice
+- **ŽIC-KOR | Žičane korpe** (*Spot-Welded Wire Baskets*)
+  - Opis (SR): Čvrste punktovane i plastificirane žičane korpe za magacine, radnje i rashladne vitrine.
+  - Summary (EN): Sturdy spot-welded and powder-coated wire baskets for storage, shops, and display freezers.
+  - Materijali: Svetlovučena čelična žica raznih prečnika / Cold-drawn steel wire in various diameters
+  - Dimenzije i opseg: Pravougaone, polukružne i spratne korpe po vašim merama / Rectangular, curved, and stacked baskets built to your dimensions
+  - Standard / izrada: Otporno na rđu i vlagu
+  - Link: https://akustikaob.com/proizvodi/?detalj=zicane-korpe
+- **ŽIC-TAB | Žičani držači i prodajne table sa kukama** (*Retail Wire Hooks and Display Boards*)
+  - Opis (SR): Jednoredne i dvoredne kuke (sa ili bez nosača cene) i zidne ili pokretne prodajne table.
+  - Summary (EN): Single and double wire hooks (with or without price holders) plus wall or rolling display boards.
+  - Materijali: Čelična žica + perforirani čelični lim Č.0147 / DC03 / Steel wire + CNC-perforated DC03 steel sheet
+  - Dimenzije i opseg: Dužine kuka i razmak kačenja prilagođavamo vašim postojećim policama / Hook lengths and mounting pitch matched to your existing fixtures
+  - Standard / izrada: Prilagođavanje postojećem koraku perforacije
+  - Link: https://akustikaob.com/proizvodi/?detalj=zicani-drzaci-table
+
+### 5. Uslužna obrada lima, zavarivanje i plastificiranje / Custom Sheet Metal Work, Welding & Powder Coating
+URL (SR): https://akustikaob.com/proizvodi/?kat=cnc-obrada-usluge
+URL (EN): https://akustikaob.com/en/products/?kat=cnc-obrada-usluge
+
+- **CNC-LIM | Uslužno Trumpf CNC probijanje, plazma sečenje i apkant savijanje** (*Trumpf CNC Punching, Plasma Cutting and Press-Brake Bending*)
+  - Opis (SR): Izrada delova od lima po vašem CAD fajlu, ručnoj skici ili uzorku, od 1 komada do velikih serija.
+  - Summary (EN): Custom sheet-metal parts from your CAD file, paper sketch, or sample, from 1 piece to large runs.
+  - Materijali: Č.0147 (DC03), Č.0148 (DC04), prohrom Č.4580 (AISI 304) i aluminijum 2–3 mm / DC03, DC04, AISI 304 stainless steel, and 2–3 mm aluminum sheet
+  - Dimenzije i opseg: Savijanje dužine do 2000 mm · od 1 komada do velikih serija / Bending up to 2000 mm long · from 1 piece to large batches
+  - Standard / izrada: Radimo po .DXF / .STEP fajlu, skici ili donetom uzorku
+  - Link: https://akustikaob.com/proizvodi/?detalj=usluzna-cnc-obrada
+- **ZAV-RAL | Lasersko i tačkasto zavarivanje i plastificiranje u komori** (*Laser and Spot Welding plus Oven Powder Coating*)
+  - Opis (SR): Čisto zavarivanje čelika i prohroma bez krivljenja lima i elektrostatičko plastificiranje po RAL karti.
+  - Summary (EN): Clean steel and stainless welding with minimal warping plus chamber-cured RAL powder coating.
+  - Materijali: Čelik DC03/DC04, prohrom AISI 304 (Č.4580), aluminijum i žičani delovi / DC03/DC04 steel, AISI 304 stainless, aluminum, and wire parts
+  - Dimenzije i opseg: Pojedinačni delovi i sklopljeni ormari ili kućišta (od 1 komada do serije) / Single brackets up to welded cabinets and housings (1 piece to batches)
+  - Standard / izrada: Pečenje praha u komori na 180–200 °C
+  - Link: https://akustikaob.com/proizvodi/?detalj=zavarivanje-i-plastificiranje
+
+### 6. Specijalna kućišta, komunalna i radionička oprema / Specialty Enclosures, Municipal & Shop Equipment
+URL (SR): https://akustikaob.com/proizvodi/?kat=specijalna-oprema
+URL (EN): https://akustikaob.com/en/products/?kat=specijalna-oprema
+
+- **ATEST-162/4 | Atestirani kontejnerski točkovi (2002/1, 2002/2, 2002/3)** (*Load-Tested Container Casters (2002/1, 2002/2, 2002/3)*)
+  - Opis (SR): Cinkovani točkovi Ø 200 mm nosivosti 270 kg po točku za kontejnere do 1000 kg (Atest 162/4).
+  - Summary (EN): Zinc-plated Ø 200 mm casters tested to 270 kg per wheel for containers up to 1000 kg (Cert. 162/4).
+  - Materijali: Cinkovana čelična viljuška + gumena obloga točka + kuglični poliamid ležaj / Zinc-plated steel fork + solid rubber tread + polyamide ball bearing
+  - Dimenzije i opseg: Točak Ø 200 × 50 mm · osovina Ø 20 mm · ofset 70 mm · ploča 140 × 115 mm · visina H = 240 mm / Wheel Ø 200 × 50 mm · axle Ø 20 mm · offset 70 mm · plate 140 × 115 mm · total height 240 mm
+  - Standard / izrada: Atest 162/4, Tehnički fakultet u Čačku (nosivost 270 kg po točku)
+  - Link: https://akustikaob.com/proizvodi/?detalj=kontejnerski-tockovi-2002
+- **EKO-120L | Eko kanta za reciklažu 120 L** (*120 L Eco-Recycling Bin*)
+  - Opis (SR): Trodelna metalna kanta od debelog lima (2–3 mm) za kese od 120 L, u 5 boja za razvrstavanje otpada.
+  - Summary (EN): 3-part heavy-gauge 2–3 mm steel stand for 120 L recycling bags in 5 sorting colors.
+  - Materijali: Čelični lim Č.0147 / DC03 debljine 2,0 mm i 3,0 mm / Heavy-gauge DC03 steel sheet (2.0 mm and 3.0 mm)
+  - Dimenzije i opseg: Za kese od 120 litara · trodelna montažna konstrukcija / 120-litre bag capacity · 3-piece bolted assembly
+  - Standard / izrada: Boje za primarnu selekciju otpada
+  - Link: https://akustikaob.com/proizvodi/?detalj=eko-kanta-120l
+- **PP-RAL3000 | Držač PP aparata za kamione** (*Truck Fire-Extinguisher Bracket*)
+  - Opis (SR): Čelični nosač PP aparata za kamione i radne mašine sa jakom gumom, u dve veličine (RAL 3000).
+  - Summary (EN): Red RAL 3000 steel fire-extinguisher holder for trucks and machinery with a heavy rubber strap, in two sizes.
+  - Materijali: Čelični lim Č.0147 / DC03 + ojačana guma za fiksiranje boce / Bent DC03 steel sheet + heavy rubber clamping strap
+  - Dimenzije i opseg: Izrađuje se u 2 veličine (za manju i veću bocu PP aparata) / Available in 2 sizes (for small and large extinguisher cylinders)
+  - Standard / izrada: Čvrsta montaža na šasiju ili kabinu vozila
+  - Link: https://akustikaob.com/proizvodi/?detalj=drzac-pp-aparata
+- **POS-CASH | Fioke za novac (cash driveri)** (*Metal Cash Drawers (POS Cash Drivers)*)
+  - Opis (SR): Čvrste metalne fioke za novac od dekapiranog lima za fiskalne kase i pulteve, u dve veličine.
+  - Summary (EN): Sturdy powder-coated steel cash drawers for fiscal registers and counters, in two sizes.
+  - Materijali: Dekapirani čelični lim Č.0147 / DC03 / Pickled cold-rolled steel DC03
+  - Dimenzije i opseg: Dve standardne veličine kućišta fioke / Two standard POS drawer sizes
+  - Standard / izrada: Metalni klizači i brava za svakodnevnu upotrebu
+  - Link: https://akustikaob.com/proizvodi/?detalj=fioke-za-novac
+- **RAD-DRŽ | Zidni držači za alat** (*Wall-Mounted Tool Holders*)
+  - Opis (SR): Zidni nosači od plastificiranog čeličnog lima za uredno odlaganje ručnog alata u radionici.
+  - Summary (EN): Powder-coated steel wall racks in two sizes for keeping screwdrivers, files, and hand tools organized.
+  - Materijali: Čelični lim Č.0147 / DC03 / Cold-rolled steel Č.0147 / DC03
+  - Dimenzije i opseg: Dve standardne dužine sa rupama za tiplovanje na zid / Two standard lengths with wall mounting holes
+  - Standard / izrada: CNC izrezani otvori za različite vrste alata
+  - Link: https://akustikaob.com/proizvodi/?detalj=drzaci-za-alat
+- **PUL-INOX | Metalni info pultevi** (*Stainless and Steel Information Lecterns*)
+  - Opis (SR): Stoni i samostojeći info pultevi od poliranog prohroma ili plastificiranog čelika.
+  - Summary (EN): Desktop and standing counters in mirror-polished AISI 304 stainless or powder-coated steel.
+  - Materijali: Prohrom Č.4580 / AISI 304 (poliran do ogledala) ili čelik Č.0147 / DC03 / Mirror-polished AISI 304 stainless steel or powder-coated DC03 steel
+  - Dimenzije i opseg: Stona i samostojeća verzija · otvor za ekran po vašoj meri / Desktop and standing models · screen cutout made to your spec
+  - Standard / izrada: EN 10088 (AISI 304)
+  - Link: https://akustikaob.com/proizvodi/?detalj=metalni-pultevi
+- **KON-INFO | Internet i info konzole (samostojeći kiosci)** (*Freestanding Internet and Info Kiosks*)
+  - Opis (SR): Samostojeće metalne konzole sa unutrašnjim fiksiranjem monitora, stakla i tastature.
+  - Summary (EN): Sturdy standing steel kiosk cabinets with internal mounting for monitors, safety glass, and keyboards.
+  - Materijali: Čelični lim Č.0147 / DC03 (1,5–2,0 mm) i prohromski delovi / Heavy-gauge DC03 steel (1.5–2.0 mm) with stainless trim
+  - Dimenzije i opseg: Samostojeća visina · otvor ekrana po dijagonali vašeg monitora / Standing height · screen opening sized to your monitor
+  - Standard / izrada: Unutrašnje fiksiranje opreme protiv krađe i oštećenja
+  - Link: https://akustikaob.com/proizvodi/?detalj=internet-info-konzole
+- **SPEC-TRON | Specijalna prohromska i čelična kućišta po nacrtu** (*Custom Mirror-Stainless and Steel Terminal Cabinets*)
+  - Opis (SR): Složena samostojeća kućišta od poliranog prohroma i čelika (TRON 2008, DALAS, EURO, SLOVEN).
+  - Summary (EN): Complex standing cabinets built from mirror-polished AISI 304 stainless and coated steel (TRON series).
+  - Materijali: Prohromski lim Č.4580 / AISI 304 i čelični lim Č.0147 / DC03 / AISI 304 (Č.4580) stainless steel and DC03 steel sheet
+  - Dimenzije i opseg: Standardni gabarit 1750 × 520 mm ili potpuno po vašoj 2D/3D dokumentaciji / Standard 1750 × 520 mm size or built completely to your 2D/3D drawings
+  - Standard / izrada: Zaštićen dizajn u Zavodu za intelektualnu svojinu
+  - Link: https://akustikaob.com/proizvodi/?detalj=specijalna-prohromska-kucista
+
+## Česta pitanja i odgovori (SR) / Frequently Asked Questions (EN)
+
+### 1. Koja je minimalna količina za izradu delova ili kućišta?
+Radimo od jednog komada i probnog prototipa pa do velikih ponavljajućih serija za industrijske kupce. Ne postavljamo minimalnu količinu za porudžbinu.
+
+**EN - What is the minimum order quantity?**
+We produce anything from a single custom piece or prototype up to large recurring production batches, with no strict minimum order quantity.
+
+### 2. Koje fajlove prihvatate za ponudu i šta ako nemam CAD crtež?
+Prihvatamo .DXF, .DWG, .STEP, .STP, .STL, .PDF, .ZIP i slike (JPG, PNG, WEBP) do 20 MB preko stranice https://akustikaob.com/upit/. Ako nemate CAD crtež, dovoljna je ručna skica sa merama ili stari deo kao fizički uzorak.
+
+**EN - Which file formats do you accept, and what if I do not have a CAD file?**
+We accept .DXF, .DWG, .STEP, .STP, .STL, .PDF, .ZIP, and photos (JPG, PNG, WEBP) up to 20 MB at https://akustikaob.com/en/rfq/. A hand sketch with key dimensions or a physical sample part also works.
+
+### 3. Koje debljine lima, dužine savijanja i prečnike žice za opruge obrađujete?
+Obrađujemo hladno valjani lim Č.0147 (DC03), lim za duboko izvlačenje Č.0148 (DC04), prohrom Č.4580 (AISI 304) i aluminijum debljine od 0,6 do 4,0 mm, sa apkant savijanjem dužine do 2000 mm. Spiralne opruge navijamo od žice prečnika Ø 0,2 do 12,0 mm po DIN 17223, 17224 i 17225.
+
+**EN - What sheet thicknesses, bending lengths, and spring wire diameters do you handle?**
+We process DC03/DC04 cold-rolled steel, AISI 304 stainless steel, and aluminum from 0.6 to 4.0 mm thick with press-brake bending up to 2000 mm long. Helical springs are coiled from wire diameters of 0.2 to 12.0 mm to DIN 17223, 17224, and 17225.
+
+### 4. Da li radite plastificiranje u sopstvenom pogonu i koje završnice nudite?
+Da, u pogonu imamo sopstvenu liniju za elektrostatičko plastificiranje u prahu sa pečenjem u komori (180-200 °C) po RAL Classic karti. Nudimo mat, polusjaj, sjaj, finu i grubu strukturu.
+
+**EN - Do you offer in-house powder coating and which finishes are available?**
+Yes, we run an in-house electrostatic powder coating line cured in an oven at 180-200 °C to RAL Classic colors, available in matte, semi-gloss, gloss, fine texture, and coarse texture.
+
+### 5. Da li mogu da prilagodim standardno kućište ili ormar svojim otvorima i merama?
+Da. Sva kućišta za elektroniku (DP, PS, MPK, 19", PA, AL, 9000, RI, HTF), ormare i specijalne proizvode možemo izraditi sa vašim otvorima za konektore, ekrane i ventilaciju na Trumpf CNC mašini, ili potpuno po novim dimenzijama.
+
+**EN - Can standard enclosures or cabinets be customized with my cutouts and dimensions?**
+Yes. Any catalog enclosure or cabinet can be punched on our Trumpf CNC press with custom connector, display, and ventilation cutouts, or built from scratch to your exact dimensions.
+
+### 6. Kako se preuzimaju gotovi proizvodi i gde se nalazi pogon?
+Pogon se nalazi u Ovčar Banji, 32242 Čačak, odmah uz magistralni put Čačak-Užice sa lakim prilazom za auto, kombi i kamion. Robu možete preuzeti lično u radno vreme (Pon-Pet 07:30-16:00, Sub 07:30-15:00) ili je šaljemo kurirskom službom širom Srbije.
+
+**EN - How are finished parts delivered and where is the workshop located?**
+Our workshop is in Ovčar Banja, 32242 Čačak, Serbia, right next to the Čačak-Užice main road with easy car, van, and truck access. You can pick up parts during working hours (Mon-Fri 07:30-16:00, Sat 07:30-15:00) or arrange courier delivery across Serbia and shipping across Europe.

@@ -1,0 +1,48 @@
+{
+  "id": "tip-ps",
+  "order": 4,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-PS",
+  "image": "/images/products/tip-ps.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-ps-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-ps-foto.webp",
+    "/images/katalog/arhiva/tip-ps-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 2 mm",
+  "chipEn": "DC03 Steel + Al 2 mm",
+  "nameSr": "Kućište za elektroniku (tip PS)",
+  "nameEn": "Electronics Enclosure (Type PS)",
+  "shortSr": "Stono kućište sa Al prednjom pločom 2 mm, dostupno i u dvobojnoj RAL plastifikaciji.",
+  "shortEn": "Desktop steel case with a 2 mm aluminum front panel, available in one or two RAL colors.",
+  "summarySr": "Kućište tip PS od čeličnog lima Č.0147 (DC03) sa gornjim U-poklopcem, donjom šasijom i aluminijumskom prednjom pločom 2 mm. Čest izbor za napajanja, regulatore i laboratorijske uređaje.",
+  "summaryEn": "Type PS enclosure made from DC03 steel with a removable U-cover, base chassis, and 2 mm aluminum front plate. Commonly used for power supplies, controllers, and benchtop gear.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm",
+  "materialEn": "DC03 steel body + 2.0 mm aluminum front panel",
+  "dimensionsSr": "Više veličina L × H × T u seriji PS ili po meri",
+  "dimensionsEn": "Multiple L × H × T sizes in the PS range or custom built",
+  "surfaceFinishSr": "Plastificiranje u komori u jednoj ili dve RAL boje (RAL 3000, 7035, 9005, 7032)",
+  "surfaceFinishEn": "Single or two-tone oven powder coating (RAL 3000, 7035, 9005, 7032)",
+  "standardSr": "SRPS EN 10130 · Otvori na pločama po crtežu",
+  "standardEn": "EN 10130 · Custom front and rear cutouts to drawing",
+  "variantsSr": [
+    "Više visina i dubina serije PS",
+    "Izbor boje poklopca po RAL karti",
+    "CNC probijanje prednje i zadnje ploče"
+  ],
+  "variantsEn": [
+    "Multiple height and depth options",
+    "Custom RAL Classic top-cover colors",
+    "CNC punching on front and rear panels"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip PS",
+    "tipPS",
+    "napajanja",
+    "laboratorijska kućišta",
+    "Al 2 mm",
+    "DC03"
+  ]
+}

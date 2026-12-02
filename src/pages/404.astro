@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getRoutes } from '@/i18n/translations';
+
+const srRoutes = getRoutes('sr');
+---
+
+<BaseLayout
+  locale="sr"
+  title="Stranica nije pronađena (404)"
+  description="Tražena stranica ne postoji na sajtu Akustika OB."
+  pagefindIgnore={true}
+  noindex={true}
+>
+  <section class="bg-[#101013] text-[#F1F1F3] pt-36 pb-24 lg:pb-32 min-h-[70svh] flex items-center">
+    <div class="max-w-[84rem] mx-auto w-full px-4 sm:px-6 lg:px-8">
+      <div class="max-w-xl bg-[#141418] border border-[#3E3E48] rounded-xl p-8 sm:p-10 space-y-5">
+        <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+        <p class="tech-code text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#8FA2FF]">
+          404
+        </p>
+        <h1 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          Stranica nije pronađena
+        </h1>
+        <p class="text-base text-[#A1A1AA] leading-relaxed">
+          Adresa koju ste otvorili ne postoji ili je premeštena. Možete se vratiti na početnu stranicu ili pogledati proizvode iz našeg pogona.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <a href={srRoutes.home} class="ak-btn-primary !rounded-md w-full sm:w-auto justify-center">
+            Početna
+          </a>
+          <a href={srRoutes.products} class="ak-btn-secondary-dark !rounded-md w-full sm:w-auto justify-center">
+            Proizvodi
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

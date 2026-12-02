@@ -1,0 +1,13 @@
+# ============================================================
+# Akustika OB - Local Cloudflare Workers Secrets (.dev.vars.example)
+# Copy this file to `.dev.vars` (gitignored) for local testing.
+# In Cloudflare production, set secrets via `npx wrangler secret put`.
+# ============================================================
+
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+CONTACT_TO_EMAIL=akustikaob@mts.rs
+RESEND_FROM_EMAIL=Akustika OB <upit@akustikaob.com>
+
+# Optional: Cloudflare Turnstile (verified only when TURNSTILE_SECRET_KEY is set)
+PUBLIC_TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET_KEY=

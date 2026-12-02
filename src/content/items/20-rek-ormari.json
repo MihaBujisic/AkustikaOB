@@ -1,0 +1,43 @@
+{
+  "id": "rek-ormari",
+  "order": 20,
+  "categorySlug": "ormari-kds-rek",
+  "code": "ORM-REK",
+  "image": "/images/products/rek-ormari.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/ormari-rek.webp"
+  ],
+  "chipSr": "19\" profili na izvlačenje · DC03",
+  "chipEn": "19\" Pull-Out Rails · DC03",
+  "nameSr": "19\" REK ormari",
+  "nameEn": "19\" REK Server and Telecom Cabinets",
+  "shortSr": "Zidni i samostojeći 19\" ormari sa profilima na izvlačenje i vratima sa bravom.",
+  "shortEn": "Wall and floor-standing 19\" cabinets with pull-out mounting rails and lockable doors.",
+  "summarySr": "Samostojeći i zidni 19\" REK ormari za mrežnu, telekomunikacionu i radioničku opremu. Nosači se lako izvlače radi pristupa kablovima i servisa, a vrata imaju sigurnosnu bravu. Visinu i dubinu radimo po vašem prostoru.",
+  "summaryEn": "Floor-standing and wall-mounted 19\" rack cabinets for network, telecom, and control equipment. Internal rails pull out for easy wiring and maintenance, with a lockable front door. Custom heights and depths available.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (1,2–2,0 mm)",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03 (1.2–2.0 mm)",
+  "dimensionsSr": "Standardna 19\" širina, više visina (U) i dubina po potrebi",
+  "dimensionsEn": "Standard 19\" width across multiple U-heights and depths",
+  "surfaceFinishSr": "Plastificiranje u komori po RAL karti (RAL 7035, RAL 7016, RAL 9005)",
+  "surfaceFinishEn": "Oven powder coating to your RAL choice (7035, 7016, 9005)",
+  "standardSr": "19\" montažni standard",
+  "standardEn": "19\" rackmount standard",
+  "variantsSr": [
+    "Puna metalna ili perforirana vrata sa bravom",
+    "Izvlačivi 19\" unutrašnji nosači"
+  ],
+  "variantsEn": [
+    "Solid or ventilated lockable front door",
+    "Pull-out 19\" internal mounting rails"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "REK ormari",
+    "OrmariREK",
+    "19 rack",
+    "server ormari",
+    "mrežna oprema"
+  ]
+}

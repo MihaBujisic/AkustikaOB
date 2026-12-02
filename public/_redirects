@@ -1,0 +1,130 @@
+# ==============================================================================
+# Akustika OB — Complete 301 Redirect Map (Cloudflare Workers Static Assets)
+# Covers all 39+ legacy .htm pages from akustikastarisajt.pdf + renamed routes
+# ==============================================================================
+
+# Note: /kapaciteti, /tehnologije, /en/capabilities, and /rfq 301 redirects
+# are generated automatically from astro.config.mjs into dist/client/_redirects.
+
+# Former v2 category subpaths -> filtered catalog view
+/proizvodi/oem-kotlovi            /proizvodi/?kat=oem-kotlovi                 301
+/proizvodi/oem-kotlovi/           /proizvodi/?kat=oem-kotlovi                 301
+/proizvodi/kucista-elektronika    /proizvodi/?kat=kucista-elektronika         301
+/proizvodi/kucista-elektronika/   /proizvodi/?kat=kucista-elektronika         301
+/proizvodi/ormari-kds-rek         /proizvodi/?kat=ormari-kds-rek              301
+/proizvodi/ormari-kds-rek/        /proizvodi/?kat=ormari-kds-rek              301
+/proizvodi/opruge-zica            /proizvodi/?kat=opruge-zica                 301
+/proizvodi/opruge-zica/           /proizvodi/?kat=opruge-zica                 301
+/proizvodi/cnc-obrada-usluge      /proizvodi/?kat=cnc-obrada-usluge           301
+/proizvodi/cnc-obrada-usluge/     /proizvodi/?kat=cnc-obrada-usluge           301
+/proizvodi/specijalna-oprema      /proizvodi/?kat=specijalna-oprema           301
+/proizvodi/specijalna-oprema/     /proizvodi/?kat=specijalna-oprema           301
+
+/en/products/oem-kotlovi          /en/products/?kat=oem-kotlovi               301
+/en/products/oem-kotlovi/         /en/products/?kat=oem-kotlovi               301
+/en/products/kucista-elektronika  /en/products/?kat=kucista-elektronika       301
+/en/products/kucista-elektronika/ /en/products/?kat=kucista-elektronika       301
+/en/products/ormari-kds-rek       /en/products/?kat=ormari-kds-rek            301
+/en/products/ormari-kds-rek/      /en/products/?kat=ormari-kds-rek            301
+/en/products/opruge-zica          /en/products/?kat=opruge-zica               301
+/en/products/opruge-zica/         /en/products/?kat=opruge-zica               301
+/en/products/cnc-obrada-usluge    /en/products/?kat=cnc-obrada-usluge         301
+/en/products/cnc-obrada-usluge/   /en/products/?kat=cnc-obrada-usluge         301
+/en/products/specijalna-oprema    /en/products/?kat=specijalna-oprema         301
+/en/products/specijalna-oprema/   /en/products/?kat=specijalna-oprema         301
+
+# Legacy core .htm pages (from previous website)
+/default.htm                      /                                           301
+/Default.htm                      /                                           301
+/defaultEng.htm                   /en/                                        301
+/DefaultEng.htm                   /en/                                        301
+/index.htm                        /                                           301
+/index.html                       /                                           301
+/indexEng.htm                     /en/                                        301
+/IndexEng.htm                     /en/                                        301
+/oNama.htm                        /o-nama/                                    301
+/onama.htm                        /o-nama/                                    301
+/O_nama.htm                       /o-nama/                                    301
+/AboutUs.htm                      /en/about/                                  301
+/Proizvodi.htm                    /proizvodi/                                 301
+/proizvodi.htm                    /proizvodi/                                 301
+/ProizvodiEng.htm                 /en/products/                               301
+/proizvodieng.htm                 /en/products/                               301
+/Cenovnik.htm                     /upit/                                      301
+/cenovnik.htm                     /upit/                                      301
+/CenovnikEng.htm                  /en/rfq/                                    301
+/cenovnikeng.htm                  /en/rfq/                                    301
+/Reference.htm                    /o-nama/#partneri                           301
+/reference.htm                    /o-nama/#partneri                           301
+/Kontakt.htm                      /kontakt/                                   301
+/kontakt.htm                      /kontakt/                                   301
+/Contact.htm                      /en/contact/                                301
+/Usluge.htm                       /proizvodnja/                               301
+/usluge.htm                       /proizvodnja/                               301
+/Plastificiranje.htm              /proizvodnja/#plastificiranje               301
+/plastificiranje.htm              /proizvodnja/#plastificiranje               301
+
+# All 39+ legacy product .htm pages -> mapped to exact category & item drawer
+/tipDP.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-dp                     301
+/tipPS.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-ps                     301
+/tipMPK.htm                       /proizvodi/?kat=kucista-elektronika&detalj=tip-mpk                    301
+/tip19.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-19-rack                301
+/tipPA.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-pa                     301
+/tipAL.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-al                     301
+/tip9000.htm                      /proizvodi/?kat=kucista-elektronika&detalj=tip-9000                   301
+/tipRI.htm                        /proizvodi/?kat=kucista-elektronika&detalj=tip-ri                     301
+/tipHTF.htm                       /proizvodi/?kat=kucista-elektronika&detalj=tip-htf                    301
+/tipIP44.htm                      /proizvodi/?kat=kucista-elektronika&detalj=tip-ip44-htx               301
+/tipHTX.htm                       /proizvodi/?kat=kucista-elektronika&detalj=tip-ip44-htx               301
+/tipVucena.htm                    /proizvodi/?kat=kucista-elektronika&detalj=vucena-kutija              301
+/vucenaKutija.htm                 /proizvodi/?kat=kucista-elektronika&detalj=vucena-kutija              301
+/zaKalorifere.htm                 /proizvodi/?kat=oem-kotlovi&detalj=kucista-za-kalorifere              301
+/kaloriferi.htm                   /proizvodi/?kat=oem-kotlovi&detalj=kucista-za-kalorifere              301
+/kotlovi.htm                      /proizvodi/?kat=oem-kotlovi&detalj=oem-kotlovi-kucista                301
+/zaReflektore.htm                 /proizvodi/?kat=kucista-elektronika&detalj=kucista-za-reflektore      301
+/reflektori.htm                   /proizvodi/?kat=kucista-elektronika&detalj=kucista-za-reflektore      301
+/kutijeZaVage.htm                 /proizvodi/?kat=kucista-elektronika&detalj=kutije-za-vage             301
+/vage.htm                         /proizvodi/?kat=kucista-elektronika&detalj=kutije-za-vage             301
+/kamereIInterfoni.htm             /proizvodi/?kat=kucista-elektronika&detalj=kamere-i-interfoni         301
+/kamere.htm                       /proizvodi/?kat=kucista-elektronika&detalj=kamere-i-interfoni         301
+
+/KDSprofili.htm                   /proizvodi/?kat=ormari-kds-rek&detalj=kds-kanalni-sistem              301
+/kdsprofili.htm                   /proizvodi/?kat=ormari-kds-rek&detalj=kds-kanalni-sistem              301
+/OrmariKDS.htm                    /proizvodi/?kat=ormari-kds-rek&detalj=kds-ormari                      301
+/KDSormari.htm                    /proizvodi/?kat=ormari-kds-rek&detalj=kds-ormari                      301
+/OrmariREK.htm                    /proizvodi/?kat=ormari-kds-rek&detalj=rek-ormari                      301
+/REKormari.htm                    /proizvodi/?kat=ormari-kds-rek&detalj=rek-ormari                      301
+/OrmariElektricni.htm             /proizvodi/?kat=ormari-kds-rek&detalj=zidni-elektro-ormari            301
+/OrmariZaDokumentaciju.htm        /proizvodi/?kat=ormari-kds-rek                                        301
+/OrmariZaAlat.htm                 /proizvodi/?kat=ormari-kds-rek&detalj=ormari-za-alat                  301
+/OrmariZaGarderobu.htm            /proizvodi/?kat=ormari-kds-rek&detalj=garderobni-ormari               301
+/ormari.htm                       /proizvodi/?kat=ormari-kds-rek                                        301
+
+/opruge.htm                       /proizvodi/?kat=opruge-zica&detalj=spiralne-opruge-din                301
+/Opruge.htm                       /proizvodi/?kat=opruge-zica&detalj=spiralne-opruge-din                301
+/zicaneKorpe.htm                  /proizvodi/?kat=opruge-zica&detalj=zicane-korpe                       301
+/korpe.htm                        /proizvodi/?kat=opruge-zica&detalj=zicane-korpe                       301
+/zicaniDrzaci.htm                 /proizvodi/?kat=opruge-zica&detalj=zicani-drzaci-table                301
+/zica.htm                         /proizvodi/?kat=opruge-zica&detalj=savijanje-debele-zice              301
+
+/tockovi.htm                      /proizvodi/?kat=specijalna-oprema&detalj=kontejnerski-tockovi-2002    301
+/Tockovi.htm                      /proizvodi/?kat=specijalna-oprema&detalj=kontejnerski-tockovi-2002    301
+/EkoKanta.htm                     /proizvodi/?kat=specijalna-oprema&detalj=eko-kanta-120l               301
+/ekoKante.htm                     /proizvodi/?kat=specijalna-oprema&detalj=eko-kanta-120l               301
+/kante.htm                        /proizvodi/?kat=specijalna-oprema&detalj=eko-kanta-120l               301
+/drzacPozarnogAparata.htm         /proizvodi/?kat=specijalna-oprema&detalj=drzac-pp-aparata             301
+/drzacAlata.htm                   /proizvodi/?kat=specijalna-oprema&detalj=drzaci-za-alat               301
+/drzaci.htm                       /proizvodi/?kat=specijalna-oprema&detalj=drzaci-za-alat               301
+/fiokeZaNovac.htm                 /proizvodi/?kat=specijalna-oprema&detalj=fioke-za-novac               301
+/fioke.htm                        /proizvodi/?kat=specijalna-oprema&detalj=fioke-za-novac               301
+/stalakZaKljuceve.htm             /proizvodi/?kat=specijalna-oprema&detalj=drzaci-za-alat               301
+/stalakZaDiskove.htm              /proizvodi/?kat=specijalna-oprema&detalj=drzaci-za-alat               301
+/pultevi.htm                      /proizvodi/?kat=specijalna-oprema&detalj=metalni-pultevi              301
+/internetKonzole.htm              /proizvodi/?kat=specijalna-oprema&detalj=internet-info-konzole        301
+/TRON2008.htm                     /proizvodi/?kat=specijalna-oprema&detalj=specijalna-prohromska-kucista 301
+/DalasTRON.htm                    /proizvodi/?kat=specijalna-oprema&detalj=specijalna-prohromska-kucista 301
+/EuroTRON.htm                     /proizvodi/?kat=specijalna-oprema&detalj=specijalna-prohromska-kucista 301
+/SlovenTRON.htm                   /proizvodi/?kat=specijalna-oprema&detalj=specijalna-prohromska-kucista 301
+
+/cnc.htm                          /proizvodi/?kat=cnc-obrada-usluge&detalj=usluzna-cnc-obrada           301
+/probijanje.htm                   /proizvodi/?kat=cnc-obrada-usluge&detalj=usluzna-cnc-obrada           301

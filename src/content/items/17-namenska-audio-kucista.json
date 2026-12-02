@@ -1,0 +1,40 @@
+{
+  "id": "namenska-audio-kucista",
+  "order": 17,
+  "categorySlug": "kucista-elektronika",
+  "code": "EL-AUD",
+  "image": "/images/products/namenska-audio-kucista.webp",
+  "chipSr": "Po meri · Od 1 kom do serije",
+  "chipEn": "Custom · 1 pc to Batch",
+  "nameSr": "Audio i elektronska kućišta po meri",
+  "nameEn": "Custom Audio and Electronics Chassis",
+  "shortSr": "Kućišta za pojačala, pretpojačala i posebnu elektroniku po vašem crtežu ili skici, već od 1 komada.",
+  "shortEn": "Custom steel and aluminum chassis for amplifiers and electronics from your drawing or sketch, starting at 1 piece.",
+  "summarySr": "Od izrade audio kućišta 1986. godine i potiče ime Akustika. Pravimo šasije za pojačala, pretpojačala i specijalne elektronske uređaje sa tačnim CNC otvorima za konektore, potenciometre, lampe i hladnjake. Možete naručiti i samo jedan komad.",
+  "summaryEn": "Audio enclosures are where the name Akustika came from back in 1986. We make custom chassis for amplifiers, preamps, and specialized electronics with clean CNC cutouts for jacks, knobs, tubes, and heatsinks. You can order even a single unit.",
+  "materialSr": "Č.0147 / DC03, aluminijum 2–3 mm i prohrom Č.4580 / AISI 304",
+  "materialEn": "DC03 steel, 2–3 mm aluminum, and AISI 304 stainless steel",
+  "dimensionsSr": "Po vašem CAD fajlu, skici ili uzorku (od 1 komada do serije)",
+  "dimensionsEn": "Built to your CAD file, sketch, or sample (from 1 piece to batches)",
+  "surfaceFinishSr": "Mat ili fina struktura RAL 9005 crna, brušeni Al ili polirani prohrom",
+  "surfaceFinishEn": "Matte or fine-textured RAL 9005 black, brushed aluminum, or mirror stainless",
+  "standardSr": "Tačna mesta otvora za konektore i komande",
+  "standardEn": "Accurate hole alignment for connectors and controls",
+  "variantsSr": [
+    "19\" rek i stona kućišta za audio pojačala",
+    "Kućišta za energetsku i mernu elektroniku po merama kupca"
+  ],
+  "variantsEn": [
+    "19\" rack and desktop amplifier chassis",
+    "Custom power and measurement enclosures to your specs"
+  ],
+  "rfqType": "usluzna-cnc",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "audio kućišta",
+    "pojačala",
+    "akustika",
+    "namenska kućišta",
+    "šasije"
+  ]
+}

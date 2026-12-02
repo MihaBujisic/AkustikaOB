@@ -1,0 +1,66 @@
+{
+  "id": "kontejnerski-tockovi-2002",
+  "order": 31,
+  "categorySlug": "specijalna-oprema",
+  "code": "ATEST-162/4",
+  "image": "/images/products/kontejnerski-tockovi-2002.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tockovi-2002.webp"
+  ],
+  "chipSr": "270 kg / točak · Atest 162/4",
+  "chipEn": "270 kg / wheel · Cert. 162/4",
+  "nameSr": "Atestirani kontejnerski točkovi (2002/1, 2002/2, 2002/3)",
+  "nameEn": "Load-Tested Container Casters (2002/1, 2002/2, 2002/3)",
+  "shortSr": "Cinkovani točkovi Ø 200 mm nosivosti 270 kg po točku za kontejnere do 1000 kg (Atest 162/4).",
+  "shortEn": "Zinc-plated Ø 200 mm casters tested to 270 kg per wheel for containers up to 1000 kg (Cert. 162/4).",
+  "summarySr": "Spoljni noseći točak za komunalne i radioničke kontejnere mase do 1000 kg. Sastoji se od cinkovane okretne ili fiksne viljuške, točka sa plastičnim središtem i punom gumom i dvorednog kugličnog ležaja. Nosivost od 270 kg po točku potvrđena je Atestom 162/4 Tehničkog fakulteta u Čačku.",
+  "summaryEn": "Heavy-duty outdoor caster for municipal and industrial waste containers up to 1000 kg. Built with a zinc-plated swivel or fixed steel fork, solid rubber tire on a polyamide core, and a double ball bearing. Rated at 270 kg per wheel under Certificate 162/4 from the Faculty of Technical Sciences Čačak.",
+  "materialSr": "Cinkovana čelična viljuška + gumena obloga točka + kuglični poliamid ležaj",
+  "materialEn": "Zinc-plated steel fork + solid rubber tread + polyamide ball bearing",
+  "dimensionsSr": "Točak Ø 200 × 50 mm · osovina Ø 20 mm · ofset 70 mm · ploča 140 × 115 mm · visina H = 240 mm",
+  "dimensionsEn": "Wheel Ø 200 × 50 mm · axle Ø 20 mm · offset 70 mm · plate 140 × 115 mm · total height 240 mm",
+  "surfaceFinishSr": "Galvansko cinkovanje viljuške i kočnice",
+  "surfaceFinishEn": "Zinc plating on steel fork and foot brake",
+  "standardSr": "Atest 162/4, Tehnički fakultet u Čačku (nosivost 270 kg po točku)",
+  "standardEn": "Certificate 162/4, FTN Čačak (270 kg tested load per wheel)",
+  "variantsSr": [
+    "2002/1: Okretni kontejnerski točak bez kočnice (200 / 50 / 20 / 70 / 140×115 / 240 mm)",
+    "2002/2: Okretni kontejnerski točak sa kočnicom (200 / 50 / 20 / 70 / 140×115 / 240 mm)",
+    "2002/3: Fiksni noseći kontejnerski točak (200 / 50 / 20 / 70 / 140×115 / 240 mm)"
+  ],
+  "variantsEn": [
+    "2002/1: Swivel container caster without brake (200 / 50 / 20 / 70 / 140×115 / 240 mm)",
+    "2002/2: Swivel container caster with foot brake (200 / 50 / 20 / 70 / 140×115 / 240 mm)",
+    "2002/3: Fixed heavy-duty container caster (200 / 50 / 20 / 70 / 140×115 / 240 mm)"
+  ],
+  "specTableRows": [
+    {
+      "model": "2002/1",
+      "specSr": "Ø 200 × 50 mm · osovina Ø 20 · ofset 70 · ploča 140×115 · H=240 mm (okretni bez kočnice)",
+      "specEn": "Ø 200 × 50 mm · axle Ø 20 · offset 70 · plate 140×115 · H=240 mm (swivel, no brake)"
+    },
+    {
+      "model": "2002/2",
+      "specSr": "Ø 200 × 50 mm · osovina Ø 20 · ofset 70 · ploča 140×115 · H=240 mm (okretni sa kočnicom)",
+      "specEn": "Ø 200 × 50 mm · axle Ø 20 · offset 70 · plate 140×115 · H=240 mm (swivel with brake)"
+    },
+    {
+      "model": "2002/3",
+      "specSr": "Ø 200 × 50 mm · osovina Ø 20 · ofset 70 · ploča 140×115 · H=240 mm (270 kg / točak)",
+      "specEn": "Ø 200 × 50 mm · axle Ø 20 · offset 70 · plate 140×115 · H=240 mm (270 kg / wheel)"
+    }
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "točkovi",
+    "tockovi",
+    "2002/1",
+    "2002/2",
+    "2002/3",
+    "270 kg",
+    "1000 kg",
+    "atest 162/4",
+    "kontejneri"
+  ]
+}

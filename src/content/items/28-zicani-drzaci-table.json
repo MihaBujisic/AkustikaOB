@@ -1,0 +1,46 @@
+{
+  "id": "zicani-drzaci-table",
+  "order": 28,
+  "categorySlug": "opruge-zica",
+  "code": "ŽIC-TAB",
+  "image": "/images/products/zicani-drzaci-table.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/zicani-drzaci.webp"
+  ],
+  "chipSr": "1-redni i 2-redni · Table sa kukama",
+  "chipEn": "Single/Double Hooks · Display Boards",
+  "nameSr": "Žičani držači i prodajne table sa kukama",
+  "nameEn": "Retail Wire Hooks and Display Boards",
+  "shortSr": "Jednoredne i dvoredne kuke (sa ili bez nosača cene) i zidne ili pokretne prodajne table.",
+  "shortEn": "Single and double wire hooks (with or without price holders) plus wall or rolling display boards.",
+  "summarySr": "Pravimo kuke i prodajne table za opremanje prodavnica i radionica: jednoredne i dvoredne žičane držače različitih dužina (sa ili bez mesta za cenu), kao i perforirane limene ili žičane table za zid ili na točkićima.",
+  "summaryEn": "We make wire hooks and perforated display stands for retail stores and shops: single- and double-prong hooks in custom lengths (with or without price-tag holders), plus wall-mounted or rolling display boards.",
+  "materialSr": "Čelična žica + perforirani čelični lim Č.0147 / DC03",
+  "materialEn": "Steel wire + CNC-perforated DC03 steel sheet",
+  "dimensionsSr": "Dužine kuka i razmak kačenja prilagođavamo vašim postojećim policama",
+  "dimensionsEn": "Hook lengths and mounting pitch matched to your existing fixtures",
+  "surfaceFinishSr": "Plastificirano u komori po RAL karti, cinkovano ili niklovano",
+  "surfaceFinishEn": "Oven RAL powder coat, zinc plating, or bright nickel plating",
+  "standardSr": "Prilagođavanje postojećem koraku perforacije",
+  "standardEn": "Matched to your existing pegboard spacing",
+  "variantsSr": [
+    "Jednoredni i dvoredni žičani držači (sa i bez držača za cenu)",
+    "Zidne perforirane i žičane prodajne table",
+    "Samostojeći prodajni stalci na točkićima"
+  ],
+  "variantsEn": [
+    "Single- and double-wire hooks (with or without price holder)",
+    "Wall-mounted perforated steel and wire-grid boards",
+    "Rolling freestanding display racks on casters"
+  ],
+  "rfqType": "opruge-zica",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "žičani držači",
+    "zicaniDrzaci",
+    "kuke za prodavnice",
+    "perforirane table",
+    "niklovano",
+    "cinkovano"
+  ]
+}

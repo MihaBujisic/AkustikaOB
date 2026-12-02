@@ -1,0 +1,57 @@
+# Akustika OB
+
+> Izrada metalnih proizvoda, opruga i obrada lima po meri u Ovčar Banji kod Čačka od 1. juna 1986. godine. Radimo od jednog komada i prototipa do velikih serija, po CAD crtežu, skici ili fizičkom uzorku.
+>
+> Custom metal fabrication, sheet-metal enclosures, springs, and powder coating in Ovčar Banja near Čačak, Serbia since June 1, 1986. From single prototypes to large serial runs based on CAD files, sketches, or physical samples.
+
+## Stranice sajta (SR)
+
+- [Početna](https://akustikaob.com/): Pregled radionice, 6 grupa proizvoda, 4 koraka izrade, patenti, atesti i direktan kontakt.
+- [Proizvodi](https://akustikaob.com/proizvodi/): Katalog sa 37 aktivnih metalnih proizvoda u 6 grupa (kućišta kotlova i elektronike, elektro/KDS/REK ormari, opruge, uslužna obrada lima i specijalna oprema).
+- [Proizvodnja](https://akustikaob.com/proizvodnja/): Tehnologije pogona, interaktivni 3D RAL konfigurator plastificiranja, tabela materijala (JUS/DIN/EN) i česta pitanja.
+- [O nama](https://akustikaob.com/o-nama/): Istorijat od 1986. godine, patenti i priznanja, način saradnje i Google mapa prilaza pogonu u Ovčar Banji.
+- [Pošalji upit](https://akustikaob.com/upit/): Online forma za ponudu sa lokalnim 2D/3D pregledom fajlova (.dxf, .dwg, .step, .stp, .stl, .pdf, .zip, slike do 20 MB).
+- [Kontakt](https://akustikaob.com/kontakt/): Telefon, Viber, WhatsApp, mejl, radno vreme i brza poruka.
+
+## Website Pages (EN)
+
+- [Home](https://akustikaob.com/en/): Overview of the workshop in Ovčar Banja, 6 product divisions, fabrication steps, patents, and certificates.
+- [Products](https://akustikaob.com/en/products/): Full visual catalog of 37 metal products across 6 categories with technical specifications.
+- [Production](https://akustikaob.com/en/production/): Sheet-metal and wire technologies, interactive 3D RAL powder-coating studio, DIN/EN materials table, and FAQ.
+- [About](https://akustikaob.com/en/about/): Workshop timeline since 1986, patents, OEM & single-piece cooperation, and location map.
+- [Request a Quote](https://akustikaob.com/en/rfq/): Online quote form with local browser CAD preview and attachments up to 20 MB.
+- [Contact](https://akustikaob.com/en/contact/): Direct phone, Viber, WhatsApp, email, working hours, and quick message form.
+
+## Tehnologije i mogućnosti pogona / Capabilities
+
+- Sečenje lima na hidrauličnim makazama i CNC plazmi
+- Trumpf CNC probijanje i prosecanje otvora po crtežu
+- Apkant savijanje lima dužine do 2000 mm
+- Lasersko i tačkasto zavarivanje čelika, prohroma i aluminijuma
+- Poliranje prohroma (AISI 304) do sjaja ogledala
+- Elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti: mat, polusjaj, sjaj, fina i gruba struktura)
+- Automatizovano navijanje spiralnih opruga (pritisne, zatezne, torzione) od žice Ø 0,2-12 mm i savijanje debele žice
+
+## Materijali, patenti i standardi / Materials, Patents & Standards
+
+- Materijali lima: hladno valjani čelični lim Č.0147 / DC03 (SRPS EN 10130), lim za duboko izvlačenje Č.0148 / DC04 (SRPS EN 10130), nerđajući prohrom Č.4580 / AISI 304 (EN 10088), aluminijum EN AW (2,0 mm i 3,0 mm).
+- Opružne žice: DIN 17223 / EN 10270-1, nerđajuća Cr-Ni DIN 17224 / EN 10270-3, legirani opružni čelik DIN 17225 / EN 10270-2.
+- Mali patent MP-026/03 (2003): metalni KDS kablovski kanalni sistem 50x60x2000 mm sa nastavcima.
+- Priznanje „Korak u budućnost“ na 54. Međunarodnom sajmu tehnike u Beogradu (2010) i patentna prijava P-2010/0435.
+- Atest 162/4 Tehničkog fakulteta u Čačku: kontejnerski točkovi (serije 2002/1, 2002/2, 2002/3) nosivosti 270 kg po točku.
+
+## Logistika i isporuka / Logistics & Delivery
+
+- Preuzimanje direktno u pogonu u Ovčar Banji, neposredno uz magistralni put Čačak-Užice (prilaz za auto, kombi i kamion).
+- Slanje gotovih delova i opruga kurirskom službom na adresu kupca širom Srbije, kao i dogovor za transport i izvoz u regionu i Evropi.
+
+## Kontakt i NAP / Contact
+
+- Naziv: Akustika OB
+- Adresa: Ovčar Banja, 32242 Čačak, Srbija
+- Telefon / Viber / WhatsApp: +381 65 553 8498 (065 55 38 498)
+- Mejl: akustikaob@mts.rs
+- Web: https://akustikaob.com
+- Osnovano: 1986-06-01
+- Radno vreme: Pon-Pet 07:30-16:00, Subota 07:30-15:00, Nedelja zatvoreno
+- Detaljan katalog i Q&A: https://akustikaob.com/llms-full.txt

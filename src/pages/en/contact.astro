@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ContactPageView from '@/components/sections/ContactPageView.astro';
+---
+
+<BaseLayout
+  locale="en"
+  title="Contact: Workshop in Ovčar Banja, Serbia"
+  description="Contact Akustika OB workshop in Ovčar Banja, 32242 Čačak, Serbia: phone +381 65 553 8498, email akustikaob@mts.rs. Mon-Fri 07:30-16:00, Sat 07:30-15:00."
+  canonicalPath="/en/contact/"
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: 'Contact', path: '/en/contact/' },
+  ]}
+>
+  <ContactPageView locale="en" />
+</BaseLayout>

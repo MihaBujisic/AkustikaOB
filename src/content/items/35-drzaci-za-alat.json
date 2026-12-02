@@ -1,0 +1,44 @@
+{
+  "id": "drzaci-za-alat",
+  "order": 35,
+  "categorySlug": "specijalna-oprema",
+  "code": "RAD-DRŽ",
+  "image": "/images/products/drzaci-za-alat.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/drzaci-alata.webp"
+  ],
+  "chipSr": "Čelični lim · 2 veličine",
+  "chipEn": "DC03 Steel · 2 Sizes",
+  "nameSr": "Zidni držači za alat",
+  "nameEn": "Wall-Mounted Tool Holders",
+  "shortSr": "Zidni nosači od plastificiranog čeličnog lima za uredno odlaganje ručnog alata u radionici.",
+  "shortEn": "Powder-coated steel wall racks in two sizes for keeping screwdrivers, files, and hand tools organized.",
+  "summarySr": "Zidni držači za šrafcigere, turpije, ključeve i sitan radionički alat. Pravimo ih od čeličnog lima sa izbušenim rupama za kačenje na zid, u dve standardne dužine ili po vašim merama.",
+  "summaryEn": "Wall-mounted tool racks for screwdrivers, files, wrenches, and everyday shop tools. Formed from DC03 steel with pre-punched wall mounting holes in two standard lengths or made to size.",
+  "materialSr": "Čelični lim Č.0147 / DC03",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03",
+  "dimensionsSr": "Dve standardne dužine sa rupama za tiplovanje na zid",
+  "dimensionsEn": "Two standard lengths with wall mounting holes",
+  "surfaceFinishSr": "Plastificiranje u komori u boji po želji (RAL 3000, RAL 5010, RAL 7016)",
+  "surfaceFinishEn": "Oven powder coat in RAL 3000, RAL 5010, RAL 7016, or custom color",
+  "standardSr": "CNC izrezani otvori za različite vrste alata",
+  "standardEn": "CNC-punched slots for different hand tools",
+  "variantsSr": [
+    "Kraći zidni držač alata",
+    "Duži zidni držač alata",
+    "Stalci za ključeve i sitnu opremu po želji"
+  ],
+  "variantsEn": [
+    "Short wall tool rack",
+    "Long wall tool rack",
+    "Custom key and small-item racks"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "držači za alat",
+    "drzacAlata",
+    "radionica",
+    "stalak za ključeve"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "tip-19-rack",
+  "order": 6,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-19\"",
+  "image": "/images/products/tip-19-rack.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-19-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-19-foto.webp",
+    "/images/katalog/arhiva/tip-19-skica.webp"
+  ],
+  "chipSr": "L = 19\" · Č.0147 + Al 3 mm",
+  "chipEn": "19\" Rack · DC03 + Al 3 mm",
+  "nameSr": "19\" rek kućište za elektroniku (tip 19\")",
+  "nameEn": "19\" Rackmount Enclosure (Type 19\")",
+  "shortSr": "Standardno 19-inčno kućište za REK ormare sa jakom aluminijumskom prednjom pločom 3 mm.",
+  "shortEn": "Standard 19-inch rackmount case with a rigid 3 mm aluminum faceplate and steel body.",
+  "summarySr": "Ugradno 19\" kućište za telekomunikacionu, mernu, audio i upravljačku elektroniku. Telo pravimo od lima Č.0147 (DC03) sa ventilacionim prorezima, a prednju 19\" ploču sa ušicama za montažu od aluminijuma debljine 3 mm.",
+  "summaryEn": "Standard 19\" rackmount chassis (L = 482.6 mm) for telecom, measurement, audio, and control electronics. Combines a ventilated DC03 steel body with a 3 mm aluminum rack faceplate.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja rek ploča Al lim 3,0 mm",
+  "materialEn": "DC03 steel body + 3.0 mm aluminum 19\" front panel",
+  "dimensionsSr": "Širina L = 19\" (482,6 mm) · visine 1U, 2U, 3U, 4U i dubine T po želji",
+  "dimensionsEn": "Width L = 19\" (482.6 mm) · heights 1U, 2U, 3U, 4U and custom depths T",
+  "surfaceFinishSr": "Plastificiranje kućišta u komori (RAL 9005 / 7035) + brušena ili plastificirana Al ploča",
+  "surfaceFinishEn": "Oven powder-coated body (RAL 9005 / 7035) + brushed or coated Al faceplate",
+  "standardSr": "19\" IEC / DIN rek standard",
+  "standardEn": "19\" IEC / DIN rackmount standard",
+  "variantsSr": [
+    "Visine 1U, 2U, 3U, 4U (i druge dubine po zahtevu)",
+    "CNC probijanje otvora za konektore i displeje na Al 3 mm ploči"
+  ],
+  "variantsEn": [
+    "1U, 2U, 3U, and 4U heights with custom depths",
+    "Custom CNC cutouts for connectors and displays on the 3 mm Al faceplate"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Aluminijum 2–3 mm",
+  "searchKeywords": [
+    "tip 19",
+    "19 inca",
+    "19 rack",
+    "rek kućište",
+    "Al 3 mm",
+    "telekomunikacije"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zicane-korpe",
+  "order": 27,
+  "categorySlug": "opruge-zica",
+  "code": "ŽIC-KOR",
+  "image": "/images/products/zicane-korpe.webp",
+  "schematicImage": "/images/katalog/arhiva/zicane-korpe.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/zicane-korpe.webp"
+  ],
+  "chipSr": "Punktovano · RAL plastificirano",
+  "chipEn": "Spot-Welded · Powder-Coated",
+  "nameSr": "Žičane korpe",
+  "nameEn": "Spot-Welded Wire Baskets",
+  "shortSr": "Čvrste punktovane i plastificirane žičane korpe za magacine, radnje i rashladne vitrine.",
+  "shortEn": "Sturdy spot-welded and powder-coated wire baskets for storage, shops, and display freezers.",
+  "summarySr": "Pravimo žičane korpe spajane tačkastim zavarivanjem (punktovanjem) da drže veći teret bez uvijanja. Plastificiramo ih u boji po želji ili cinkujemo, a dimenzije pravimo po vašim policama ili vitrinama.",
+  "summaryEn": "We build spot-welded steel wire baskets strong enough for heavy daily loads. Finished in your choice of RAL powder coat or zinc plating, and sized to fit your shelves or display freezers.",
+  "materialSr": "Svetlovučena čelična žica raznih prečnika",
+  "materialEn": "Cold-drawn steel wire in various diameters",
+  "dimensionsSr": "Pravougaone, polukružne i spratne korpe po vašim merama",
+  "dimensionsEn": "Rectangular, curved, and stacked baskets built to your dimensions",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori u boji po želji ili cinkovanje",
+  "surfaceFinishEn": "Oven RAL powder coating in any color or zinc plating",
+  "standardSr": "Otporno na rđu i vlagu",
+  "standardEn": "Rust- and moisture-resistant finish",
+  "variantsSr": [
+    "Zidne i stubne žičane korpe",
+    "Višespratne prodajne korpe i umetci za zamrzivače i vitrine"
+  ],
+  "variantsEn": [
+    "Wall- and post-mounted wire baskets",
+    "Multi-tier shop bins and freezer divider baskets"
+  ],
+  "rfqType": "opruge-zica",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "žičane korpe",
+    "zicaneKorpe",
+    "punktovane korpe",
+    "prodajne korpe"
+  ]
+}

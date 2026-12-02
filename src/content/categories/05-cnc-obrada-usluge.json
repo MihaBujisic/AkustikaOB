@@ -1,0 +1,36 @@
+{
+  "slug": "cnc-obrada-usluge",
+  "order": 5,
+  "code": "05",
+  "studioImage": "/images/studio/cat-05-cnc.webp",
+  "titleSr": "Uslužna obrada lima, zavarivanje i plastificiranje",
+  "titleEn": "Custom Sheet Metal Work, Welding & Powder Coating",
+  "navShortSr": "Uslužna obrada lima",
+  "navShortEn": "Custom Sheet Metal Work",
+  "shortSr": "Sečenje, CNC probijanje, savijanje, zavarivanje i plastificiranje lima po crtežu, skici ili uzorku, od jednog komada do serija.",
+  "shortEn": "Sheet cutting, CNC punching, bending, welding, and powder coating from your drawing, sketch, or sample, from one piece to batches.",
+  "descriptionSr": "Sečemo lim na makazama i plazmi, probijamo na Trumpf CNC mašini, savijamo na apkant presi, varimo laserom ili tačkasto i plastificiramo u komori po RAL karti. Radimo i pojedinačne delove i serije.",
+  "descriptionEn": "We shear and plasma-cut sheet metal, punch on our Trumpf CNC press, bend on press brakes, laser or spot weld, and bake powder coat in our RAL oven. Single pieces or serial batches.",
+  "materialsSr": [
+    "Č.0147 (DC03)",
+    "Č.0148 (DC04)",
+    "Č.4580 (AISI 304)",
+    "Al lim 2–3 mm"
+  ],
+  "materialsEn": [
+    "DC03 Steel",
+    "DC04 Steel",
+    "AISI 304 Stainless",
+    "Al Sheet 2–3 mm"
+  ],
+  "standardsSr": [
+    "Izrada po crtežu, skici ili uzorku",
+    "Plastificiranje u komori po RAL karti"
+  ],
+  "standardsEn": [
+    "Built from drawing, sketch, or sample",
+    "Chamber RAL powder coating"
+  ],
+  "rfqDefaultType": "usluzna-cnc",
+  "rfqDefaultMaterial": "Č.0147 (DC03)"
+}

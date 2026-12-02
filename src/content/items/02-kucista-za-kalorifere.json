@@ -1,0 +1,49 @@
+{
+  "id": "kucista-za-kalorifere",
+  "order": 2,
+  "categorySlug": "oem-kotlovi",
+  "code": "OEM-KAL",
+  "image": "/images/products/kucista-za-kalorifere.webp",
+  "schematicImage": "/images/katalog/arhiva/za-kalorifere-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/za-kalorifere-foto.webp",
+    "/images/katalog/arhiva/za-kalorifere-skica.webp"
+  ],
+  "chipSr": "HLV lim · 2,5–4 kW (3 veličine)",
+  "chipEn": "CR Steel · 2.5–4 kW (3 sizes)",
+  "nameSr": "Kućišta za kalorifere (2,5–4 kW)",
+  "nameEn": "Electric Fan-Heater Housings (2.5–4 kW)",
+  "shortSr": "Kućišta od hladno valjanog plastificiranog lima za grejače 2,5–4 kW u tri veličine.",
+  "shortEn": "Powder-coated cold-rolled steel casings for 2.5–4 kW heaters in three standard sizes.",
+  "summarySr": "Kućišta za električne kalorifere od hladno valjanog (HLV) lima sa prednjim usmerivačima vazduha, otvorom za ventilator i nosačem ručke. Plastificiramo ih u komori po RAL karti, a po potrebi menjamo raspored otvora.",
+  "summaryEn": "Cold-rolled steel enclosures for electric fan heaters with front airflow louvers, rear fan opening, and handle mount. Oven-cured in any RAL shade, with custom cutout layouts on request.",
+  "materialSr": "Hladno valjani lim (HLV / DC03)",
+  "materialEn": "Cold-rolled steel sheet (DC03 / EN 10130)",
+  "dimensionsSr": "Tri standardne veličine za grejače snage 2,5–4,0 kW",
+  "dimensionsEn": "Three standard sizes for 2.5–4.0 kW heating elements",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti)",
+  "surfaceFinishEn": "Electrostatic powder coating baked in our oven to RAL Classic chart",
+  "standardSr": "3 standardne veličine ili izrada po meri",
+  "standardEn": "3 standard sizes or built to custom drawing",
+  "variantsSr": [
+    "Malo kućište kalorifera (za grejače 2,5 kW)",
+    "Srednje kućište kalorifera (za grejače 3,0–3,5 kW)",
+    "Veliko kućište kalorifera (za grejače 4,0 kW)"
+  ],
+  "variantsEn": [
+    "Small fan-heater casing (2.5 kW class)",
+    "Medium fan-heater casing (3.0–3.5 kW class)",
+    "Large fan-heater casing (4.0 kW class)"
+  ],
+  "rfqType": "serijska-oem",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "kaloriferi",
+    "zaKalorifere",
+    "grejna tehnika",
+    "HLV",
+    "2.5 kW",
+    "4 kW",
+    "heaters"
+  ]
+}

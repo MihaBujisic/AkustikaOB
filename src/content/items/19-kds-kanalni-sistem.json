@@ -1,0 +1,46 @@
+{
+  "id": "kds-kanalni-sistem",
+  "order": 19,
+  "categorySlug": "ormari-kds-rek",
+  "code": "MP-026/03",
+  "image": "/images/products/kds-kanalni-sistem.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/kds-profili.webp"
+  ],
+  "chipSr": "Patent MP-026/03 · 50×60×2000",
+  "chipEn": "Patent MP-026/03 · 50×60×2000",
+  "nameSr": "Patentirani KDS metalni kanalni sistem",
+  "nameEn": "Patented KDS Metal Cable Duct System",
+  "shortSr": "Zaštićen metalni kanal 50×60×2000 mm sa L, T i krstastim nastavcima i prelazima na plastične kanale.",
+  "shortEn": "Patented 50×60×2000 mm steel cable duct with L, T, cross fittings, and plastic-duct adapters.",
+  "summarySr": "Metalni KDS kablovski sistem registrovan kao mali patent MP-026/03 (21.03.2003.). U sistem spadaju osnovni kanal 50×60×2000 mm, pravi, ugaoni L, račvasti T i krstasti nastavci, kao i prelazi na plastične kanale (L-levi, L-desni i T tip).",
+  "summaryEn": "Metal cable-routing duct system registered under Utility Patent MP-026/03 (March 21, 2003). Includes 50×60×2000 mm straight channels, straight, L, T, and cross steel junctions, plus left-L, right-L, and T adapters to plastic ducts.",
+  "materialSr": "Čelični lim Č.0147 / DC03",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03",
+  "dimensionsSr": "Osnovni KDS kanal: 50 × 60 × 2000 mm + pripadajući nastavci",
+  "dimensionsEn": "Base KDS channel: 50 × 60 × 2000 mm + matching junction fittings",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori (RAL 7035, RAL 9010 ili po izboru)",
+  "surfaceFinishEn": "Oven-cured powder coating (RAL 7035, RAL 9010, or custom RAL)",
+  "standardSr": "Mali patent br. MP-026/03 (21.03.2003.)",
+  "standardEn": "Utility Patent No. MP-026/03 (21.03.2003)",
+  "variantsSr": [
+    "Pravi KDS kanal 50 × 60 × 2000 mm",
+    "Nastavci za metalni kanal: pravi, L-tip, T-tip i krstasti (+)",
+    "Prelazi sa metalnog na plastične kanale: L-levi, L-desni i T-tip"
+  ],
+  "variantsEn": [
+    "Straight KDS duct profile 50 × 60 × 2000 mm",
+    "Metal-to-metal fittings: straight coupler, L-elbow, T-branch, cross (+)",
+    "Metal-to-plastic transitions: L-left, L-right, and T-adapter"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "KDS profili",
+    "KDSprofili",
+    "MP-026/03",
+    "patent",
+    "50x60x2000",
+    "kablovski kanali"
+  ]
+}

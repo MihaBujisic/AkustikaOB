@@ -1,0 +1,48 @@
+{
+  "id": "kucista-za-reflektore",
+  "order": 14,
+  "categorySlug": "kucista-elektronika",
+  "code": "REF-115",
+  "image": "/images/products/kucista-za-reflektore.webp",
+  "schematicImage": "/images/katalog/arhiva/za-reflektore-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/za-reflektore-foto.webp",
+    "/images/katalog/arhiva/za-reflektore-skica.webp"
+  ],
+  "chipSr": "Č.0147 (1 i 3 mm) · Al Ø 115 mm",
+  "chipEn": "DC03 (1 & 3 mm) · Al Ø 115 mm",
+  "nameSr": "Kućišta za reflektore (1–12 sijalica)",
+  "nameEn": "Floodlight Housings (1–12 Lamps)",
+  "shortSr": "Kućišta od lima Č.0147 (1 mm i 3 mm) sa Al prstenom Ø 115 mm u 1-, 2- i 3-rednim verzijama.",
+  "shortEn": "1 mm and 3 mm DC03 steel lamp housings with Ø 115 mm aluminum rings in 1-, 2-, and 3-row layouts.",
+  "summarySr": "Kućišta za reflektore od lima Č.0147 (DC03): plašt od 1 mm i noseća viljuška od 3 mm, sa aluminijumskim prstenovima Ø 115 mm za 1 do 12 sijalica. Plastificirana u crnoj, beloj ili drugoj RAL boji.",
+  "summaryEn": "Steel floodlight housings made from 1 mm DC03 body sheet and heavy 3 mm mounting brackets, fitted with Ø 115 mm aluminum rings for 1 to 12 lamps. Powder-coated in black, white, or any RAL color.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (1,0 mm i 3,0 mm) + Al prsten Ø 115 mm",
+  "materialEn": "DC03 steel (1.0 mm housing and 3.0 mm bracket) + Ø 115 mm Al ring",
+  "dimensionsSr": "Al prsten Ø 115 mm · 1-redni, 2-redni (4, 6, 8) i 3-redni (9, 12 sijalica)",
+  "dimensionsEn": "Ø 115 mm Al ring · 1-row, 2-row (4, 6, 8), and 3-row (9, 12 lamps)",
+  "surfaceFinishSr": "Termootporno plastificiranje u komori (RAL 9005, RAL 9016 ili po izboru)",
+  "surfaceFinishEn": "Heat-resistant oven powder coating (RAL 9005, RAL 9016, or custom)",
+  "standardSr": "SRPS EN 10130 · Ojačani nosač 3 mm",
+  "standardEn": "EN 10130 · Heavy 3 mm mounting yoke",
+  "variantsSr": [
+    "Jednoredni reflektori (1 ili više sijalica)",
+    "Dvoredni reflektori (4, 6 ili 8 sijalica)",
+    "Troredni reflektori (9 ili 12 sijalica)"
+  ],
+  "variantsEn": [
+    "Single-row housings (1 or more lamps)",
+    "Double-row housings (4, 6, or 8 lamps)",
+    "Triple-row housings (9 or 12 lamps)"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "reflektori",
+    "zaReflektore",
+    "Ø 115",
+    "rasveta",
+    "12 sijalica",
+    "Č.0147"
+  ]
+}

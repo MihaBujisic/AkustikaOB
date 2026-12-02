@@ -1,0 +1,45 @@
+{
+  "id": "tip-pa",
+  "order": 7,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-PA",
+  "image": "/images/products/tip-pa.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-pa-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-pa-foto.webp",
+    "/images/katalog/arhiva/tip-pa-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 · Plastificirano",
+  "chipEn": "DC03 Steel · Powder-Coated",
+  "nameSr": "Kućište za elektroniku (tip PA)",
+  "nameEn": "Electronics Enclosure (Type PA)",
+  "shortSr": "Čvrsto kutijasto kućište od lima Č.0147 sa bočnim prorezima za hlađenje i demontažnim pločama.",
+  "shortEn": "Sturdy box-shaped DC03 steel enclosure with side cooling slots and removable end panels.",
+  "summarySr": "Univerzalno metalno kućište tip PA od lima Č.0147 (DC03) sa vertikalnim bočnim prorezima za hlađenje napajanja, transformatora i upravljačkih ploča. Plastificiramo u željenoj RAL nijansi.",
+  "summaryEn": "General-purpose Type PA steel box made from DC03 sheet with vertical side cooling slots for power supplies, transformers, and control boards. Finished in your choice of RAL shade.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (SRPS EN 10130)",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03 (EN 10130)",
+  "dimensionsSr": "Standardne mere L × H × T ili dimenzije po vašem crtežu",
+  "dimensionsEn": "Standard L × H × T sizes or custom dimensions",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u prahu (sa pečenjem u komori po RAL karti)",
+  "surfaceFinishEn": "Oven-cured electrostatic powder coating to RAL Classic chart",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Standardna siva ili crna boja, ili RAL po izboru",
+    "CNC otvori za priključke, osigurače i prekidače"
+  ],
+  "variantsEn": [
+    "Standard grey or black finish, or custom RAL",
+    "Custom CNC openings for terminals, fuses, and switches"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip PA",
+    "tipPA",
+    "kućište",
+    "Č.0147",
+    "DC03"
+  ]
+}

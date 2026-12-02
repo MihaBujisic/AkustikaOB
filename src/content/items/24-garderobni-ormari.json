@@ -1,0 +1,45 @@
+{
+  "id": "garderobni-ormari",
+  "order": 24,
+  "categorySlug": "ormari-kds-rek",
+  "code": "ORM-GAR",
+  "image": "/images/products/garderobni-ormari.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/ormari-garderoba.webp"
+  ],
+  "chipSr": "Pogoni · Zdravstvo · Ustanove",
+  "chipEn": "Workshops · Clinics · Institutions",
+  "nameSr": "Garderobni ormari",
+  "nameEn": "Steel Wardrobe Lockers",
+  "shortSr": "Metalni garderobni ormari sa ventilacijom, policama ili šipkom za kačenje i bravicom.",
+  "shortEn": "Ventilated steel lockers with hanging rods or shelves, key locks, and left or right doors.",
+  "summarySr": "Metalni garderobni ormari za radionice, fabrike, bolnice, škole i vojne objekte. Unutra mogu imati šipku za kačenje odeće, pregradu za čistu i radnu odeću ili police, sa levim ili desnim otvaranjem vrata.",
+  "summaryEn": "Sturdy sheet-steel lockers for workshops, factories, clinics, and institutions. Available with hanging rods, clean/workwear dividers, or internal shelves, with left- or right-hand door swing.",
+  "materialSr": "Čelični lim Č.0147 / DC03",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03",
+  "dimensionsSr": "Jednodelni, dvodelni, trodelni i četvorodelni garderobni ormari",
+  "dimensionsEn": "1-, 2-, 3-, and 4-compartment locker units",
+  "surfaceFinishSr": "Plastificiranje u komori (RAL 7035, RAL 5010 ili druga RAL nijansa)",
+  "surfaceFinishEn": "Oven RAL powder coating (RAL 7035, RAL 5010, or custom shade)",
+  "standardSr": "Ventilacione žaluzine i cilindar brava ili ušica za katanac",
+  "standardEn": "Stamped ventilation louvers and cylinder locks or padlock hasps",
+  "variantsSr": [
+    "Sa šipkom za kačenje (i opcija podele čista/radna odeća)",
+    "Sa unutrašnjim policama",
+    "Levo ili desno otvaranje vrata"
+  ],
+  "variantsEn": [
+    "Hanging-rod interior (optional clean/workwear divider)",
+    "Internal shelf layout",
+    "Left or right door swing"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "garderobni ormari",
+    "OrmariZaGarderobu",
+    "lokeri",
+    "zdravstvo",
+    "vojska"
+  ]
+}

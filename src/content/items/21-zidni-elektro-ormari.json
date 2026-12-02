@@ -1,0 +1,45 @@
+{
+  "id": "zidni-elektro-ormari",
+  "order": 21,
+  "categorySlug": "ormari-kds-rek",
+  "code": "ORM-EL",
+  "image": "/images/products/zidni-elektro-ormari.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/ormari-elektricni.webp"
+  ],
+  "chipSr": "Ugradni i nadgradni · DC03",
+  "chipEn": "Flush & Surface Mount · DC03",
+  "nameSr": "Zidni elektro ormari",
+  "nameEn": "Wall-Mounted Electrical Cabinets",
+  "shortSr": "Ugradni i nadgradni elektro ormari sa bravom, montažnom pločom i uvodnicima za kablove.",
+  "shortEn": "Flush and wall-mounted electrical boxes with locks, backplates, and cable entries.",
+  "summarySr": "Zidni elektro ormari koji se kače na zid ili ugrađuju u zid. Dolaze sa bravom, unutrašnjom pocinkovanom montažnom pločom, bočnim uvodnicima i po želji otvorima na vratima za instrumente i prekidače. Radimo i pojedinačne mere.",
+  "summaryEn": "Wall-mounted and flush-mount steel electrical cabinets supplied with a cam lock, galvanized internal mounting plate, side cable entries, and optional door cutouts for meters and switches. Custom sizes built to order.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (1,0–1,5 mm) + pocinkovana montažna ploča",
+  "materialEn": "DC03 steel (1.0–1.5 mm) + galvanized internal mounting plate",
+  "dimensionsSr": "Standardne veličine ili izrada tačno po vašoj šemi i merama",
+  "dimensionsEn": "Standard sizes or built to your panel layout and dimensions",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori (RAL 7035 fina struktura ili druga RAL boja)",
+  "surfaceFinishEn": "Oven powder coating (RAL 7035 fine texture or any RAL color)",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Nadgradni zidni elektro ormari",
+    "Ugradni elektro ormari sa spoljnim ramom",
+    "Puna vrata, vrata sa ventilacijom ili otvorima za instrumente"
+  ],
+  "variantsEn": [
+    "Surface-mount wall cabinets",
+    "Flush-mount recessed wall cabinets with trim frame",
+    "Solid, vented, or cutout doors"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "elektro ormari",
+    "OrmariElektricni",
+    "razvodni ormari",
+    "zidni ormarići",
+    "RAL 7035"
+  ]
+}

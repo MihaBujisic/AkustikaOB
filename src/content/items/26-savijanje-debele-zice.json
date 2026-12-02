@@ -1,0 +1,39 @@
+{
+  "id": "savijanje-debele-zice",
+  "order": 26,
+  "categorySlug": "opruge-zica",
+  "code": "ŽIC-SAV",
+  "image": "/images/products/savijanje-debele-zice.webp",
+  "chipSr": "Žica do Ø 12 mm · Po crtežu ili uzorku",
+  "chipEn": "Up to Ø 12 mm · Drawing or Sample",
+  "nameSr": "Savijanje debele žice po meri",
+  "nameEn": "Heavy-Gauge Wire Bending to Order",
+  "shortSr": "Savijanje čelične, opružne i prohromske žice do Ø 12 mm u ravni i prostoru.",
+  "shortEn": "2D and 3D bending of steel, spring, and stainless wire up to Ø 12 mm.",
+  "summarySr": "Savijamo zakačke, osigurače, prstenove, ručke, kuke i nosače od čelične, opružne ili prohromske žice do Ø 12 mm. Dovoljan nam je crtež, skica sa merama ili uzorak, za jedan komad, manju ili veću seriju.",
+  "summaryEn": "We bend wire brackets, retaining clips, rings, handles, and hooks from carbon, spring, or stainless wire up to Ø 12 mm. Send a drawing, a sketch with dimensions, or a sample part for a few pieces or a full batch.",
+  "materialSr": "Čelična, opružna (DIN 17223) i prohromska žica (AISI 304 / 302)",
+  "materialEn": "Low-carbon steel, spring wire (EN 10270-1), and stainless wire (AISI 304)",
+  "dimensionsSr": "Prečnik žice i šipke do Ø 12,0 mm",
+  "dimensionsEn": "Wire and rod diameter up to Ø 12.0 mm",
+  "surfaceFinishSr": "Galvansko cinkovanje, niklovanje ili plastificiranje u komori",
+  "surfaceFinishEn": "Zinc plating, nickel plating, or oven powder coating",
+  "standardSr": "Tačna ponovljivost po crtežu ili uzorku",
+  "standardEn": "Repeatable bends from drawing or physical sample",
+  "variantsSr": [
+    "Osigurači, ručke, zakačke i prstenovi",
+    "Žičani okviri, nosači i ojačanja za mašine i opremu"
+  ],
+  "variantsEn": [
+    "Locking pins, handles, hooks, and rings",
+    "Bent wire frames, brackets, and stiffeners"
+  ],
+  "rfqType": "opruge-zica",
+  "rfqMaterial": "DIN 17223 / EN 10270-1",
+  "searchKeywords": [
+    "savijanje žice",
+    "debela žica",
+    "12 mm",
+    "žičani elementi"
+  ]
+}

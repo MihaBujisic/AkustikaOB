@@ -1,0 +1,229 @@
+---
+import { Phone, Mail, MapPin, MessageCircle, Clock } from 'lucide-react';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT, getRoutes, getAlternatePath } from '@/i18n/translations';
+
+interface Props {
+  locale: Locale;
+  currentPath: string;
+}
+
+const { locale, currentPath } = Astro.props;
+const t = UI_TEXT[locale];
+const routes = getRoutes(locale);
+const srPath = getAlternatePath(currentPath, 'sr');
+const enPath = getAlternatePath(currentPath, 'en');
+const schedule = locale === 'sr' ? SITE_CONFIG.contact.scheduleSr : SITE_CONFIG.contact.scheduleEn;
+---
+
+<footer class="relative bg-[#101013] text-[#D4D4D8] border-t-2 border-[#34343B] pb-20 lg:pb-0">
+  <div data-draw-line class="ak-section-seam bg-[#34343B]" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+    <!-- Balanced 4-Column Dark Neutral Graphite Footer with Identical Header Baseline -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.25fr_0.75fr_1.1fr_1.25fr] gap-10 lg:gap-10">
+      <!-- Column 1: Untouched Original Transparent Logo + Summary + Working Hours -->
+      <div class="flex flex-col">
+        <div class="lg:h-[52px] flex items-end pb-3 mb-5 border-b border-[#34343B]">
+          <a
+            href={routes.home}
+            class="inline-flex items-center rounded-md focus-visible:outline-2"
+            aria-label={locale === 'sr' ? SITE_CONFIG.logoAltSr : SITE_CONFIG.logoAltEn}
+          >
+            <picture>
+              <source srcset={SITE_CONFIG.logoWebpPath} type="image/webp" />
+              <img
+                src={SITE_CONFIG.logoPath}
+                alt={locale === 'sr' ? SITE_CONFIG.logoAltSr : SITE_CONFIG.logoAltEn}
+                width={SITE_CONFIG.logoWidth}
+                height={SITE_CONFIG.logoHeight}
+                class="h-10 w-auto block ak-footer-logo-edge"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <div class="flex-1 flex flex-col justify-between gap-6">
+          <p class="text-sm sm:text-[15px] text-[#A1A1AA] leading-relaxed max-w-[36ch]">
+            {t.footer.brandSummary}
+          </p>
+
+          <div class="pt-4 border-t border-[#3E3E48] space-y-2.5">
+            <div class="inline-flex items-center gap-1.5 font-display text-xs font-bold uppercase tracking-wider text-[#E4E4E7]">
+              <Clock className="size-3.5 text-[#A1A1AA] shrink-0" aria-hidden="true" />
+              <span>{locale === 'sr' ? 'Radno vreme pogona' : 'Plant Working Hours'}</span>
+            </div>
+            <dl class="space-y-1.5 text-sm">
+              {schedule.map((row) => (
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-[#A1A1AA]">{row.days}</dt>
+                  <dd class="tech-code font-semibold text-white">{row.hours}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation -->
+      <div class="flex flex-col">
+        <div class="lg:h-[52px] flex items-end pb-3 mb-5 border-b border-[#34343B]">
+          <h2 class="font-display text-xs font-bold uppercase tracking-[0.12em] text-white leading-none">
+            {t.footer.colNavTitle}
+          </h2>
+        </div>
+
+        <ul class="space-y-3.5 text-[15px] leading-relaxed text-[#A1A1AA]">
+          <li>
+            <a href={routes.home} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.home}
+            </a>
+          </li>
+          <li>
+            <a href={routes.products} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.products}
+            </a>
+          </li>
+          <li>
+            <a href={routes.production} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.production}
+            </a>
+          </li>
+          <li>
+            <a href={routes.about} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.about}
+            </a>
+          </li>
+          <li>
+            <a href={routes.rfq} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.rfq}
+            </a>
+          </li>
+          <li>
+            <a href={routes.contact} class="inline-block hover:text-white hover:translate-x-0.5 transition-all">
+              {t.nav.contact}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Manufacturing Program (6 Divisions) -->
+      <div class="flex flex-col">
+        <div class="lg:h-[52px] flex items-end pb-3 mb-5 border-b border-[#34343B]">
+          <h2 class="font-display text-xs font-bold uppercase tracking-[0.12em] text-white leading-none">
+            {t.footer.colProgramTitle}
+          </h2>
+        </div>
+
+        <ul class="space-y-3.5 text-[15px] leading-relaxed text-[#A1A1AA]">
+          {t.footer.programLinks.map((item) => (
+            <li>
+              <a
+                href={`${routes.products}?kat=${item.slug}`}
+                class="inline-block hover:text-white hover:translate-x-0.5 transition-all"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Column 4: Direct Contact (Bold White Phone & Email with Icons + Large Action Buttons) -->
+      <div class="flex flex-col">
+        <div class="lg:h-[52px] flex items-end pb-3 mb-5 border-b border-[#34343B]">
+          <h2 class="font-display text-xs font-bold uppercase tracking-[0.12em] text-white leading-none">
+            {t.footer.colContactTitle}
+          </h2>
+        </div>
+
+        <div class="flex-1 flex flex-col justify-between gap-5">
+          <div class="space-y-3.5">
+            <p class="inline-flex items-start gap-2.5 text-[15px] text-[#A1A1AA] leading-relaxed">
+              <MapPin className="size-4 text-[#A1A1AA] shrink-0 mt-1" aria-hidden="true" />
+              <span>{SITE_CONFIG.workshop.shortAddressSr}</span>
+            </p>
+
+            <div class="space-y-2.5">
+              <a
+                href={SITE_CONFIG.contact.phoneHref}
+                class="flex items-center gap-2.5 tech-code text-xl font-bold text-white tracking-wide hover:text-[#D4D4D8] transition-colors"
+              >
+                <Phone className="size-5 text-[#A1A1AA] shrink-0" aria-hidden="true" />
+                <span>{SITE_CONFIG.contact.phoneDisplay}</span>
+              </a>
+
+              <a
+                href={SITE_CONFIG.contact.emailHref}
+                class="flex items-center gap-2.5 tech-code text-base font-semibold text-white tracking-wide hover:text-[#D4D4D8] transition-colors break-all"
+              >
+                <Mail className="size-5 text-[#A1A1AA] shrink-0" aria-hidden="true" />
+                <span>{SITE_CONFIG.contact.email}</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 gap-2.5 pt-1">
+            <a
+              href={SITE_CONFIG.contact.phoneHref}
+              class="w-full justify-center px-5 py-3 text-sm font-display font-semibold rounded-lg inline-flex items-center gap-2 bg-[#1B2475] hover:bg-[#131A57] text-white border border-[#1B2475] transition-colors"
+            >
+              <Phone className="size-4 shrink-0" aria-hidden="true" />
+              <span>{t.footer.callBtn}</span>
+            </a>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a
+                href={SITE_CONFIG.contact.viberHref}
+                class="w-full justify-center px-4 py-3 text-sm font-display font-semibold rounded-lg inline-flex items-center gap-2 bg-[#25252A] border border-[#45454E] text-white hover:bg-[#1B2475] hover:border-[#1B2475] transition-colors"
+              >
+                <MessageCircle className="size-4 shrink-0" aria-hidden="true" />
+                <span>{t.footer.viberBtn}</span>
+              </a>
+              <a
+                href={SITE_CONFIG.contact.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full justify-center px-4 py-3 text-sm font-display font-semibold rounded-lg inline-flex items-center gap-2 bg-[#25252A] border border-[#45454E] text-white hover:bg-[#1B2475] hover:border-[#1B2475] transition-colors"
+              >
+                <MessageCircle className="size-4 shrink-0" aria-hidden="true" />
+                <span>{t.footer.whatsappBtn}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Clean Copyright & Language Bar -->
+    <div class="mt-14 pt-6 border-t border-[#3E3E48] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[#A1A1AA]">
+      <p>{t.footer.copyright}</p>
+
+      <div class="inline-flex items-center gap-3 tech-code text-xs">
+        <a
+          href={srPath}
+          class:list={[
+            'px-2.5 py-1 rounded transition-colors',
+            locale === 'sr'
+              ? 'bg-[#25252A] border border-[#45454E] text-white font-bold'
+              : 'text-[#A1A1AA] hover:text-white',
+          ]}
+        >
+          SR
+        </a>
+        <span class="text-[#45454E]" aria-hidden="true">/</span>
+        <a
+          href={enPath}
+          class:list={[
+            'px-2.5 py-1 rounded transition-colors',
+            locale === 'en'
+              ? 'bg-[#25252A] border border-[#45454E] text-white font-bold'
+              : 'text-[#A1A1AA] hover:text-white',
+          ]}
+        >
+          EN
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>

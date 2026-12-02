@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ContactPageView from '@/components/sections/ContactPageView.astro';
+---
+
+<BaseLayout
+  locale="sr"
+  title="Kontakt: pogon u Ovčar Banji, 32242 Čačak"
+  description="Kontaktirajte pogon Akustika OB u Ovčar Banji, 32242 Čačak: telefon 065 55 38 498, mejl akustikaob@mts.rs. Pon-Pet 07:30-16:00, Sub 07:30-15:00."
+  canonicalPath="/kontakt/"
+  breadcrumbs={[
+    { name: 'Početna', path: '/' },
+    { name: 'Kontakt', path: '/kontakt/' },
+  ]}
+>
+  <ContactPageView locale="sr" />
+</BaseLayout>

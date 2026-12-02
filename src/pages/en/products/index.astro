@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CatalogPageView from '@/components/sections/CatalogPageView.astro';
+import { SITE_CONFIG } from '@/config/site';
+
+const categories = (await getCollection('categories')).sort((a, b) => a.data.order - b.data.order);
+
+const offerCatalogSchema = {
+  '@type': 'OfferCatalog',
+  '@id': `${SITE_CONFIG.siteUrl}/en/products/#catalog`,
+  name: 'Akustika OB Metal Products Catalog',
+  url: `${SITE_CONFIG.siteUrl}/en/products/`,
+  itemListElement: categories.map((cat, idx) => ({
+    '@type': 'OfferCatalog',
+    position: idx + 1,
+    name: cat.data.titleEn,
+    description: cat.data.shortEn,
+    url: `${SITE_CONFIG.siteUrl}/en/products/?kat=${cat.data.slug}`,
+  })),
+};
+---
+
+<BaseLayout
+  locale="en"
+  title="Products: Enclosures, Cabinets & Springs"
+  description="Browse 37 metal products in 6 groups: boiler and electronics housings, KDS and 19-inch racks, DIN 0.2-12 mm springs, and municipal gear from 1 piece."
+  canonicalPath="/en/products/"
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: 'Products', path: '/en/products/' },
+  ]}
+  extraSchema={[offerCatalogSchema]}
+>
+  <CatalogPageView locale="en" />
+</BaseLayout>

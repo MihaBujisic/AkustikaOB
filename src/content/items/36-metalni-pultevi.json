@@ -1,0 +1,43 @@
+{
+  "id": "metalni-pultevi",
+  "order": 36,
+  "categorySlug": "specijalna-oprema",
+  "code": "PUL-INOX",
+  "image": "/images/products/metalni-pultevi.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/pultevi.webp"
+  ],
+  "chipSr": "Polirani prohrom AISI 304 ili čelik",
+  "chipEn": "Mirror AISI 304 or Steel",
+  "nameSr": "Metalni info pultevi",
+  "nameEn": "Stainless and Steel Information Lecterns",
+  "shortSr": "Stoni i samostojeći info pultevi od poliranog prohroma ili plastificiranog čelika.",
+  "shortEn": "Desktop and standing counters in mirror-polished AISI 304 stainless or powder-coated steel.",
+  "summarySr": "Stoni i samostojeći pultevi za ustanove, hotele, sajmove i poslovne ulaze, namenjeni smeštaju ekrana i info tabli. Pravimo ih od prohroma poliranog do sjaja ogledala ili od plastificiranog čeličnog lima.",
+  "summaryEn": "Desktop and floor-standing lecterns for public offices, hotels, trade shows, and lobbies, built to hold screens or info displays. Available in mirror-polished stainless steel or powder-coated DC03 steel.",
+  "materialSr": "Prohrom Č.4580 / AISI 304 (poliran do ogledala) ili čelik Č.0147 / DC03",
+  "materialEn": "Mirror-polished AISI 304 stainless steel or powder-coated DC03 steel",
+  "dimensionsSr": "Stona i samostojeća verzija · otvor za ekran po vašoj meri",
+  "dimensionsEn": "Desktop and standing models · screen cutout made to your spec",
+  "surfaceFinishSr": "Poliranje prohroma do sjaja ogledala ili plastificiranje u komori po RAL karti",
+  "surfaceFinishEn": "Mirror-polished stainless finish or oven RAL powder coat",
+  "standardSr": "EN 10088 (AISI 304)",
+  "standardEn": "EN 10088 (AISI 304)",
+  "variantsSr": [
+    "Stoni info pult",
+    "Samostojeći info pult sa postoljem u prohromu ili čeliku"
+  ],
+  "variantsEn": [
+    "Desktop lectern unit",
+    "Freestanding pedestal lectern in mirror stainless or coated steel"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.4580 (AISI 304)",
+  "searchKeywords": [
+    "pultevi",
+    "info pult",
+    "prohrom",
+    "ogledalo sjaj",
+    "AISI 304"
+  ]
+}

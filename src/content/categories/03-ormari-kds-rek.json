@@ -1,0 +1,34 @@
+{
+  "slug": "ormari-kds-rek",
+  "order": 3,
+  "code": "03",
+  "studioImage": "/images/studio/cat-03-ormari.webp",
+  "titleSr": "Elektro, KDS, REK i radionički ormari",
+  "titleEn": "Electrical, KDS, 19\" Rack & Workshop Cabinets",
+  "navShortSr": "Elektro, KDS i radionički ormari",
+  "navShortEn": "Electrical, KDS & Shop Cabinets",
+  "shortSr": "KDS ormari i metalni kablovski kanali, komunikacioni REK ormari, zidni elektro ormari, ormari za alat i garderobu.",
+  "shortEn": "KDS cabinets and metal cable ducts, 19-inch server racks, wall electrical boxes, tool cabinets, and steel lockers.",
+  "descriptionSr": "Izrađujemo KDS ormare i patentirani KDS kanalni sistem MP-026/03, 19\" REK ormare, zidne elektro ormare, ormare za alat i garderobne ormare. Mere i raspored prilagođavamo po potrebi.",
+  "descriptionEn": "We build indoor KDS cabinets, patented KDS metal ducts (MP-026/03), 19\" racks, wall electrical boxes, tool cabinets, and steel lockers. Custom layouts and dimensions available.",
+  "materialsSr": [
+    "Č.0147 (DC03)",
+    "HLV lim",
+    "Č.4580 (AISI 304)"
+  ],
+  "materialsEn": [
+    "Č.0147 (DC03)",
+    "CR Steel Sheet",
+    "AISI 304 Stainless"
+  ],
+  "standardsSr": [
+    "Mali patent MP-026/03",
+    "19\" REK raster"
+  ],
+  "standardsEn": [
+    "Utility Patent MP-026/03",
+    "19\" rack standard"
+  ],
+  "rfqDefaultType": "katalog-proizvod",
+  "rfqDefaultMaterial": "Č.0147 (DC03)"
+}

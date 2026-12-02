@@ -1,0 +1,43 @@
+{
+  "id": "internet-info-konzole",
+  "order": 37,
+  "categorySlug": "specijalna-oprema",
+  "code": "KON-INFO",
+  "image": "/images/products/internet-info-konzole.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/internet-konzole-01.webp",
+    "/images/katalog/arhiva/internet-konzole-02.webp"
+  ],
+  "chipSr": "Čvrsto kućište · Javni terminali",
+  "chipEn": "Tamper-Proof · Public Kiosks",
+  "nameSr": "Internet i info konzole (samostojeći kiosci)",
+  "nameEn": "Freestanding Internet and Info Kiosks",
+  "shortSr": "Samostojeće metalne konzole sa unutrašnjim fiksiranjem monitora, stakla i tastature.",
+  "shortEn": "Sturdy standing steel kiosk cabinets with internal mounting for monitors, safety glass, and keyboards.",
+  "summarySr": "Samostojeće metalne konzole za javne terminale, biletarnice i info tačke. Monitor iza sigurnosnog stakla i tastatura otporna na vlagu montiraju se iznutra pa ne mogu da se izvade spolja. Isporučujemo prazno kućište sa bravama i otvorima po vašoj opremi.",
+  "summaryEn": "Standing steel kiosks for public terminals, ticket counters, and info points. The monitor behind safety glass and moisture-resistant keyboard fasten from inside so they cannot be pried loose. Supplied as empty lockable housings with cutouts matched to your hardware.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (1,5–2,0 mm) i prohromski delovi",
+  "materialEn": "Heavy-gauge DC03 steel (1.5–2.0 mm) with stainless trim",
+  "dimensionsSr": "Samostojeća visina · otvor ekrana po dijagonali vašeg monitora",
+  "dimensionsEn": "Standing height · screen opening sized to your monitor",
+  "surfaceFinishSr": "Plastificiranje u komori u finoj strukturi (RAL 7035 / RAL 9005)",
+  "surfaceFinishEn": "Fine-textured oven powder coating (RAL 7035 / RAL 9005)",
+  "standardSr": "Unutrašnje fiksiranje opreme protiv krađe i oštećenja",
+  "standardEn": "Internal tamper-proof hardware mounting",
+  "variantsSr": [
+    "Isporuka prazne metalne konzole sa bravama",
+    "Dodatni otvori za čitače kartica, skenere i štampače"
+  ],
+  "variantsEn": [
+    "Empty lockable metal kiosk housing",
+    "Custom cutouts for card readers, scanners, and receipt printers"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "internet konzole",
+    "internetKonzole",
+    "info kiosk",
+    "samouslužni terminali"
+  ]
+}

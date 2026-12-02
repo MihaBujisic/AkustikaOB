@@ -1,0 +1,50 @@
+{
+  "id": "kds-ormari",
+  "order": 18,
+  "categorySlug": "ormari-kds-rek",
+  "code": "ORM-KDS",
+  "image": "/images/products/kds-ormari.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/ormari-kds.webp"
+  ],
+  "chipSr": "KDS 1/U–5-1/U + KDS stopa",
+  "chipEn": "KDS 1/U–5-1/U + Base",
+  "nameSr": "KDS ormari za unutrašnju montažu",
+  "nameEn": "Indoor KDS Cable Distribution Cabinets",
+  "shortSr": "Metalni KDS ormari u 7 standardnih veličina sa bravicom, montažnom pločom i postoljem (KDS stopa).",
+  "shortEn": "Indoor steel KDS cable-distribution cabinets in 7 sizes with key lock, backplate, and floor base.",
+  "summarySr": "Unutrašnji metalni KDS ormari za kablovsku distribuciju, telekomunikacionu i mrežnu opremu. Svaki ormar ima cilindar bravicu, unutrašnju montažnu ploču i po potrebi podno postolje KDS STOPA.",
+  "summaryEn": "Indoor steel cabinets for cable distribution, telecom, and building network gear. Each unit comes with a cylinder lock, internal mounting plate, and optional KDS STOPA floor pedestal.",
+  "materialSr": "Hladno valjani lim Č.0147 / DC03 (SRPS EN 10130)",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03 (EN 10130)",
+  "dimensionsSr": "7 standardnih tipova: KDS 1/U, 2/U, 3/U, 4/U, 4-1/U, 5/U, 5-1/U + KDS STOPA",
+  "dimensionsEn": "7 standard models: KDS 1/U, 2/U, 3/U, 4/U, 4-1/U, 5/U, 5-1/U + KDS STOPA base",
+  "surfaceFinishSr": "Plastificiranje u komori po RAL karti (RAL 7035, RAL 7032 ili po izboru)",
+  "surfaceFinishEn": "Oven-cured powder coating (RAL 7035, RAL 7032, or custom RAL)",
+  "standardSr": "Uklapa se direktno sa patentiranim KDS kanalima MP-026/03",
+  "standardEn": "Connects directly with patented KDS ducts MP-026/03",
+  "variantsSr": [
+    "KDS 1/U, KDS 2/U, KDS 3/U",
+    "KDS 4/U, KDS 4-1/U",
+    "KDS 5/U, KDS 5-1/U",
+    "KDS STOPA (podno postolje)"
+  ],
+  "variantsEn": [
+    "KDS 1/U, KDS 2/U, KDS 3/U",
+    "KDS 4/U, KDS 4-1/U",
+    "KDS 5/U, KDS 5-1/U",
+    "KDS STOPA (floor pedestal base)"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "KDS ormari",
+    "OrmariKDS",
+    "1/U",
+    "2/U",
+    "3/U",
+    "4/U",
+    "5/U",
+    "KDS stopa"
+  ]
+}

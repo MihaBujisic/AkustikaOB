@@ -1,0 +1,95 @@
+---
+import { Phone, Mail, MapPin } from 'lucide-react';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT } from '@/i18n/translations';
+import RfqConfigurator from '@/components/islands/RfqConfigurator';
+
+interface Props {
+  locale: Locale;
+  turnstileSiteKey?: string;
+}
+
+const { locale, turnstileSiteKey = '' } = Astro.props;
+const t = UI_TEXT[locale].rfq;
+---
+
+{/* DEEP MATTE GRAPHITE HEADER (pt-32 lg:pt-36 CLEARANCE BELOW 76px HEADER) */}
+<section
+  data-hero-root
+  class="relative ak-surface-hero text-[#F4F4F5] border-b-2 border-[#43434D] pt-32 lg:pt-36 pb-12 lg:pb-14"
+>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl space-y-3">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <span data-hero-badge class="section-index-stamp section-index-stamp-dark">{t.pageBadge}</span>
+      <h1
+        data-hero-heading
+        class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-white tracking-tight"
+      >
+        {t.heading}
+      </h1>
+      <p data-hero-sub class="text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-[62ch]">
+        {t.lead}
+      </p>
+    </div>
+  </div>
+</section>
+
+{/* MAIN 3-STEP RFQ + LOCAL CAD VIEWER ON NEUTRAL LIGHT GRAY (#ECECEF) */}
+<section class="relative ak-surface-neutral pt-12 md:pt-14 pb-16 md:pb-20">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <RfqConfigurator client:load locale={locale} turnstileSiteKey={turnstileSiteKey} />
+
+    {/* Compact Direct Plant Contact Strip */}
+    <div data-reveal-grid class="mt-8 md:mt-10 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+      <a
+        data-reveal-card
+        href={SITE_CONFIG.contact.phoneHref}
+        class="ak-card p-5 flex items-center gap-3.5 min-w-0"
+      >
+        <Phone className="size-5 text-[#1B2475] shrink-0" aria-hidden="true" />
+        <div class="min-w-0">
+          <div class="text-xs text-[#4A4A52]">
+            {locale === 'sr' ? 'Telefon pogona' : 'Workshop Phone'}
+          </div>
+          <div class="font-mono font-bold text-sm text-[#111113]">
+            {SITE_CONFIG.contact.phoneDisplay}
+          </div>
+        </div>
+      </a>
+
+      <a
+        data-reveal-card
+        href={SITE_CONFIG.contact.emailHref}
+        class="ak-card p-5 flex items-center gap-3.5 min-w-0"
+      >
+        <Mail className="size-5 text-[#1B2475] shrink-0" aria-hidden="true" />
+        <div class="min-w-0">
+          <div class="text-xs text-[#4A4A52]">{locale === 'sr' ? 'Mejl' : 'Email'}</div>
+          <div class="font-mono font-bold text-sm text-[#111113] break-all">
+            {SITE_CONFIG.contact.email}
+          </div>
+        </div>
+      </a>
+
+      <a
+        data-reveal-card
+        href={SITE_CONFIG.workshop.googleMapsDirectUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="ak-card p-5 flex items-center gap-3.5 min-w-0"
+      >
+        <MapPin className="size-5 text-[#1B2475] shrink-0" aria-hidden="true" />
+        <div class="min-w-0">
+          <div class="text-xs text-[#4A4A52]">
+            {locale === 'sr' ? 'Adresa pogona' : 'Workshop Address'}
+          </div>
+          <div class="font-display font-bold text-sm text-[#111113]">
+            {SITE_CONFIG.workshop.shortAddressSr}
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

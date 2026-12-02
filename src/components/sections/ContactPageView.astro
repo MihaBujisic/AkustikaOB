@@ -1,0 +1,205 @@
+---
+import { Phone, Mail, MapPin, Copy, Check, Clock } from 'lucide-react';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT } from '@/i18n/translations';
+import QuickContactForm from '@/components/islands/QuickContactForm';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_TEXT[locale].contact;
+const schedule = locale === 'sr' ? SITE_CONFIG.contact.scheduleSr : SITE_CONFIG.contact.scheduleEn;
+---
+
+{/* DEEP MATTE GRAPHITE HEADER (pt-32 lg:pt-36 CLEARANCE BELOW 76px HEADER) */}
+<section
+  data-hero-root
+  class="relative ak-surface-hero text-[#F4F4F5] border-b-2 border-[#43434D] pt-32 lg:pt-36 pb-12 lg:pb-16"
+>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl space-y-3">
+      <span data-draw-line class="ak-accent-bar" aria-hidden="true"></span>
+      <h1
+        data-hero-heading
+        class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white tracking-tight"
+      >
+        {t.heading}
+      </h1>
+      <p data-hero-sub class="text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-[62ch]">
+        {t.lead}
+      </p>
+    </div>
+  </div>
+</section>
+
+{/* EQUAL-HEIGHT 2-COLUMN DIRECT CONTACT & QUICK MESSAGE ON NEUTRAL LIGHT GRAY #ECECEF (NO DUPLICATE MAP) */}
+<section class="relative ak-surface-neutral text-[#111113] py-16 lg:py-22">
+  <div data-draw-line class="ak-section-seam ak-section-seam-light" aria-hidden="true"></div>
+  <div class="max-w-[84rem] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-stretch">
+      {/* Left Column: 3 Crisp White Direct Contact Cards + Exact Working Hours (Matches Right Form Height) */}
+      <div data-reveal-grid class="lg:col-span-5 flex flex-col justify-between gap-4">
+        {/* Card 1: Phone / Viber / WhatsApp + Exact Working Hours */}
+        <article data-reveal-card class="ak-card p-6 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="size-10 rounded-lg bg-[#F4F4F5] border-[1.5px] border-[#C2C2CC] flex items-center justify-center text-[#1B2475] shrink-0">
+              <Phone className="size-5" aria-hidden="true" />
+            </div>
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-[#4A4A52]">
+                {t.phoneCardTitle}
+              </div>
+              <a
+                href={SITE_CONFIG.contact.phoneHref}
+                class="font-mono text-xl sm:text-2xl font-bold text-[#111113] hover:text-[#1B2475] transition-colors"
+              >
+                {SITE_CONFIG.contact.phoneDisplay}
+              </a>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t-[1.5px] border-[#C2C2CC] space-y-2">
+            <div class="flex items-center gap-2 text-xs font-display font-bold uppercase tracking-wider text-[#111113]">
+              <Clock className="size-3.5 text-[#1B2475]" aria-hidden="true" />
+              <span>{locale === 'sr' ? 'Radno vreme' : 'Working Hours'}</span>
+            </div>
+            <dl class="space-y-1 text-xs sm:text-sm">
+              {schedule.map((row) => (
+                <div class="flex items-center justify-between gap-3">
+                  <dt class="text-[#4A4A52]">{row.days}</dt>
+                  <dd class="tech-code font-semibold text-[#111113]">{row.hours}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 pt-1">
+            <a
+              href={SITE_CONFIG.contact.phoneHref}
+              class="min-h-[42px] px-3 py-2 rounded-md bg-[#1B2475] hover:bg-[#131A57] border-[1.5px] border-[#1B2475] text-white font-display text-xs font-semibold inline-flex items-center justify-center transition-colors"
+            >
+              {t.phoneCallBtn}
+            </a>
+            <a
+              href={SITE_CONFIG.contact.viberHref}
+              class="min-h-[42px] px-3 py-2 rounded-md bg-[#F4F4F5] hover:bg-[#1B2475] border-[1.5px] border-[#B8B8C2] hover:border-[#1B2475] text-[#111113] hover:text-white font-display text-xs font-semibold inline-flex items-center justify-center transition-colors"
+            >
+              Viber
+            </a>
+            <a
+              href={SITE_CONFIG.contact.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="min-h-[42px] px-3 py-2 rounded-md bg-[#F4F4F5] hover:bg-[#1B2475] border-[1.5px] border-[#B8B8C2] hover:border-[#1B2475] text-[#111113] hover:text-white font-display text-xs font-semibold inline-flex items-center justify-center transition-colors"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </article>
+
+        {/* Card 2: Electronic Mail + 1-Click Copy */}
+        <article data-reveal-card class="ak-card p-6 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="size-10 rounded-lg bg-[#F4F4F5] border-[1.5px] border-[#C2C2CC] flex items-center justify-center text-[#1B2475] shrink-0">
+              <Mail className="size-5" aria-hidden="true" />
+            </div>
+            <div class="min-w-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[#4A4A52]">
+                {t.emailCardTitle}
+              </div>
+              <a
+                href={SITE_CONFIG.contact.emailHref}
+                class="font-mono text-lg sm:text-xl font-bold text-[#111113] hover:text-[#1B2475] transition-colors break-all"
+              >
+                {SITE_CONFIG.contact.email}
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+            <button
+              type="button"
+              data-copy-email={SITE_CONFIG.contact.email}
+              data-label-default={t.copyEmailBtn}
+              data-label-copied={t.copiedEmailLabel}
+              class="min-h-[44px] w-full px-4 py-2 rounded-md bg-[#F4F4F5] hover:bg-[#E4E4E7] border-[1.5px] border-[#B8B8C2] text-[#111113] font-display text-xs font-semibold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+            >
+              <Copy className="size-3.5 text-[#4A4A52] copy-icon-default" aria-hidden="true" />
+              <Check className="size-3.5 text-[#15803D] copy-icon-done hidden" aria-hidden="true" />
+              <span class="copy-email-text">{t.copyEmailBtn}</span>
+            </button>
+
+            <a
+              href={SITE_CONFIG.contact.emailHref}
+              class="min-h-[44px] w-full px-4 py-2 rounded-md bg-[#1B2475] hover:bg-[#131A57] border-[1.5px] border-[#1B2475] text-white font-display text-xs font-semibold inline-flex items-center justify-center transition-colors"
+            >
+              {t.sendEmailBtn}
+            </a>
+          </div>
+        </article>
+
+        {/* Card 3: Manufacturing Plant Address */}
+        <article data-reveal-card class="ak-card p-6 space-y-3">
+          <div class="flex items-center gap-3.5">
+            <div class="size-10 rounded-lg bg-[#F4F4F5] border-[1.5px] border-[#C2C2CC] flex items-center justify-center text-[#1B2475] shrink-0">
+              <MapPin className="size-5" aria-hidden="true" />
+            </div>
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-[#4A4A52]">
+                {t.plantCardTitle}
+              </div>
+              <div class="font-display text-lg font-bold text-[#111113]">
+                {locale === 'sr'
+                  ? SITE_CONFIG.workshop.fullAddressSr
+                  : SITE_CONFIG.workshop.fullAddressEn}
+              </div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#4A4A52] leading-relaxed">
+            {locale === 'sr'
+              ? SITE_CONFIG.workshop.accessNoteSr
+              : SITE_CONFIG.workshop.accessNoteEn}
+          </p>
+        </article>
+      </div>
+
+      {/* Right Column: Quick Message Form (Matches Exact Total Height) */}
+      <div class="lg:col-span-7 flex">
+        <QuickContactForm client:load locale={locale} />
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function bindCopyButtons() {
+    document.querySelectorAll<HTMLButtonElement>('[data-copy-email]').forEach((btn) => {
+      if (btn.dataset.copyWired === 'true') return;
+      btn.dataset.copyWired = 'true';
+      btn.addEventListener('click', async () => {
+        const email = btn.dataset.copyEmail || '';
+        const textEl = btn.querySelector<HTMLElement>('.copy-email-text');
+        const iconDef = btn.querySelector<HTMLElement>('.copy-icon-default');
+        const iconDone = btn.querySelector<HTMLElement>('.copy-icon-done');
+        try {
+          await navigator.clipboard.writeText(email);
+          if (textEl && btn.dataset.labelCopied) textEl.textContent = btn.dataset.labelCopied;
+          iconDef?.classList.add('hidden');
+          iconDone?.classList.remove('hidden');
+          window.setTimeout(() => {
+            if (textEl && btn.dataset.labelDefault) textEl.textContent = btn.dataset.labelDefault;
+            iconDone?.classList.add('hidden');
+            iconDef?.classList.remove('hidden');
+          }, 2200);
+        } catch {
+          window.location.href = `mailto:${email}`;
+        }
+      });
+    });
+  }
+
+  bindCopyButtons();
+  document.addEventListener('astro:page-load', bindCopyButtons);
+</script>

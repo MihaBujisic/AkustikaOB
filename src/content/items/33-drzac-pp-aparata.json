@@ -1,0 +1,43 @@
+{
+  "id": "drzac-pp-aparata",
+  "order": 33,
+  "categorySlug": "specijalna-oprema",
+  "code": "PP-RAL3000",
+  "image": "/images/products/drzac-pp-aparata.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/drzac-pp-aparata.webp"
+  ],
+  "chipSr": "RAL 3000 · 2 veličine · Kamionski",
+  "chipEn": "RAL 3000 · 2 Sizes · Truck Mount",
+  "nameSr": "Držač PP aparata za kamione",
+  "nameEn": "Truck Fire-Extinguisher Bracket",
+  "shortSr": "Čelični nosač PP aparata za kamione i radne mašine sa jakom gumom, u dve veličine (RAL 3000).",
+  "shortEn": "Red RAL 3000 steel fire-extinguisher holder for trucks and machinery with a heavy rubber strap, in two sizes.",
+  "summarySr": "Čvrst nosač protivpožarnog aparata za kamione, prikolice i radne mašine. Ima otvore za šrafljenje na šasiju ili kabinu i ojačanu zateznu gumu koja drži bocu sigurno i po lošem putu.",
+  "summaryEn": "Sturdy fire-extinguisher bracket built for trucks, trailers, and machinery. Includes mounting bolt holes for the chassis or cab and a heavy rubber strap that keeps the cylinder secure over rough roads.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + ojačana guma za fiksiranje boce",
+  "materialEn": "Bent DC03 steel sheet + heavy rubber clamping strap",
+  "dimensionsSr": "Izrađuje se u 2 veličine (za manju i veću bocu PP aparata)",
+  "dimensionsEn": "Available in 2 sizes (for small and large extinguisher cylinders)",
+  "surfaceFinishSr": "Plastificiranje u komori u vatreno crvenoj boji RAL 3000",
+  "surfaceFinishEn": "Oven powder coating in flame red RAL 3000",
+  "standardSr": "Čvrsta montaža na šasiju ili kabinu vozila",
+  "standardEn": "Secure mounting on truck chassis or cab",
+  "variantsSr": [
+    "Manji držač PP aparata (RAL 3000)",
+    "Veći držač PP aparata za teretna vozila (RAL 3000)"
+  ],
+  "variantsEn": [
+    "Small extinguisher bracket (RAL 3000)",
+    "Large truck cylinder bracket (RAL 3000)"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "držač PP aparata",
+    "drzacPozarnogAparata",
+    "RAL 3000",
+    "kamioni",
+    "protivpožarna oprema"
+  ]
+}

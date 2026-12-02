@@ -1,0 +1,40 @@
+{
+  "id": "tip-ip44-htx",
+  "order": 13,
+  "categorySlug": "kucista-elektronika",
+  "code": "IP44 / HTX",
+  "image": "/images/products/tip-ip44-htx.webp",
+  "chipSr": "Č.0147 / DC03 · Zaptiveno",
+  "chipEn": "DC03 Steel · Sealed IP44",
+  "nameSr": "Zaptivena i radionička kućišta (tip IP44 i HTX)",
+  "nameEn": "Sealed and Heavy-Duty Enclosures (Type IP44 & HTX)",
+  "shortSr": "Kućišta zaštićena od prašine i prskanja vode (tip IP44) i ojačana serija HTX po meri.",
+  "shortEn": "Splash- and dust-protected Type IP44 boxes and rugged Type HTX housings built to size.",
+  "summarySr": "Kućišta tip IP44 imaju zaptivni rub i gumenu zaptivku za rad u vlažnim i prašnjavim uslovima. Seriju HTX pravimo od debljeg lima po merama vaše opreme, u malim ili većim količinama.",
+  "summaryEn": "Type IP44 boxes come with a drip lip and gasket for damp or dusty areas. We build Type HTX boxes from heavier gauge sheet to match your equipment size, from single units to larger runs.",
+  "materialSr": "Čelični lim Č.0147 / DC03 ili prohrom Č.4580 / AISI 304",
+  "materialEn": "DC03 carbon steel or AISI 304 stainless steel",
+  "dimensionsSr": "Po merama vaše opreme (po crtežu ili skici)",
+  "dimensionsEn": "Built to your equipment dimensions (from drawing or sketch)",
+  "surfaceFinishSr": "Plastificiranje u komori u finoj ili gruboj strukturi po RAL karti",
+  "surfaceFinishEn": "Fine or coarse textured oven RAL powder coating",
+  "standardSr": "Zaštita do IP44 (serija tip IP44)",
+  "standardEn": "Up to IP44 protection rating (Type IP44)",
+  "variantsSr": [
+    "Tip IP44 za zidnu ugradnju sa zaptivkom i bravicom",
+    "Tip HTX za radioničke merne i upravljačke uređaje"
+  ],
+  "variantsEn": [
+    "Wall-mount Type IP44 with gasket and cam lock",
+    "Type HTX for workshop control and measurement units"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip IP44",
+    "tip HTX",
+    "zaptivena kućišta",
+    "IP44",
+    "HTX"
+  ]
+}

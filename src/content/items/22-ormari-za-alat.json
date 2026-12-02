@@ -1,0 +1,42 @@
+{
+  "id": "ormari-za-alat",
+  "order": 22,
+  "categorySlug": "ormari-kds-rek",
+  "code": "ORM-ALAT",
+  "image": "/images/products/ormari-za-alat.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/ormari-alat.webp"
+  ],
+  "chipSr": "Fioke sa pregradama · DC03",
+  "chipEn": "Divided Drawers · DC03",
+  "nameSr": "Ormari za alat",
+  "nameEn": "Workshop Tool and Fastener Cabinets",
+  "shortSr": "Radionički metalni ormari sa fiokama različitih visina i pregradama za šrafove i alat.",
+  "shortEn": "Sturdy steel drawer cabinets with adjustable dividers for tools, bolts, and workshop parts.",
+  "summarySr": "Čvrsti radionički ormari za alat, šrafovsku robu i rezervne delove. Unutar fioka ugrađujemo pregrade po želji, a broj i visinu fioka birate prema tome šta držite u radionici.",
+  "summaryEn": "Sturdy workshop cabinets for hand tools, fasteners, and spare parts. Drawers come with horizontal and vertical metal dividers, and you can choose the drawer count and heights to match your shop.",
+  "materialSr": "Čelični lim Č.0147 / DC03",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03",
+  "dimensionsSr": "Više visina ormara i rasporeda fioka, moguće i mere po prostoru",
+  "dimensionsEn": "Multiple cabinet heights and drawer layouts, or sized to your space",
+  "surfaceFinishSr": "Otporno plastificiranje u komori (RAL 7035, RAL 7016, RAL 5010)",
+  "surfaceFinishEn": "Durable oven powder coating (RAL 7035, RAL 7016, RAL 5010)",
+  "standardSr": "Ojačana radionička izrada",
+  "standardEn": "Reinforced workshop build",
+  "variantsSr": [
+    "Niski i visoki ormari sa 4 do 12 fioka",
+    "Kombinacija krilnih vrata i fioka sa pregradama"
+  ],
+  "variantsEn": [
+    "Bench-height and tall 4–12 drawer cabinets",
+    "Combined hinged-door and divided-drawer models"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "ormari za alat",
+    "OrmariZaAlat",
+    "radionički ormari",
+    "fioke za šrafove"
+  ]
+}

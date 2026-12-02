@@ -1,0 +1,46 @@
+{
+  "id": "tip-dp",
+  "order": 3,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-DP",
+  "image": "/images/products/tip-dp.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-dp-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-dp-foto.webp",
+    "/images/katalog/arhiva/tip-dp-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 2 mm",
+  "chipEn": "DC03 Steel + Al 2 mm",
+  "nameSr": "Kućište za elektroniku (tip DP)",
+  "nameEn": "Electronics Enclosure (Type DP)",
+  "shortSr": "Stono kućište od lima Č.0147 sa aluminijumskom prednjom pločom 2 mm i bočnim prorezima za hlađenje.",
+  "shortEn": "Desktop DC03 steel box with a 2 mm aluminum front panel and side cooling slots.",
+  "summarySr": "Dvodelno stono kućište tip DP za elektronske i merne uređaje. Telo je od lima Č.0147 (DC03) sa bočnim prorezima za hlađenje, a prednja ploča od aluminijuma 2 mm je laka za obradu i CNC otvore. Radimo od 1 komada do serija.",
+  "summaryEn": "Two-piece desktop Type DP box for electronics and measurement gear. The body is DC03 steel with side cooling slots, paired with a 2 mm aluminum front panel ready for CNC cutouts. Available from 1 piece to batches.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + prednja ploča Al lim 2,0 mm",
+  "materialEn": "DC03 steel body + 2.0 mm EN AW aluminum front plate",
+  "dimensionsSr": "Standardne mere L × H × T ili dimenzije po vašem zahtevu",
+  "dimensionsEn": "Standard L × H × T sizes or custom dimensions to order",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u prahu (sa pečenjem u komori: RAL 7032, 7035, 9005)",
+  "surfaceFinishEn": "Oven-cured powder coating (RAL 7032, RAL 7035, RAL 9005)",
+  "standardSr": "SRPS EN 10130 · Otvori na Trumpf CNC mašini po želji",
+  "standardEn": "EN 10130 · Optional Trumpf CNC panel cutouts",
+  "variantsSr": [
+    "Standardno kućište tip DP bez otvora",
+    "Tip DP sa izbušenim CNC otvorima za displej, tastere i konektore"
+  ],
+  "variantsEn": [
+    "Blank Type DP enclosure",
+    "Type DP with custom CNC cutouts for displays, switches, and connectors"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip DP",
+    "tipDP",
+    "kućište za elektroniku",
+    "Al 2 mm",
+    "Č.0147",
+    "DC03"
+  ]
+}

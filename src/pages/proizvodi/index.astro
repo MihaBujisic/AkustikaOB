@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CatalogPageView from '@/components/sections/CatalogPageView.astro';
+import { SITE_CONFIG } from '@/config/site';
+
+const categories = (await getCollection('categories')).sort((a, b) => a.data.order - b.data.order);
+
+const offerCatalogSchema = {
+  '@type': 'OfferCatalog',
+  '@id': `${SITE_CONFIG.siteUrl}/proizvodi/#catalog`,
+  name: 'Katalog metalnih proizvoda Akustika OB',
+  url: `${SITE_CONFIG.siteUrl}/proizvodi/`,
+  itemListElement: categories.map((cat, idx) => ({
+    '@type': 'OfferCatalog',
+    position: idx + 1,
+    name: cat.data.titleSr,
+    description: cat.data.shortSr,
+    url: `${SITE_CONFIG.siteUrl}/proizvodi/?kat=${cat.data.slug}`,
+  })),
+};
+---
+
+<BaseLayout
+  locale="sr"
+  title="Proizvodi: kućišta, ormari, opruge i lim"
+  description="37 metalnih proizvoda u 6 grupa: kućišta kotlova i elektronike, KDS i REK ormari, opruge 0,2-12 mm i komunalna oprema. Izrada po meri od 1 komada."
+  canonicalPath="/proizvodi/"
+  breadcrumbs={[
+    { name: 'Početna', path: '/' },
+    { name: 'Proizvodi', path: '/proizvodi/' },
+  ]}
+  extraSchema={[offerCatalogSchema]}
+>
+  <CatalogPageView locale="sr" />
+</BaseLayout>

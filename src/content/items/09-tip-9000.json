@@ -1,0 +1,45 @@
+{
+  "id": "tip-9000",
+  "order": 9,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-9000",
+  "image": "/images/products/tip-9000.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-9000-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-9000-foto.webp",
+    "/images/katalog/arhiva/tip-9000-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 + Al 2 mm",
+  "chipEn": "DC03 Steel + Al 2 mm",
+  "nameSr": "Kućište za elektroniku (tip 9000)",
+  "nameEn": "Electronics Enclosure (Series 9000)",
+  "shortSr": "Široko nisko kućište serije 9000 sa prednjom aluminijumskom pločom 2 mm.",
+  "shortEn": "Wide low-profile Series 9000 enclosure with a 2 mm aluminum front plate.",
+  "summarySr": "Serija 9000 namenjena je stonim kontrolerima, digitalnim pokazivačima i komunikacionim uređajima. Telo je od lima Č.0147 (DC03) sa zadnjim prorezima za hlađenje i prednjom Al pločom debljine 2 mm.",
+  "summaryEn": "Series 9000 is made for desktop controllers, digital readouts, and telecom units. It combines a ventilated DC03 steel shell with a 2 mm aluminum faceplate.",
+  "materialSr": "Čelični lim Č.0147 / DC03 + Al prednja ploča 2,0 mm",
+  "materialEn": "DC03 steel body + 2.0 mm aluminum front panel",
+  "dimensionsSr": "Mere L × H × T po katalogu ili prilagođene vašoj štampanoj ploči",
+  "dimensionsEn": "Standard L × H × T sizes or adjusted to fit your PCB",
+  "surfaceFinishSr": "Plastificiranje u komori (RAL 7035, RAL 7032, RAL 9005)",
+  "surfaceFinishEn": "Oven RAL powder coating (RAL 7035, RAL 7032, RAL 9005)",
+  "standardSr": "SRPS EN 10130",
+  "standardEn": "EN 10130",
+  "variantsSr": [
+    "Standardno kućište tip 9000 (1 komad ili serija)",
+    "Izrada sa otvorima za konektore i distancerima za štampanu ploču"
+  ],
+  "variantsEn": [
+    "Standard Series 9000 box (single piece or batch)",
+    "Custom connector cutouts and PCB standoffs"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip 9000",
+    "tip9000",
+    "serija 9000",
+    "elektronika",
+    "Al 2 mm"
+  ]
+}

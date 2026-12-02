@@ -1,0 +1,236 @@
+---
+import '@/styles/global.css';
+import { SITE_CONFIG, type Locale } from '@/config/site';
+import { UI_TEXT, getAlternatePath } from '@/i18n/translations';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+import StickyContact from '@/components/layout/StickyContact.astro';
+
+export interface BreadcrumbItem {
+  name: string;
+  path: string;
+}
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  includeTurnstile?: boolean;
+  pagefindIgnore?: boolean;
+  noindex?: boolean;
+  breadcrumbs?: BreadcrumbItem[];
+  extraSchema?: Record<string, unknown>[];
+}
+
+const {
+  locale,
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  includeTurnstile = false,
+  pagefindIgnore = false,
+  noindex = false,
+  breadcrumbs = [],
+  extraSchema = [],
+} = Astro.props;
+
+const t = UI_TEXT[locale];
+const fullTitle = title.includes(SITE_CONFIG.brandName)
+  ? title
+  : `${title} | ${SITE_CONFIG.brandName}`;
+const canonicalUrl = new URL(canonicalPath, SITE_CONFIG.siteUrl).toString();
+const srUrl = new URL(getAlternatePath(canonicalPath, 'sr'), SITE_CONFIG.siteUrl).toString();
+const enUrl = new URL(getAlternatePath(canonicalPath, 'en'), SITE_CONFIG.siteUrl).toString();
+const ogImageUrl = `${SITE_CONFIG.siteUrl}/og-image.png`;
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '';
+
+const graphNodes: Record<string, unknown>[] = [
+  {
+    '@type': ['LocalBusiness', 'Organization'],
+    '@id': `${SITE_CONFIG.siteUrl}/#organization`,
+    name: SITE_CONFIG.brandName,
+    description: locale === 'sr' ? SITE_CONFIG.activityTitleSr : SITE_CONFIG.activityTitleEn,
+    url: SITE_CONFIG.siteUrl,
+    logo: `${SITE_CONFIG.siteUrl}${SITE_CONFIG.logoPath}`,
+    image: ogImageUrl,
+    foundingDate: SITE_CONFIG.foundedDate,
+    telephone: '+381 65 553 8498',
+    email: SITE_CONFIG.contact.email,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: SITE_CONFIG.workshop.street,
+      addressLocality: SITE_CONFIG.workshop.city,
+      postalCode: SITE_CONFIG.workshop.postalCode,
+      addressCountry: 'RS',
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: SITE_CONFIG.workshop.coordinates.lat,
+      longitude: SITE_CONFIG.workshop.coordinates.lng,
+    },
+    hasMap: SITE_CONFIG.workshop.googleMapsDirectUrl,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '07:30',
+        closes: '16:00',
+      },
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: 'Saturday',
+        opens: '07:30',
+        closes: '15:00',
+      },
+    ],
+    areaServed: [
+      { '@type': 'Country', name: 'Serbia' },
+      { '@type': 'AdministrativeArea', name: 'Europe' },
+    ],
+    knowsAbout: [
+      'Obrada lima po meri',
+      'Trumpf CNC probijanje',
+      'Apkant savijanje lima do 2000 mm',
+      'Metalna kućišta za kotlove i elektroniku',
+      'Elektro, KDS i 19-inčni REK ormari',
+      'Spiralne opruge DIN 17223, 17224 i 17225',
+      'Elektrostatičko plastificiranje u prahu po RAL karti',
+      'Lasersko i tačkasto zavarivanje',
+      'Poliranje prohroma AISI 304 do ogledala',
+    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: '+381 65 553 8498',
+      email: SITE_CONFIG.contact.email,
+      contactType: 'sales',
+      availableLanguage: ['Serbian', 'English'],
+    },
+  },
+  {
+    '@type': 'WebSite',
+    '@id': `${SITE_CONFIG.siteUrl}/#website`,
+    url: SITE_CONFIG.siteUrl,
+    name: SITE_CONFIG.brandName,
+    inLanguage: ['sr', 'en'],
+    publisher: {
+      '@id': `${SITE_CONFIG.siteUrl}/#organization`,
+    },
+  },
+];
+
+if (breadcrumbs.length > 0) {
+  graphNodes.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((crumb, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: crumb.name,
+      item: new URL(crumb.path, SITE_CONFIG.siteUrl).toString(),
+    })),
+  });
+}
+
+if (extraSchema.length > 0) {
+  graphNodes.push(...extraSchema);
+}
+
+const schemaJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': graphNodes,
+};
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101013" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+
+    <!-- Favicon, Apple Touch Icon & Web Manifest -->
+    <link rel="icon" href={SITE_CONFIG.faviconIcoPath} sizes="any" />
+    <link rel="icon" type="image/svg+xml" href={SITE_CONFIG.faviconSvgPath} />
+    <link rel="icon" type="image/png" sizes="64x64" href={SITE_CONFIG.faviconPngPath} />
+    <link rel="icon" type="image/png" sizes="32x32" href={SITE_CONFIG.favicon32Path} />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    {!noindex && (
+      <>
+        <!-- Canonical & Bilingual hreflang -->
+        <link rel="canonical" href={canonicalUrl} />
+        <link rel="alternate" hreflang="sr" href={srUrl} />
+        <link rel="alternate" hreflang="en" href={enUrl} />
+        <link rel="alternate" hreflang="x-default" href={srUrl} />
+      </>
+    )}
+
+    <!-- OpenGraph & Twitter Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_CONFIG.brandName} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={fullTitle} />
+    <meta property="og:locale" content={locale === 'sr' ? 'sr_RS' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Industrial Typography (Archivo + IBM Plex Sans + IBM Plex Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    {includeTurnstile && turnstileSiteKey && (
+      <script
+        is:inline
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        async
+        defer
+      />
+    )}
+
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schemaJsonLd)} />
+  </head>
+
+  <body class="bg-[#0C0C0E] text-[#F4F4F5] min-h-screen flex flex-col">
+    <a href="#main-content" class="skip-link">{t.skipToContent}</a>
+
+    <Header locale={locale} currentPath={canonicalPath} />
+
+    <main
+      id="main-content"
+      class="flex-1"
+      {...(!pagefindIgnore ? { 'data-pagefind-body': '' } : {})}
+    >
+      <slot />
+    </main>
+
+    <Footer locale={locale} currentPath={canonicalPath} />
+    <StickyContact locale={locale} />
+
+    <script>
+      import { bootAnimations } from '@/scripts/animations';
+
+      const start = () => bootAnimations();
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', start, { once: true });
+      } else {
+        start();
+      }
+      document.addEventListener('astro:page-load', start);
+    </script>
+  </body>
+</html>

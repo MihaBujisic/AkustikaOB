@@ -1,0 +1,47 @@
+{
+  "id": "vucena-kutija",
+  "order": 12,
+  "categorySlug": "kucista-elektronika",
+  "code": "VUČ-DC04",
+  "image": "/images/products/vucena-kutija.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-vucena-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-vucena-foto.webp",
+    "/images/katalog/arhiva/tip-vucena-skica.webp"
+  ],
+  "chipSr": "Č.0148 / DC04 · 0,6–0,8 mm",
+  "chipEn": "DC04 Drawing Steel · 0.6–0.8 mm",
+  "nameSr": "Vučena kutija (Č.0148 / DC04)",
+  "nameEn": "Deep-Drawn Steel Box (Č.0148 / DC04)",
+  "shortSr": "Jednodelna duboko vučena kutija bez ugaonih varova od lima Č.0148 (0,6–0,8 mm) sa poklopcem.",
+  "shortEn": "One-piece deep-drawn steel box without corner welds in 0.6–0.8 mm DC04 sheet with slip-on lid.",
+  "summarySr": "Kutija dobijena dubokim izvlačenjem lima Č.0148 (DC04) debljine 0,6–0,8 mm, iz jednog komada bez ugaonih varova. Dolazi sa nalegajućim poklopcem, a na zahtev probijamo uvodnike i montažne otvore.",
+  "summaryEn": "One-piece box pressed from 0.6–0.8 mm DC04 deep-drawing steel with no welded corners. Comes with a slip-on lid and optional custom-punched cable entries and mounting holes.",
+  "materialSr": "Hladno valjani lim za duboko izvlačenje Č.0148 / DC04 (SRPS EN 10130)",
+  "materialEn": "Deep-drawing cold-rolled steel Č.0148 / DC04 (EN 10130)",
+  "dimensionsSr": "Debljina lima 0,6–0,8 mm · mere L × T × Hmin prema alatu i zahtevu",
+  "dimensionsEn": "Wall thickness 0.6–0.8 mm · L × T × Hmin per tooling spec",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori po RAL karti ili cinkovanje",
+  "surfaceFinishEn": "Oven RAL powder coating or zinc plating",
+  "standardSr": "SRPS EN 10130 (DC04 / 1.0338)",
+  "standardEn": "EN 10130 (DC04 / 1.0338)",
+  "variantsSr": [
+    "Bez otvora (slepa kutija)",
+    "Sa CNC probijenim otvorima za kablove i montažu"
+  ],
+  "variantsEn": [
+    "Blank box without cutouts",
+    "With custom CNC-punched cable entries and mounting holes"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0148 (DC04)",
+  "searchKeywords": [
+    "vučena kutija",
+    "tipVucena",
+    "Č.0148",
+    "DC04",
+    "duboko izvlačenje",
+    "0.6 mm",
+    "0.8 mm"
+  ]
+}

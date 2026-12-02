@@ -1,0 +1,45 @@
+{
+  "id": "tip-mpk",
+  "order": 5,
+  "categorySlug": "kucista-elektronika",
+  "code": "TIP-MPK",
+  "image": "/images/products/tip-mpk.webp",
+  "schematicImage": "/images/katalog/arhiva/tip-mpk-skica.webp",
+  "galleryImages": [
+    "/images/katalog/arhiva/tip-mpk-foto.webp",
+    "/images/katalog/arhiva/tip-mpk-skica.webp"
+  ],
+  "chipSr": "Č.0147 / DC03 · Plastificirano",
+  "chipEn": "DC03 Steel · Powder-Coated",
+  "nameSr": "Kućište za elektroniku (tip MPK)",
+  "nameEn": "Electronics Enclosure (Type MPK)",
+  "shortSr": "Kompaktno čelično kućište sa uvučenim okvirom oko prednje i zadnje ploče i otvorima za hlađenje.",
+  "shortEn": "Compact DC03 steel box with recessed front and rear bezels and top cooling slots.",
+  "summarySr": "Kućište tip MPK je celo od čeličnog lima Č.0147 (DC03). Ima zaštitni uvučeni okvir oko prednje ploče (mere B × H × T / b × h) i gornje proreze za hlađenje elektronike.",
+  "summaryEn": "All-steel Type MPK enclosure built from DC03 sheet with a protective recessed front bezel (B × H × T / b × h) and upper cooling slots.",
+  "materialSr": "Čelični lim Č.0147 / DC03 (SRPS EN 10130)",
+  "materialEn": "Cold-rolled steel Č.0147 / DC03 (EN 10130)",
+  "dimensionsSr": "Standardne mere B × H × T (otvor b × h) ili izrada po meri",
+  "dimensionsEn": "Standard B × H × T sizes (inner opening b × h) or custom made",
+  "surfaceFinishSr": "Elektrostatičko plastificiranje u komori (RAL 9005, RAL 7032, RAL 7035)",
+  "surfaceFinishEn": "Oven-cured powder coating (RAL 9005, RAL 7032, RAL 7035)",
+  "standardSr": "SRPS EN 10130 · Otvori po zahtevu",
+  "standardEn": "EN 10130 · Optional CNC cutouts",
+  "variantsSr": [
+    "Crna (RAL 9005) ili siva (RAL 7032 / 7035) boja",
+    "Izrada otvora na prednjoj i zadnjoj ploči po crtežu"
+  ],
+  "variantsEn": [
+    "Black (RAL 9005) or grey (RAL 7032 / 7035) finish",
+    "Custom front and rear cutouts from your drawing"
+  ],
+  "rfqType": "katalog-proizvod",
+  "rfqMaterial": "Č.0147 (DC03)",
+  "searchKeywords": [
+    "tip MPK",
+    "tipMPK",
+    "kućišta za elektroniku",
+    "Č.0147",
+    "DC03"
+  ]
+}
